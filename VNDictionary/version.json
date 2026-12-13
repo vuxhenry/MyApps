@@ -1,0 +1,12 @@
+{
+  "version": "1.3.3",
+  "tag": "v1.3.3",
+  "versionCode": 9,
+  "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNDictionary/VNDictionary.apk",
+  "apkSize": 22945114,
+  "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNDictionary/vndictionary-web-ota.zip",
+  "bundleSize": 18317536,
+  "checksum": "58a24c15f521f02339bcdd45965f7b7ceaf6f86fa8332463a754753aba9358a3",
+  "changelog": "VNDictionary v1.3.3: Tách kênh cập nhật OTA & file cài APK sang kho công khai vuxhenry/MyApps/VNDictionary (cho phép kho mã nguồn để Private), bổ sung nhận diện giọng nói native Android và xác minh SHA-256 OTA.",
+  "publishedAt": "2026-12-13T18:51:23.172Z"
+}

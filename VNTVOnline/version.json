@@ -1,0 +1,6 @@
+{
+  "version": "4.1.2",
+  "versionCode": 16,
+  "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
+  "changelog": "VNTVOnline v4.1.2: Chuyển máy chủ cập nhật OTA và danh sách kênh Cloud sang kho phát hành công khai độc lập (MyApps) giúp tự động cập nhật mượt mà khi kho mã nguồn chuyển sang chế độ riêng tư (Private)."
+}

@@ -1,6 +1,6 @@
 {
-  "version": "4.1.4",
-  "versionCode": 18,
+  "version": "4.1.5",
+  "versionCode": 19,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.4: Khắc phục triệt để lỗi văng/thoát ứng dụng khi bấm nút micro tìm kiếm giọng nói trên máy tính bảng và Google TV/Android TV (giữ nguyên annotation quyền Capacitor dưới R8 Full Mode, xin quyền RECORD_AUDIO an toàn trên UI thread, bổ sung EXTRA_CALLING_PACKAGE và timeout hợp lý khi cấp quyền lần đầu)."
+  "changelog": "VNTVOnline v4.1.5: Sửa lỗi hiện trùng 2 cảnh báo khi bấm nút Back 1 lần; cập nhật 119 logo kênh trong suốt mới (bỏ khung nền trắng để hiển thị sắc nét hơn); bổ sung logo kênh trong danh sách Google TV/Android TV và viết lại bộ cuộn rAF 60fps mượt mà không giật."
 }

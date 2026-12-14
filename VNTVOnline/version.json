@@ -1,6 +1,6 @@
 {
-  "version": "4.1.2",
-  "versionCode": 16,
+  "version": "4.1.3",
+  "versionCode": 17,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.2: Chuyển máy chủ cập nhật OTA và danh sách kênh Cloud sang kho phát hành công khai độc lập (MyApps) giúp tự động cập nhật mượt mà khi kho mã nguồn chuyển sang chế độ riêng tư (Private)."
+  "changelog": "VNTVOnline v4.1.3: Tích hợp tìm kiếm & chuyển kênh bằng giọng nói tiếng Việt trên di động và Google TV/Android TV (tự động loại trừ kênh 18+/bị khóa, hỗ trợ Audio Ducking & nút Search trên remote); bổ sung 15 kênh Arena Sport & 5 kênh Penthouse (18+), loại bỏ nhóm Radio và các kênh tiếng Nga, chống ghi đè danh sách kênh mới bằng cache cũ."
 }

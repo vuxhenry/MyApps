@@ -1,6 +1,6 @@
 {
-  "version": "4.1.11",
-  "versionCode": 25,
+  "version": "4.1.12",
+  "versionCode": 26,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.11: Chỉnh lại điều khiển Google TV (↑↓ đổi kênh, ← mở thanh điều khiển, → mở giọng nói, chế độ 2 kênh ←→ đổi Màn 1 ↔ Màn 2); hiển thị huy hiệu độ phân giải thực tế đang phát (4K/1080p/720p) cạnh nhãn LIVE; sửa lỗi tìm kiếm giọng nói khi kênh đang tải hoặc lỗi link trên Google TV & mọi thiết bị; đo sẵn độ phân giải/bitrate trong bot cập nhật kênh và tái cấu trúc mã nguồn gọn nhẹ hơn."
+  "changelog": "VNTVOnline v4.1.12: Khắc phục triệt để giật lag/đứng danh sách kênh khi nhấn giữ phím Lên/Xuống lâu trên Google TV (tái sử dụng DOM vòng tròn & chống nghẽn hàng đợi phím); hỗ trợ tự động nạp link chia sẻ Google Drive/GitHub/Dropbox M3U; tích hợp bộ phát luồng MPEG-TS/Xtream trực tiếp tương đương VLC; bổ sung lưu nguồn ngoài & khóa bảo vệ bằng mã PIN riêng tư."
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:51:31.342Z",
+  "generatedAt": "2026-12-15T06:43:58.177Z",
   "remoteM3uUrls": [
     "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/main/vmttv",
     "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/main/tv.m3u",
@@ -29,14 +29,16 @@
       "category": "VTV",
       "sources": [
         {
-          "url": "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
-          "type": "hls",
-          "label": "S1 · TruyềnHìnhSố"
-        },
-        {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=2",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5614026
+        },
+        {
+          "url": "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
+          "type": "hls",
+          "label": "S2 · TruyềnHìnhSố"
         }
       ]
     },
@@ -51,7 +53,9 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720,
+          "maxBitrate": 2200000
         },
         {
           "url": "https://vmttv.dpdns.org/tv360/?id=vtv2",
@@ -71,7 +75,9 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720,
+          "maxBitrate": 1700000
         },
         {
           "url": "https://vmttv.dpdns.org/tv360/?id=vtv3",
@@ -91,7 +97,9 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720,
+          "maxBitrate": 1700000
         }
       ]
     },
@@ -106,7 +114,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=110",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 6876733
         },
         {
           "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vtv5-hd",
@@ -115,7 +125,9 @@
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
           },
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080,
+          "maxBitrate": 3840000
         }
       ]
     },
@@ -130,7 +142,9 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720,
+          "maxBitrate": 1800000
         }
       ]
     },
@@ -145,7 +159,9 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720,
+          "maxBitrate": 1700000
         },
         {
           "url": "https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen",
@@ -165,7 +181,9 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720,
+          "maxBitrate": 1700000
         },
         {
           "url": "https://vmttv.dpdns.org/tv360/?id=vtv6",
@@ -191,7 +209,9 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720,
+          "maxBitrate": 1700000
         }
       ]
     },
@@ -206,7 +226,9 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720,
+          "maxBitrate": 1700000
         }
       ]
     },
@@ -221,7 +243,9 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720,
+          "maxBitrate": 1700000
         }
       ]
     },
@@ -251,7 +275,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9951",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5604734
         },
         {
           "url": "https://amagi-live.ondemandkorea.com/amgplt0456.m3u8",
@@ -272,7 +298,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=180",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=180",
@@ -296,7 +324,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=175",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -311,7 +341,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=181",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=181",
@@ -335,7 +367,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=182",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=182",
@@ -359,7 +393,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=136",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=136",
@@ -383,7 +419,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=178",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=178",
@@ -407,7 +445,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=189",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         }
       ]
     },
@@ -422,7 +462,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=176",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=176",
@@ -446,7 +488,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=184",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=184",
@@ -470,7 +514,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=185",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=185",
@@ -494,7 +540,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=186",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         }
       ]
     },
@@ -509,7 +557,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=177",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -524,7 +574,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=187",
@@ -548,7 +600,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=179",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=179",
@@ -572,7 +626,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=188",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=188",
@@ -599,7 +655,9 @@
           "label": "S1 · TV360 HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 3822000
         }
       ]
     },
@@ -650,17 +708,20 @@
       "category": "Phim & Giải trí",
       "sources": [
         {
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=111",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
+        },
+        {
           "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080
         },
         {
           "url": "https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/chunklist_b2256000_sleng.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD"
-        },
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=111",
           "type": "hls",
           "label": "S3 · HLS HD"
         }
@@ -680,7 +741,9 @@
           "label": "S1 · MyTV DRM",
           "clearKeys": {
             "ee7915564d7439d09bd3556ffccc87a4": "b35e12a75a42a6f9184723a90ff42d9c"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -698,7 +761,9 @@
           "label": "S1 · MyTV DRM",
           "clearKeys": {
             "acb4c23471063327adc732e283c0847f": "e9868f5f473d0fd8699ede48d531c2b0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -728,7 +793,9 @@
         {
           "url": "http://dvrfl05.bozztv.com/vch_vchannel5/index.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2620000
         }
       ]
     },
@@ -746,7 +813,9 @@
           "label": "S1 · MyTV DRM",
           "clearKeys": {
             "09ddfe3d63863cafaeb79d0546b098ab": "3de0f38dcf014827dfd5bec38743c6a2"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -810,7 +879,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4300000
         }
       ]
     },
@@ -828,7 +899,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4300000
         }
       ]
     },
@@ -844,7 +917,8 @@
           "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -860,7 +934,8 @@
           "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -875,13 +950,16 @@
         {
           "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4540800
         },
         {
           "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -897,7 +975,8 @@
           "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -910,28 +989,34 @@
       "category": "Phim & Giải trí",
       "sources": [
         {
-          "url": "http://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/wtv.smil/manifest.mpd",
           "type": "dash",
-          "label": "S2 · MyTV DRM",
+          "label": "S1 · MyTV DRM",
           "clearKeys": {
             "086d09a40bff3a00aa6dd4dbaf9c13b2": "34f1908cfe2e05ee060046d40f14aec9"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         },
         {
           "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/wtv.smil/manifest.mpd",
           "type": "dash",
-          "label": "S3 · MyTV DRM",
+          "label": "S2 · MyTV DRM",
           "clearKeys": {
             "086d09a40bff3a00aa6dd4dbaf9c13b2": "34f1908cfe2e05ee060046d40f14aec9"
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
+        },
+        {
+          "url": "http://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8",
+          "type": "hls",
+          "label": "S3 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 3438559
         }
       ]
     },
@@ -946,7 +1031,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=190",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -959,18 +1046,22 @@
       "category": "HTV & HTVC",
       "sources": [
         {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=191",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "headers": {
-            "User-Agent": "Dalvik/2.1.0"
-          }
-        },
-        {
           "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd",
           "type": "hls",
+          "label": "S1 · HLS HD",
+          "needsProxy": true,
+          "maxHeight": 1080,
+          "maxBitrate": 3910000
+        },
+        {
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=191",
+          "type": "hls",
           "label": "S2 · HLS HD",
-          "needsProxy": true
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 3778342
         }
       ]
     },
@@ -985,7 +1076,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=192",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -1003,7 +1096,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -1021,7 +1116,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5853000
         }
       ]
     },
@@ -1036,7 +1133,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=193",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         }
       ]
     },
@@ -1051,12 +1150,15 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=194",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
           "url": "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hcmtv/playlist.m3u8",
           "type": "hls",
-          "label": "S2 · VTVgo HLS"
+          "label": "S2 · VTVgo HLS",
+          "maxHeight": 720
         }
       ]
     },
@@ -1071,7 +1173,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -1118,7 +1222,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=133",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5614026
         }
       ]
     },
@@ -1133,7 +1239,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=11",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         }
       ]
     },
@@ -1148,7 +1256,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=15",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         }
       ]
     },
@@ -1163,7 +1273,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=12",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -1178,12 +1290,16 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=13",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=190",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -1198,7 +1314,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=132",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -1216,7 +1334,9 @@
           "label": "S1 · Radio",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 6306922
         }
       ]
     },
@@ -1234,7 +1354,9 @@
           "label": "S1 · Radio",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 6367096
         }
       ]
     },
@@ -1695,7 +1817,8 @@
           "url": "https://bein-xtra-xumo.amagi.tv/playlistR1080p.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -1755,7 +1878,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3310096
         }
       ]
     },
@@ -1786,7 +1911,8 @@
           "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -1802,7 +1928,8 @@
           "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -1862,7 +1989,9 @@
         {
           "url": "https://c.mjh.nz/abc-nsw.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 4541323
         }
       ]
     },
@@ -1877,7 +2006,9 @@
         {
           "url": "https://c.mjh.nz/abc-wa.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 4540990
         }
       ]
     },
@@ -1893,7 +2024,8 @@
           "url": "https://install.akctvcontrol.com/speed/broadcast/139/desktop-playlist.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -1909,7 +2041,8 @@
           "url": "https://install.akctvcontrol.com/speed/broadcast/140/desktop-playlist.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -1925,7 +2058,8 @@
           "url": "https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -1940,7 +2074,8 @@
         {
           "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -1991,7 +2126,8 @@
         {
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -2006,7 +2142,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3940962
         }
       ]
     },
@@ -2021,7 +2159,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5107551
         }
       ]
     },
@@ -2036,7 +2176,8 @@
         {
           "url": "https://janya-digimix.akamaized.net/vglive-sk-703035/indochina/ngrp:angelindochina_all/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -2049,20 +2190,23 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ap.smil/manifest.mpd",
           "type": "dash",
-          "label": "S2 · MyTV DRM",
+          "label": "S1 · MyTV DRM",
           "clearKeys": {
             "ec6f072c7125377a9bc0ae61598095f4": "1d5388e0781415ebcec9914f5ad75875"
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
+        },
+        {
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -2077,7 +2221,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2353139
         }
       ]
     },
@@ -2092,7 +2238,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=215",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         }
       ]
     },
@@ -2110,7 +2258,9 @@
           "label": "S1 · MyTV DRM",
           "clearKeys": {
             "9d29f87efdec3c9fab368f724a62ad0e": "6f1c09c035eab36323d60d1454db3d20"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -2143,7 +2293,9 @@
           "label": "S1 · MyTV DRM",
           "clearKeys": {
             "5014941a2c42379880b5edf72304c165": "f3fa0fe3cd39a52f4eefd36ff7161e89"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -2161,7 +2313,9 @@
           "label": "S1 · MyTV DRM",
           "clearKeys": {
             "58b949986ed13294bc01b0f330abc527": "23e8c5f2fe202906ac2d6554d9527299"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -2174,20 +2328,24 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/bbcworldnews.smil/manifest.mpd",
           "type": "dash",
-          "label": "S2 · MyTV DRM",
+          "label": "S1 · MyTV DRM",
           "clearKeys": {
             "c7ba46086dda345a929e29bf155e459c": "d374b8f39904bf572689ea347ae86591"
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
+        },
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD",
+          "maxHeight": 480,
+          "maxBitrate": 1510000
         }
       ]
     },
@@ -2205,7 +2363,9 @@
           "label": "S1 · HLS HD",
           "clearKeys": {
             "c7ba46086dda345a929e29bf155e459c": "d374b8f39904bf572689ea347ae86591"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -2236,7 +2396,8 @@
         {
           "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -2251,7 +2412,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4464683
         }
       ]
     },
@@ -2266,7 +2429,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2742290
         }
       ]
     },
@@ -2331,7 +2496,9 @@
         {
           "url": "http://cdn4.skygo.mn/live/disk1/CGTN_Doc/HLSv3-FTA/CGTN_Doc.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 960,
+          "maxBitrate": 3438559
         },
         {
           "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
@@ -2382,7 +2549,9 @@
           "url": "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080,
+          "maxBitrate": 5640800
         }
       ]
     },
@@ -2398,7 +2567,9 @@
           "url": "https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080,
+          "maxBitrate": 5640800
         }
       ]
     },
@@ -2411,17 +2582,19 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=112",
           "type": "hls",
-          "label": "S2 · HLS HD",
+          "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5604734
+        },
+        {
+          "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD"
         }
       ]
     },
@@ -2436,7 +2609,8 @@
         {
           "url": "https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -2451,7 +2625,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9855",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5604734
         }
       ]
     },
@@ -2464,18 +2640,22 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/cnn.smil/manifest.mpd",
-          "type": "dash",
-          "label": "S1 · MyTV DRM",
-          "clearKeys": {
-            "714cc8ed05a03abb9ac61bd4bbd1d8a0": "1acf58ff8d4cd87c2d3c12d22248efb1"
-          }
-        },
-        {
           "url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD",
-          "needsProxy": true
+          "label": "S1 · HLS HD",
+          "needsProxy": true,
+          "maxHeight": 1080,
+          "maxBitrate": 5642157
+        },
+        {
+          "url": "https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/cnn.smil/manifest.mpd",
+          "type": "dash",
+          "label": "S2 · MyTV DRM",
+          "clearKeys": {
+            "714cc8ed05a03abb9ac61bd4bbd1d8a0": "1acf58ff8d4cd87c2d3c12d22248efb1"
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         },
         {
           "url": "https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_3_1464000.m3u8",
@@ -2493,22 +2673,24 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=49",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
-          "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8",
+          "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD"
         },
         {
-          "url": "http://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8",
+          "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8",
           "type": "hls",
           "label": "S3 · HLS HD"
         },
         {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=49",
+          "url": "http://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8",
           "type": "hls",
           "label": "S4 · HLS HD"
         }
@@ -2523,17 +2705,19 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "http://live-hq.evgcdn.net/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=80",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
-          "url": "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8",
+          "url": "http://live-hq.evgcdn.net/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD"
         },
         {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=80",
+          "url": "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8",
           "type": "hls",
           "label": "S3 · HLS HD"
         }
@@ -2578,28 +2762,34 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "http://cdn4.skygo.mn/live/disk1/SoutheastAsia/HLSv3-FTA/SoutheastAsia.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dsc.smil/manifest.mpd",
           "type": "dash",
-          "label": "S2 · MyTV DRM",
+          "label": "S1 · MyTV DRM",
           "clearKeys": {
             "eb4160ea553a321d899553e4e796fec2": "bea5a07157e0c4d17b11ab399517f952"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         },
         {
           "url": "https://s7770.cdn.mytvnet.vn/pkg20/live_dzones/dsc.smil/manifest.mpd",
           "type": "dash",
-          "label": "S3 · MyTV DRM",
+          "label": "S2 · MyTV DRM",
           "clearKeys": {
             "eb4160ea553a321d899553e4e796fec2": "bea5a07157e0c4d17b11ab399517f952"
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
+        },
+        {
+          "url": "http://cdn4.skygo.mn/live/disk1/SoutheastAsia/HLSv3-FTA/SoutheastAsia.m3u8",
+          "type": "hls",
+          "label": "S3 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 3438559
         }
       ]
     },
@@ -2617,7 +2807,9 @@
           "label": "S1 · HLS HD",
           "clearKeys": {
             "934907b134be3963a6263a453846924c": "788e2835fb98568aed2f47bbdc091515"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         },
         {
           "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dscasia.smil/manifest.mpd",
@@ -2628,7 +2820,9 @@
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -2643,7 +2837,9 @@
         {
           "url": "http://cdn4.skygo.mn/live/disk1/ScienceSoutheast/HLSv3-FTA/ScienceSoutheast.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 3438559
         }
       ]
     },
@@ -2661,7 +2857,9 @@
           "label": "S1 · MyTV DRM",
           "clearKeys": {
             "53b26f904ae03a20b56477cfb9c5dca2": "0c64ccfb978e7390bd33344075492aec"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -2689,17 +2887,21 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=109",
           "type": "hls",
-          "label": "S2 · HLS HD",
+          "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
+        },
+        {
+          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5184428
         }
       ]
     },
@@ -2712,14 +2914,18 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=109",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
+        },
+        {
+          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5184428
         }
       ]
     },
@@ -2734,7 +2940,8 @@
         {
           "url": "https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 400
         }
       ]
     },
@@ -2749,12 +2956,14 @@
         {
           "url": "https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 400
         },
         {
           "url": "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 400
         }
       ]
     },
@@ -2769,12 +2978,14 @@
         {
           "url": "https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 400
         },
         {
           "url": "https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 400
         }
       ]
     },
@@ -2804,7 +3015,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2804143
         }
       ]
     },
@@ -2819,7 +3032,8 @@
         {
           "url": "https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -2834,7 +3048,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4395515
         }
       ]
     },
@@ -2850,7 +3066,8 @@
           "url": "https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 720
         }
       ]
     },
@@ -2863,39 +3080,47 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8",
+          "url": "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
-          "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD",
+          "needsProxy": true,
+          "maxHeight": 1080,
+          "maxBitrate": 5760000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.mpd?fl=096fde45d23058e1cb7e560726804c3993db6e38ae0a0e2fa8859d3d72464dd59bc766cacc6d3d9f7abc7a5b377b277c8e416795303399cf244cad2d9e914ff6daad2e663e968c",
           "type": "dash",
-          "label": "S3 · HLS HD",
+          "label": "S2 · HLS HD",
           "clearKeys": {
             "c1d9f25701023508bfa6737e3a8c7001": "30c3613e9b06e0f7cc201014f31bf5d8"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         },
         {
           "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ftv.smil/manifest.mpd",
           "type": "dash",
-          "label": "S4 · MyTV DRM",
+          "label": "S3 · MyTV DRM",
           "clearKeys": {
             "c1d9f25701023508bfa6737e3a8c7001": "30c3613e9b06e0f7cc201014f31bf5d8"
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         },
         {
-          "url": "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
+          "url": "https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8",
           "type": "hls",
-          "label": "S5 · HLS HD",
-          "needsProxy": true
+          "label": "S4 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4395259
+        },
+        {
+          "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8",
+          "type": "hls",
+          "label": "S5 · HLS HD"
         }
       ]
     },
@@ -2925,7 +3150,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2273561
         }
       ]
     },
@@ -2940,7 +3167,9 @@
         {
           "url": "http://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 240,
+          "maxBitrate": 415296
         }
       ]
     },
@@ -2955,7 +3184,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=96",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
           "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8",
@@ -3005,7 +3236,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 1963948
         }
       ]
     },
@@ -3035,7 +3268,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=33",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
           "url": "http://luuchieu.truyenhinhso.vn/media/live/D8F673B9DBBAECC4D440A0B4/index.m3u8",
@@ -3053,14 +3288,16 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "http://luuchieu.truyenhinhso.vn/media/live/1FCC257A30175B8AC7BC4B3F/index.m3u8",
-          "type": "hls",
-          "label": "S1 · TruyềnHìnhSố"
-        },
-        {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=34",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
+        },
+        {
+          "url": "http://luuchieu.truyenhinhso.vn/media/live/1FCC257A30175B8AC7BC4B3F/index.m3u8",
+          "type": "hls",
+          "label": "S2 · TruyềnHìnhSố"
         }
       ]
     },
@@ -3075,7 +3312,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.mpd?vid=99",
           "type": "dash",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5254000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=99",
@@ -3083,7 +3322,9 @@
           "label": "S2 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5254000
         }
       ]
     },
@@ -3101,7 +3342,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -3116,12 +3359,16 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=32",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         },
         {
           "url": "https://vmttv.dpdns.org/tv360/?id=hitv",
           "type": "hls",
-          "label": "S2 · TV360 HD"
+          "label": "S2 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3714947
         }
       ]
     },
@@ -3151,7 +3398,9 @@
         {
           "url": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2855960
         }
       ]
     },
@@ -3184,12 +3433,16 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
           "url": "http://freem3u.xyz/api/live/play.m3u8?vid=213",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -3204,12 +3457,16 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9901",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
           "url": "http://freem3u.xyz/api/live/play.m3u8?vid=9901",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -3239,7 +3496,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2936221
         }
       ]
     },
@@ -3254,7 +3513,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2945535
         }
       ]
     },
@@ -3267,22 +3528,27 @@
       "category": "Quốc tế",
       "sources": [
         {
+          "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bloomberg.smil/manifest.mpd",
+          "type": "dash",
+          "label": "S1 · MyTV DRM",
+          "clearKeys": {
+            "1071393f8fc237f3a9a28028142110f7": "7a0f8c3c72e0ffff811d534c929c57c2"
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
+        },
+        {
           "url": "https://cdn4.skygo.mn/live/disk1/Bloomberg/HLSv3-FTA/Bloomberg.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 3438559
         },
         {
           "url": "https://bloomberg.com/media-manifest/streams/asia.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD"
-        },
-        {
-          "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bloomberg.smil/manifest.mpd",
-          "type": "dash",
-          "label": "S3 · MyTV DRM",
-          "clearKeys": {
-            "1071393f8fc237f3a9a28028142110f7": "7a0f8c3c72e0ffff811d534c929c57c2"
-          }
+          "label": "S3 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -3297,7 +3563,9 @@
         {
           "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 2160,
+          "maxBitrate": 11281600
         }
       ]
     },
@@ -3312,7 +3580,8 @@
         {
           "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -3362,7 +3631,8 @@
         {
           "url": "https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -3377,7 +3647,8 @@
         {
           "url": "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -3392,7 +3663,8 @@
         {
           "url": "https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 480
         }
       ]
     },
@@ -3407,7 +3679,8 @@
         {
           "url": "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 352
         }
       ]
     },
@@ -3422,7 +3695,8 @@
         {
           "url": "http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -3437,7 +3711,8 @@
         {
           "url": "https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -3467,7 +3742,9 @@
         {
           "url": "http://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 960,
+          "maxBitrate": 3438559
         }
       ]
     },
@@ -3482,7 +3759,8 @@
         {
           "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live_1080p.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -3497,7 +3775,9 @@
         {
           "url": "https://n1ctsota.akamaized.net/hls/live/2113880/Live_1/index.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2822916
         }
       ]
     },
@@ -3512,13 +3792,17 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         },
         {
           "url": "https://nhk.lls.pbs.org/index.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080,
+          "maxBitrate": 4611200
         }
       ]
     },
@@ -3534,7 +3818,9 @@
           "url": "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 720,
+          "maxBitrate": 1790800
         }
       ]
     },
@@ -3549,7 +3835,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=216",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         }
       ]
     },
@@ -3564,7 +3852,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 1789687
         }
       ]
     },
@@ -3579,7 +3869,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 1032173
         }
       ]
     },
@@ -3609,7 +3901,8 @@
         {
           "url": "https://live.iscs.co.kr/live/1080p.stream/chunklist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -3624,7 +3917,8 @@
         {
           "url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/chunklist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -3637,17 +3931,19 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "http://125hvt.ddns.net:21585/tlc/tracks-v1a1/mono.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://s129135.cdn.mytvnet.vn/pkg20/live_dzones/tlc.smil/manifest.mpd",
           "type": "dash",
-          "label": "S2 · MyTV DRM",
+          "label": "S1 · MyTV DRM",
           "clearKeys": {
             "b6908629732639ada4814a6208296d9c": "7ca9bf03623f77b5e2f16df0b53f274d"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
+        },
+        {
+          "url": "http://125hvt.ddns.net:21585/tlc/tracks-v1a1/mono.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD"
         }
       ]
     },
@@ -3665,7 +3961,8 @@
           "label": "S1 · HLS HD",
           "headers": {
             "Referer": "http://broadcast.tvchosun.com/onair/on.cstv"
-          }
+          },
+          "maxHeight": 720
         }
       ]
     },
@@ -3683,7 +3980,8 @@
           "label": "S1 · HLS HD",
           "headers": {
             "Referer": "http://broadcast.tvchosun.com/onair/on.cstv"
-          }
+          },
+          "maxHeight": 720
         }
       ]
     },
@@ -3701,7 +3999,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5604734
         }
       ]
     },
@@ -3717,7 +4017,9 @@
           "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080,
+          "maxBitrate": 4705049
         }
       ]
     },
@@ -3732,7 +4034,8 @@
         {
           "url": "https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -3750,7 +4053,8 @@
           "label": "S1 · HLS HD",
           "headers": {
             "Referer": "http://broadcast.tvchosun.com/onair/on2.cstv"
-          }
+          },
+          "maxHeight": 720
         }
       ]
     },
@@ -3786,7 +4090,9 @@
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4738944
         }
       ]
     },
@@ -3807,7 +4113,9 @@
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4738944
         }
       ]
     },
@@ -3823,7 +4131,8 @@
           "url": "https://zoomoo-samsungau.amagi.tv/playlist1080p.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 1080
         }
       ]
     },
@@ -3841,7 +4150,9 @@
           "label": "S1 · TV360 HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4196857
         }
       ]
     },
@@ -3856,7 +4167,9 @@
         {
           "url": "https://vmttv.dpdns.org/tv360/?id=360-doraemon",
           "type": "hls",
-          "label": "S1 · TV360 HD"
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4068305
         }
       ]
     },
@@ -3874,7 +4187,9 @@
           "label": "S1 · TV360 HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4973039
         }
       ]
     },
@@ -3889,7 +4204,9 @@
         {
           "url": "https://vmttv.dpdns.org/tv360/?id=360-mr-bean",
           "type": "hls",
-          "label": "S1 · TV360 HD"
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3875090
         }
       ]
     },
@@ -3907,7 +4224,9 @@
           "label": "S1 · TV360 HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 6298622
         }
       ]
     },
@@ -3940,7 +4259,9 @@
         {
           "url": "https://vmttv.dpdns.org/tv360/?id=360-song-khoe",
           "type": "hls",
-          "label": "S1 · TV360 HD"
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 6411867
         }
       ]
     },
@@ -3958,7 +4279,9 @@
           "label": "S1 · TV360 HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4734481
         }
       ]
     },
@@ -3973,7 +4296,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=20",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5780000
         },
         {
           "url": "http://luuchieu.truyenhinhso.vn/media/live/74CE8EB8C9F813053E704DE6/index.m3u8",
@@ -3993,7 +4318,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=66",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -4008,7 +4335,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=35",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -4042,7 +4371,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=58",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -4055,14 +4386,16 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "http://live-hq.evgcdn.net/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://vmttv.dpdns.org/tv360/?id=bac-ninh",
           "type": "hls",
-          "label": "S2 · TV360 HD"
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3714947
+        },
+        {
+          "url": "http://live-hq.evgcdn.net/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD"
         }
       ]
     },
@@ -4120,7 +4453,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
           "url": "https://live.canthotv.vn/cs3/tv/chunklist_w1003748170.m3u8",
@@ -4163,7 +4498,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=46",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5550631
         },
         {
           "url": "https://tv.ctvcamau.vn/live/tv/tv.m3u8",
@@ -4190,12 +4527,15 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=51",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5853000
         },
         {
           "url": "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -4214,7 +4554,9 @@
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
           },
-          "needsProxy": true
+          "needsProxy": true,
+          "maxHeight": 720,
+          "maxBitrate": 1690000
         }
       ]
     },
@@ -4227,22 +4569,25 @@
       "category": "Địa phương",
       "sources": [
         {
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=53",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
+        },
+        {
           "url": "http://118.107.85.4:1935/live/smil:DNTV1.smil/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 720
         },
         {
           "url": "https://luuchieu.truyenhinhso.vn/media/live/6910E4E4CB9096DAFF1E917C/index.m3u8",
           "type": "hls",
-          "label": "S2 · TruyềnHìnhSố"
-        },
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=53",
-          "type": "hls",
-          "label": "S3 · HLS HD",
-          "headers": {
-            "User-Agent": "Dalvik/2.1.0"
-          }
+          "label": "S3 · TruyềnHìnhSố"
         }
       ]
     },
@@ -4255,17 +4600,19 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://luuchieu.truyenhinhso.vn/media/live/12935D096941E2BA0ABCCF41/index.m3u8",
-          "type": "hls",
-          "label": "S1 · TruyềnHìnhSố"
-        },
-        {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=255",
           "type": "hls",
-          "label": "S2 · HLS HD",
+          "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5686342
+        },
+        {
+          "url": "https://luuchieu.truyenhinhso.vn/media/live/12935D096941E2BA0ABCCF41/index.m3u8",
+          "type": "hls",
+          "label": "S2 · TruyềnHìnhSố"
         }
       ]
     },
@@ -4280,7 +4627,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=52",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -4295,7 +4644,9 @@
         {
           "url": "https://vmttv.dpdns.org/tv360/?id=gia-lai",
           "type": "hls",
-          "label": "S1 · TV360 HD"
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3625339
         }
       ]
     },
@@ -4310,7 +4661,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3006278
         }
       ]
     },
@@ -4323,19 +4676,21 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://live.mediatech.vn/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8",
+          "url": "https://vmttv.dpdns.org/tv360/?id=hung-yen",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3714947
         },
         {
-          "url": "http://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8",
+          "url": "https://live.mediatech.vn/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD"
         },
         {
-          "url": "https://vmttv.dpdns.org/tv360/?id=hung-yen",
+          "url": "http://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8",
           "type": "hls",
-          "label": "S3 · TV360 HD"
+          "label": "S3 · HLS HD"
         }
       ]
     },
@@ -4363,14 +4718,16 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://cdnbaokhanhhoa.com/live/1332e3a79e27_std.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://vmttv.dpdns.org/tv360/?id=khanh-hoa",
           "type": "hls",
-          "label": "S2 · TV360 HD"
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3714947
+        },
+        {
+          "url": "https://cdnbaokhanhhoa.com/live/1332e3a79e27_std.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD"
         }
       ]
     },
@@ -4383,14 +4740,16 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://cdnbaokhanhhoa.com/live/90405a889081_std.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://vmttv.dpdns.org/tv360/?id=khanh-hoa-1",
           "type": "hls",
-          "label": "S2 · TV360 HD"
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3714947
+        },
+        {
+          "url": "https://cdnbaokhanhhoa.com/live/90405a889081_std.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD"
         }
       ]
     },
@@ -4405,7 +4764,9 @@
         {
           "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 2160,
+          "maxBitrate": 11281600
         }
       ]
     },
@@ -4420,7 +4781,8 @@
         {
           "url": "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         },
         {
           "url": "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8",
@@ -4445,7 +4807,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=68",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
           "url": "http://luuchieu.truyenhinhso.vn/media/live/AF157BFA0E9FE004C61AD76E/index.m3u8",
@@ -4465,7 +4829,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=69",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
           "url": "http://luuchieu.truyenhinhso.vn/media/live/60142775E3B8083AB9D76E29/index.m3u8",
@@ -4485,7 +4851,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=45",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5604734
         },
         {
           "url": "http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8",
@@ -4505,7 +4873,8 @@
         {
           "url": "https://st.my5.media/hls/fullhd/tracks-v1a1/mono.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -4520,7 +4889,8 @@
         {
           "url": "https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 396
         }
       ]
     },
@@ -4533,17 +4903,20 @@
       "category": "Địa phương",
       "sources": [
         {
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=74",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
+        },
+        {
           "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080
         },
         {
           "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD"
-        },
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=74",
           "type": "hls",
           "label": "S3 · HLS HD"
         }
@@ -4558,12 +4931,13 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/chunklist.m3u8",
+          "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         },
         {
-          "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8",
+          "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/chunklist.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD"
         }
@@ -4580,7 +4954,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4534962
         }
       ]
     },
@@ -4618,12 +4994,16 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=19",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5614026
         },
         {
           "url": "https://qpvn.vn/live/qpvn/master.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2727488
         }
       ]
     },
@@ -4638,7 +5018,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=83",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
           "url": "https://tructuyen.baoquangtri.vn:5443/LiveApp/streams/20VcR6dL2B9Krwob13486956694488871.m3u8",
@@ -4687,17 +5069,20 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=81",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
           "url": "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD",
+          "maxHeight": 1080
+        },
+        {
+          "url": "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8",
           "type": "hls",
           "label": "S3 · HLS HD"
         }
@@ -4714,7 +5099,9 @@
         {
           "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2378689
         }
       ]
     },
@@ -4729,7 +5116,9 @@
         {
           "url": "https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4899279
         }
       ]
     },
@@ -4759,7 +5148,8 @@
         {
           "url": "https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -4774,7 +5164,8 @@
         {
           "url": "https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         },
         {
           "url": "https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8",
@@ -4797,7 +5188,8 @@
         {
           "url": "https://globallive.tdm.com.mo/ch3/ch3.live/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
         }
       ]
     },
@@ -4812,7 +5204,8 @@
         {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS"
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 720
         }
       ]
     },
@@ -4830,7 +5223,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         }
       ]
     },
@@ -4848,7 +5243,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         }
       ]
     },
@@ -4866,7 +5263,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         }
       ]
     },
@@ -4884,7 +5283,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -4897,14 +5298,17 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=54",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
+        },
+        {
+          "url": "https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -4919,7 +5323,8 @@
         {
           "url": "https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
         }
       ]
     },
@@ -4932,17 +5337,20 @@
       "category": "Địa phương",
       "sources": [
         {
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=90",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
+        },
+        {
           "url": "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 540
         },
         {
           "url": "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD"
-        },
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=90",
           "type": "hls",
           "label": "S3 · HLS HD"
         }
@@ -4957,12 +5365,14 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://live.baolaocai.vn/channel2/stream.m3u8",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=71",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         },
         {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=71",
+          "url": "https://live.baolaocai.vn/channel2/stream.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD"
         }
@@ -4979,7 +5389,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=60",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         },
         {
           "url": "http://luuchieu.truyenhinhso.vn/media/live/92B1DFD1EC042E0358662585/index.m3u8",
@@ -5004,7 +5416,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=59",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         },
         {
           "url": "http://live-hq.evgcdn.net/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3u8",
@@ -5032,7 +5446,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4300000
         }
       ]
     },
@@ -5050,7 +5466,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4300000
         }
       ]
     },
@@ -5063,14 +5481,17 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8",
-          "type": "hls",
-          "label": "S1 · VTVgo HLS"
-        },
-        {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=25",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 7080000
+        },
+        {
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8",
+          "type": "hls",
+          "label": "S2 · VTVgo HLS",
+          "maxHeight": 720
         }
       ]
     },
@@ -5085,7 +5506,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=26",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         }
       ]
     },
@@ -5100,7 +5523,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=219",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         }
       ]
     },
@@ -5115,7 +5540,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=220",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
         }
       ]
     },
@@ -5130,7 +5557,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=91",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -5143,17 +5572,20 @@
       "category": "Địa phương",
       "sources": [
         {
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=72",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
+        },
+        {
           "url": "https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 720
         },
         {
           "url": "https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD"
-        },
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=72",
           "type": "hls",
           "label": "S3 · HLS HD"
         }
@@ -5168,17 +5600,20 @@
       "category": "Địa phương",
       "sources": [
         {
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=88",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5771000
+        },
+        {
           "url": "https://live.mediatech.vn/live/285743a79dd21fd4a838894125ec17fd168/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S2 · HLS HD",
+          "maxHeight": 720
         },
         {
           "url": "https://streaming.thainguyentv.vn/hls/livestream.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD"
-        },
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=88",
           "type": "hls",
           "label": "S3 · HLS HD"
         }
@@ -5195,7 +5630,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3438400
         }
       ]
     },
@@ -5243,7 +5680,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -5303,7 +5742,9 @@
         {
           "url": "https://rpn1.bozztv.com/cus01/vchannel1/vchannel3/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2920000
         },
         {
           "url": "https://rpn1.tulixcdn.com/cus01/vchannel1/vchannel3/tracks-v1a1/mono.m3u8",
@@ -5341,7 +5782,8 @@
           "label": "S1 · VTVgo HLS",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080
         }
       ]
     },
@@ -5359,7 +5801,8 @@
           "label": "S1 · VTVgo HLS",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080
         }
       ]
     },
@@ -5377,7 +5820,8 @@
           "label": "S1 · VTVgo HLS",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080
         }
       ]
     },
@@ -5395,7 +5839,8 @@
           "label": "S1 · VTVgo HLS",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080
         }
       ]
     },
@@ -5413,7 +5858,8 @@
           "label": "S1 · VTVgo HLS",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080
         }
       ]
     },
@@ -5431,7 +5877,8 @@
           "label": "S1 · VTVgo HLS",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080
         }
       ]
     },
@@ -5449,7 +5896,8 @@
           "label": "S1 · VTVgo HLS",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080
         }
       ]
     },
@@ -5467,7 +5915,8 @@
           "label": "S1 · VTVgo HLS",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-          }
+          },
+          "maxHeight": 1080
         }
       ]
     },
@@ -5482,7 +5931,9 @@
         {
           "url": "https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3973197
         }
       ]
     },
@@ -5497,7 +5948,9 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5622947
         }
       ]
     },
@@ -5527,7 +5980,8 @@
         {
           "url": "https://fta.ektv.in/live/294/master.m3u8",
           "type": "hls",
-          "label": "S1 · HLS HD"
+          "label": "S1 · HLS HD",
+          "maxHeight": 576
         }
       ]
     },
@@ -5545,7 +5999,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         }
       ]
     },
@@ -5563,7 +6019,9 @@
           "label": "S1 · HLS HD",
           "headers": {
             "User-Agent": "VThanhTivi"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 5787000
         },
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?id=232",
@@ -5593,7 +6051,9 @@
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },
@@ -5606,20 +6066,24 @@
       "category": "Thiếu nhi",
       "sources": [
         {
-          "url": "http://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cn.smil/manifest.mpd",
           "type": "dash",
-          "label": "S2 · MyTV DRM",
+          "label": "S1 · MyTV DRM",
           "clearKeys": {
             "3c20166660a93a75ac77db81567389f7": "3cc1add43aecce3fe31c9c6a2a5b8c21"
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
+        },
+        {
+          "url": "http://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 3438559
         }
       ]
     },
@@ -5632,20 +6096,24 @@
       "category": "Thiếu nhi",
       "sources": [
         {
-          "url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/boomerang.smil/manifest.mpd",
           "type": "dash",
-          "label": "S2 · MyTV DRM",
+          "label": "S1 · MyTV DRM",
           "clearKeys": {
             "b1f0d759e914369db388b3b0dc815971": "5678d317e17007a88a9b9539e4526512"
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
+        },
+        {
+          "url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 3438559
         }
       ]
     },
@@ -5666,7 +6134,9 @@
           },
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
-          }
+          },
+          "maxHeight": 1080,
+          "maxBitrate": 4500000
         }
       ]
     },

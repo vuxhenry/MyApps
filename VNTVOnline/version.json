@@ -1,6 +1,6 @@
 {
-  "version": "4.1.10",
-  "versionCode": 24,
+  "version": "4.1.11",
+  "versionCode": 25,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.10: Loại bỏ hoàn toàn 65 kênh 18+ tích hợp sẵn (ứng dụng sạch; nguồn M3U ngoài có 18+ chỉ xem tạm thời không lưu và tự xóa khi đóng app); tự động đo & chuyển sang nguồn phát có chất lượng nét nhất trên Web, Di động, Máy tính bảng & TV; khắc phục triệt để lỗi không nhận giọng nói chập chờn trên Google TV."
+  "changelog": "VNTVOnline v4.1.11: Chỉnh lại điều khiển Google TV (↑↓ đổi kênh, ← mở thanh điều khiển, → mở giọng nói, chế độ 2 kênh ←→ đổi Màn 1 ↔ Màn 2); hiển thị huy hiệu độ phân giải thực tế đang phát (4K/1080p/720p) cạnh nhãn LIVE; sửa lỗi tìm kiếm giọng nói khi kênh đang tải hoặc lỗi link trên Google TV & mọi thiết bị; đo sẵn độ phân giải/bitrate trong bot cập nhật kênh và tái cấu trúc mã nguồn gọn nhẹ hơn."
 }

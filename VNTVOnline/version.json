@@ -1,6 +1,6 @@
 {
-  "version": "4.1.9",
-  "versionCode": 23,
+  "version": "4.1.10",
+  "versionCode": 24,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.9: Tích hợp sẵn 266 logo kênh dạng WebP siêu nhẹ (96x56px, chỉ ~633 KB) ngay trong ứng dụng, tự động giải mã sẵn và ghim trong RAM giúp mở danh sách kênh và cuộn lên/xuống trên Google TV hiển thị logo tức thì 0ms, mượt 60fps không còn chờ tải mạng hay chớp hình."
+  "changelog": "VNTVOnline v4.1.10: Loại bỏ hoàn toàn 65 kênh 18+ tích hợp sẵn (ứng dụng sạch; nguồn M3U ngoài có 18+ chỉ xem tạm thời không lưu và tự xóa khi đóng app); tự động đo & chuyển sang nguồn phát có chất lượng nét nhất trên Web, Di động, Máy tính bảng & TV; khắc phục triệt để lỗi không nhận giọng nói chập chờn trên Google TV."
 }

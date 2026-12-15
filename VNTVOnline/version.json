@@ -1,6 +1,6 @@
 {
-  "version": "4.1.6",
-  "versionCode": 20,
+  "version": "4.1.7",
+  "versionCode": 21,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.6: Tối ưu thanh điều khiển gọn nhẹ cho Google TV (bỏ nút kênh trước/sau, phát/tạm dừng, chọn nguồn, chất lượng, phụ đề; đưa nút Micro lên phía trước cạnh nút Kênh); tăng tốc cache & giải mã trước (prewarm) logo kênh trong suốt giúp mở danh sách và bấm lên/xuống mượt không còn giật lag; xử lý không còn đứng/giật hình kênh đang phát trong lúc nhận giọng nói."
+  "changelog": "VNTVOnline v4.1.7: Trên Google TV, tinh gọn thanh điều khiển (bỏ nút Yêu thích & Tải lại, đưa nút 2 Kênh lên cạnh Micro, hiển thị logo kênh phía trước tên kênh) và dọn gọn đầu danh sách kênh; phím mũi tên Xuống để tắt/mở thanh điều khiển, mũi tên Lên để bật/tắt tìm kiếm giọng nói; tối ưu nhận diện giọng nói phản hồi gần như tức thì ngay khi kết thúc nói trên mọi thiết bị."
 }

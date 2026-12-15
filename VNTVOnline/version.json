@@ -1,6 +1,6 @@
 {
-  "version": "4.1.8",
-  "versionCode": 22,
+  "version": "4.1.9",
+  "versionCode": 23,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.8: Khắc phục triệt để lỗi tìm kiếm bằng giọng nói lần 2 bị kẹt micro (không nhận giọng nói, phải bật tắt 2-3 lần) trên Google TV, Android và Web — đóng phiên SpeechRecognizer êm trước khi destroy, đồng bộ sessionId tránh xung đột phiên, bổ sung watchdog tự phục hồi micro và hiển thị rõ trạng thái Đang mở micro / Đang nghe."
+  "changelog": "VNTVOnline v4.1.9: Tích hợp sẵn 266 logo kênh dạng WebP siêu nhẹ (96x56px, chỉ ~633 KB) ngay trong ứng dụng, tự động giải mã sẵn và ghim trong RAM giúp mở danh sách kênh và cuộn lên/xuống trên Google TV hiển thị logo tức thì 0ms, mượt 60fps không còn chờ tải mạng hay chớp hình."
 }

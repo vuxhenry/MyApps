@@ -2,5 +2,5 @@
   "version": "4.1.5",
   "versionCode": 19,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.5: Sửa lỗi hiện trùng 2 cảnh báo khi bấm nút Back 1 lần; cập nhật 119 logo kênh trong suốt mới (bỏ khung nền trắng để hiển thị sắc nét hơn); bổ sung logo kênh trong danh sách Google TV/Android TV và viết lại bộ cuộn rAF 60fps mượt mà không giật."
+  "changelog": "VNTVOnline v4.1.5: Tối ưu thanh điều khiển gọn nhẹ cho Google TV (bỏ nút kênh trước/sau, phát/tạm dừng, chọn nguồn, chất lượng, phụ đề; đưa nút Micro ra phía trước ngay cạnh nút Kênh); tăng tốc tải & cache/preload logo kênh chống giật lag khi lướt danh sách; xử lý phát mượt không còn đứng/giật hình kênh đang xem trong lúc tìm kiếm bằng giọng nói."
 }

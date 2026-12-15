@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:05:38.173Z",
+  "generatedAt": "2026-12-14T03:42:05.455Z",
   "remoteM3uUrls": [
     "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/main/vmttv",
     "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/main/tv.m3u",
@@ -25,7 +25,7 @@
       "id": "vtv1",
       "title": "VTV1",
       "tvgId": "vtv1hd.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTV1%20HD.png",
+      "logo": "https://i.ytimg.com/vi/dGohEWXz7Sk/maxresdefault.jpg",
       "category": "VTV",
       "sources": [
         {
@@ -40,7 +40,7 @@
       "id": "vietnam_today",
       "title": "VietNam Today",
       "tvgId": "vietnamtoday.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Vietnam%20Today%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/VietnamToday.jpg",
       "category": "VTV",
       "sources": [
         {
@@ -61,7 +61,7 @@
       "id": "vtv2",
       "title": "VTV2",
       "tvgId": "vtv2hd.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTV2%20HD.png",
+      "logo": "https://i.ytimg.com/vi/Cim-egsLkqw/maxresdefault.jpg",
       "category": "VTV",
       "sources": [
         {
@@ -76,7 +76,7 @@
       "id": "vtv3",
       "title": "VTV3",
       "tvgId": "vtv3hd.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTV3%20HD.png",
+      "logo": "https://i.ytimg.com/vi/4jr8Y13NSME/maxresdefault.jpg",
       "category": "VTV",
       "sources": [
         {
@@ -91,7 +91,7 @@
       "id": "vtv4",
       "title": "VTV4",
       "tvgId": "vtv4hd.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTV4%20HD.png",
+      "logo": "https://i.ytimg.com/vi/Opv4PmUyi8g/maxresdefault.jpg",
       "category": "VTV",
       "sources": [
         {
@@ -106,7 +106,7 @@
       "id": "vtv5-tay-nam-bo",
       "title": "VTV5 Tây Nam Bộ",
       "tvgId": "vtv5hdtnb.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTV5%20T%C3%A2y%20Nam%20B%E1%BB%99%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/maxresdefault.jpg",
       "category": "VTV",
       "sources": [
         {
@@ -136,7 +136,7 @@
       "id": "vtv6",
       "title": "VTV6",
       "tvgId": "vtv6hd.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTV6%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/VTV6.png",
       "category": "VTV",
       "sources": [
         {
@@ -157,7 +157,7 @@
       "id": "vtv7",
       "title": "VTV7",
       "tvgId": "vtv7hd.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTV7%20HD.png",
+      "logo": "https://i.ytimg.com/vi/hWt5JN_B66Y/maxresdefault.jpg",
       "category": "VTV",
       "sources": [
         {
@@ -172,7 +172,7 @@
       "id": "vtv8",
       "title": "VTV8",
       "tvgId": "vtv8hd.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTV8%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/vtv8.jpg",
       "category": "VTV",
       "sources": [
         {
@@ -187,7 +187,7 @@
       "id": "vtv9",
       "title": "VTV9",
       "tvgId": "vtv9hd.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTV9%20HD.png",
+      "logo": "https://i.ytimg.com/vi/APl10jiVAlQ/maxresdefault.jpg",
       "category": "VTV",
       "sources": [
         {
@@ -221,7 +221,7 @@
       "id": "on-vie-giai-tri",
       "title": "VTVCab 1 - ON Vie Giải Trí",
       "tvgId": "onviegiaitri.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab1%20-%20ON%20Vie%20GI%E1%BA%A2I%20TR%C3%8D%20HD.png",
+      "logo": "https://i.ytimg.com/vi/fyT_xa-g-Pk/hq720.jpg",
       "category": "VTVcab",
       "sources": [
         {
@@ -245,7 +245,7 @@
       "id": "on-phim-viet",
       "title": "VTVCab 2 - ON Phim Việt",
       "tvgId": "onphimviet.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab2%20-%20ON%20Phim%20Vi%E1%BB%87t%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/ONPHIMVIET.png",
       "category": "VTVcab",
       "sources": [
         {
@@ -260,7 +260,7 @@
       "id": "on-movies",
       "title": "VTVCab 4 - ON Movies",
       "tvgId": "onmovies.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab4%20-%20ON%20Movies%20HD.png",
+      "logo": "https://i.ytimg.com/vi/NZablQM-L9g/maxresdefault.jpg",
       "category": "VTVcab",
       "sources": [
         {
@@ -284,7 +284,7 @@
       "id": "on-e-channel",
       "title": "VTVCab 5 - ON E Channel",
       "tvgId": "onechannel.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab5%20-%20ON%20E%20Channel%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/onechannel.png",
       "category": "VTVcab",
       "sources": [
         {
@@ -308,7 +308,7 @@
       "id": "on-o2tv",
       "title": "VTVCab 7 - ON O2TV",
       "tvgId": "ono2tv.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab7%20-%20ON%20O2TV%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/ono2tv.png",
       "category": "VTVcab",
       "sources": [
         {
@@ -332,7 +332,7 @@
       "id": "on-bibi",
       "title": "VTVCab 8 - ON BiBi",
       "tvgId": "onbibi.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab8%20-%20ON%20BiBi%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/onbibi.png",
       "category": "VTVcab",
       "sources": [
         {
@@ -356,7 +356,7 @@
       "id": "on-info-tv",
       "title": "VTVCab 9 - ON Info TV",
       "tvgId": "oninfotv.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab9%20-%20ON%20Info%20TV%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/oninfotv.png",
       "category": "VTVcab",
       "sources": [
         {
@@ -371,7 +371,7 @@
       "id": "on-cine",
       "title": "VTVCab 10 - ON Cine",
       "tvgId": "oncine.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab10%20-%20ON%20Cine%20HD.png",
+      "logo": "https://i.ytimg.com/vi/rwhsuTvSXxo/maxresdefault.jpg",
       "category": "VTVcab",
       "sources": [
         {
@@ -395,7 +395,7 @@
       "id": "on-style-tv",
       "title": "VTVCab 12 - ON Style TV",
       "tvgId": "onstyle.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab12%20-%20ON%20Style%20TV%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/onstyle.png",
       "category": "VTVcab",
       "sources": [
         {
@@ -443,7 +443,7 @@
       "id": "on-trending-tv",
       "title": "VTVCab 17 - ON Trending TV",
       "tvgId": "ontrending.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab17%20-%20ON%20Trending%20TV.png",
+      "logo": "https://i.ibb.co/k1ccQNr/vcab17.webp",
       "category": "VTVcab",
       "sources": [
         {
@@ -458,7 +458,7 @@
       "id": "on-vie-dramas",
       "title": "VTVCab 19 - ON Vie DRAMAS",
       "tvgId": "onviedramas.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab19%20-%20ON%20Vie%20DRAMAS%20HD.png",
+      "logo": "https://i.ytimg.com/vi/4SqDlPT8oEI/maxresdefault.jpg",
       "category": "VTVcab",
       "sources": [
         {
@@ -473,7 +473,7 @@
       "id": "on-vfamily",
       "title": "VTVCab 20 - ON VFamily",
       "tvgId": "onvfamily.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab20%20-%20ON%20VFamily%20HD.png",
+      "logo": "https://i.ibb.co/HHfL7Dq/cocab20.webp",
       "category": "VTVcab",
       "sources": [
         {
@@ -497,7 +497,7 @@
       "id": "vtvcab21hd-vtv-cab",
       "title": "VTVcab 21 - On Kids HD",
       "tvgId": "onkids.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/VTVCab21%20-%20ON%20Kids%20HD.png",
+      "logo": "https://assets-vtvcab.gviet.vn/images/v2/channel/20220613/2022061306/onkids5_1675158859.webp",
       "category": "VTVcab",
       "sources": [
         {
@@ -564,7 +564,7 @@
       "id": "arirang",
       "title": "Arirang - Việt Nam",
       "tvgId": "arirang.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/arirang-int.png",
+      "logo": "https://i.ytimg.com/vi/ZqVyukYe4YM/hq720.jpg",
       "category": "Phim & Giải trí",
       "sources": [
         {
@@ -589,7 +589,7 @@
       "id": "cinemaworld",
       "title": "CinemaWorld - Việt Nam",
       "tvgId": "cinemaworldhd.VN",
-      "logo": "https://i.imgur.com/D2qNVZ7.png",
+      "logo": "https://www.voilah.sg/wp-content/uploads/2020/04/cinema-world-2.png",
       "category": "Phim & Giải trí",
       "sources": [
         {
@@ -607,7 +607,7 @@
       "id": "cinemax",
       "title": "Cinemax - Việt Nam",
       "tvgId": "cinemaxhd.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cinemax-us.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/cinemax.png",
       "category": "Phim & Giải trí",
       "sources": [
         {
@@ -655,7 +655,7 @@
       "id": "hbo",
       "title": "HBO - Việt Nam",
       "tvgId": "hbohd.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-us.png",
+      "logo": "https://i.pinimg.com/originals/8b/02/00/8b020050690f955ccb306cdf51324aea.png",
       "category": "Phim & Giải trí",
       "sources": [
         {
@@ -771,7 +771,7 @@
       "id": "5597",
       "title": "TRACE URBAN HD",
       "tvgId": "5597",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-urban-fr.png",
+      "logo": "https://i.imgur.com/DLIbUMx.png",
       "category": "Phim & Giải trí",
       "sources": [
         {
@@ -787,7 +787,7 @@
       "id": "tvb-vietnam",
       "title": "TVB Việt Nam",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Danh%20s%C3%A1ch%20k%C3%AAnh/N%C6%B0%E1%BB%9Bc%20ngo%C3%A0i/%E4%B8%AD%E5%9B%BD/%E6%B8%AF%E6%BE%B3%E5%8F%B0/%E9%A6%99%E6%B8%AF/TVB%2B.png",
+      "logo": "https://tvbaw-na.s3.us-west-1.amazonaws.com/hb/TVB%20Vietnam%20Banner_Side.jpg",
       "category": "Phim & Giải trí",
       "sources": [
         {
@@ -808,7 +808,7 @@
       "id": "tvbvn",
       "title": "TVB VIỆT NAM",
       "tvgId": "tvbvn",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Danh%20s%C3%A1ch%20k%C3%AAnh/N%C6%B0%E1%BB%9Bc%20ngo%C3%A0i/%E4%B8%AD%E5%9B%BD/%E6%B8%AF%E6%BE%B3%E5%8F%B0/%E9%A6%99%E6%B8%AF/TVB%2B.png",
+      "logo": "https://tvbaw-na.s3.us-west-1.amazonaws.com/hb/TVB%20Vietnam%20Banner_Side.jpg",
       "category": "Phim & Giải trí",
       "sources": [
         {
@@ -858,7 +858,7 @@
       "id": "htv-key",
       "title": "HTV Key",
       "tvgId": "htvkey.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/HTV4.png",
+      "logo": "",
       "category": "HTV & HTVC",
       "sources": [
         {
@@ -928,7 +928,7 @@
       "id": "htv3",
       "title": "HTV3",
       "tvgId": "htv3.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/HTV3%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/HTV3.jpg",
       "category": "HTV & HTVC",
       "sources": [
         {
@@ -943,7 +943,7 @@
       "id": "htv4",
       "title": "HTV4 - Đài PTTH Thành Phố Hồ Chí Minh",
       "tvgId": "htv4",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/HTV4.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/HTV4.jpg",
       "category": "HTV & HTVC",
       "sources": [
         {
@@ -961,7 +961,7 @@
       "id": "htv5-bchannel",
       "title": "HTV5 | BChannel",
       "tvgId": "anvienhd.VN",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/HTV5.jpg",
       "category": "HTV & HTVC",
       "sources": [
         {
@@ -1090,7 +1090,7 @@
       "id": "htvc-thuan-viet",
       "title": "HTVC Thuần Việt",
       "tvgId": "htvcthuanviethd.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/HTVC%20Thu%E1%BA%A7n%20Vi%E1%BB%87t.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/htvcthuanviet.png",
       "category": "HTV & HTVC",
       "sources": [
         {
@@ -1932,7 +1932,7 @@
       "id": "abc-news",
       "title": "ABC News - Tiếng Anh",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/abc-news-us.png",
+      "logo": "",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2121,7 +2121,7 @@
       "id": "animal-planet-vn",
       "title": "Animal Planet - Việt Nam",
       "tvgId": "animalhd.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/animal-planet-us.png",
+      "logo": "https://vnepg.site/logos/143.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2162,7 +2162,7 @@
       "id": "afn",
       "title": "Asian Food Network",
       "tvgId": "afnhd",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Asian%20Food%20Network.png",
+      "logo": "https://i.vimeocdn.com/video/852785228-36403e3d29153c02a4acfcf0ca4182b0be0bef3e5b43355eafc33614ee972a9b-d?f=webp",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2177,7 +2177,7 @@
       "id": "axn",
       "title": "AXN - Việt Nam",
       "tvgId": "axnhd.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/axn-es.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/axn.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2210,7 +2210,7 @@
       "id": "bbcearth",
       "title": "BBC Earth - Việt Nam",
       "tvgId": "bbc.earth.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/bbc-earth-ca.png",
+      "logo": "https://i.ytimg.com/vi/0jFG4yuzMRo/maxresdefault.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2228,7 +2228,7 @@
       "id": "bbclifestyle",
       "title": "BBC Lifestyle - Việt Nam",
       "tvgId": "bbc.lifestyle.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/BBC%20Lifestyle%20HD.png",
+      "logo": "https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch502_425_305",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2246,7 +2246,7 @@
       "id": "bbcworldnews",
       "title": "BBC World News",
       "tvgId": "bbcworldnews",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png",
+      "logo": "https://i.ytimg.com/vi/jL2fsQB9J-g/maxresdefault.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2272,7 +2272,7 @@
       "id": "bbcnews",
       "title": "BBC World News - Việt Nam",
       "tvgId": "bbc.news.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png",
+      "logo": "",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2351,7 +2351,7 @@
       "id": "cgtn",
       "title": "CGTN",
       "tvgId": "cgtn",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-int.png",
+      "logo": "https://i.ytimg.com/vi/twB_6GV5AM8/hq720.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2371,7 +2371,7 @@
       "id": "cgtn",
       "title": "CGTN - China Global Television Network",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-int.png",
+      "logo": "",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2401,7 +2401,7 @@
       "id": "cgtndocumentary",
       "title": "CGTN Documentary",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-documentary-int.png",
+      "logo": "https://i.ytimg.com/vi/QbB9p0LDAyE/maxresdefault.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2436,7 +2436,7 @@
       "id": "cgtn-english",
       "title": "CGTN Documentary - China Global Television Network",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-documentary-int.png",
+      "logo": "",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2483,7 +2483,7 @@
       "id": "channelnewsasia",
       "title": "Channel News Asia - Việt Nam",
       "tvgId": "cna.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/cna-sg.png",
+      "logo": "https://onecms-res.cloudinary.com/image/upload/v1673978069/mediacorp/corporate/inline-images/CNA__370x180.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2528,7 +2528,7 @@
       "id": "cnn",
       "title": "CNN - Tiếng Anh",
       "tvgId": "cnn.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png",
+      "logo": "https://deadline.com/wp-content/uploads/2020/09/CNN-Logo.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2557,7 +2557,7 @@
       "id": "da-nangtv1-hd",
       "title": "DaNangTV1 HD",
       "tvgId": "danang1.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/DRT%20-%20Da%20Nang%20TV/DRT1%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20%C4%90%C3%A0%20N%E1%BA%B5ng%201%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/ĐNRT1.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2582,7 +2582,7 @@
       "id": "da-nangtv2-hd",
       "title": "DaNangTV2 HD",
       "tvgId": "danang2.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/DRT%20-%20Da%20Nang%20TV/DRT2%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20%C4%90%C3%A0%20N%E1%BA%B5ng%202%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/DNRT2_logo.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2710,7 +2710,7 @@
       "id": "dmax",
       "title": "Dmax - Việt Nam",
       "tvgId": "dmax.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/DMAX%20HD.png",
+      "logo": "https://i.imgur.com/vHmt91V.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2743,7 +2743,7 @@
       "id": "dw",
       "title": "DW",
       "tvgId": "dw",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dw-de.png",
+      "logo": "https://i.ytimg.com/vi/puzK9XqJ6-Y/hq720.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2766,7 +2766,7 @@
       "id": "dw",
       "title": "DW - Deutsche Welle  - Việt Nam",
       "tvgId": "dw.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dw-de.png",
+      "logo": "",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2786,7 +2786,7 @@
       "id": "ebse",
       "title": "EBS E",
       "tvgId": "",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/27/EBS_English_logo.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/EBS_English_logo.svg/2560px-EBS_English_logo.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2801,7 +2801,7 @@
       "id": "ebs1",
       "title": "EBS1",
       "tvgId": "",
-      "logo": "https://i.imgur.com/u8DR5HZ.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/2560px-EBS_1TV_Logo.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2821,7 +2821,7 @@
       "id": "ebs2",
       "title": "EBS2",
       "tvgId": "",
-      "logo": "https://i.imgur.com/Schr1Mk.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/724px-EBS_2TV_Logo.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2901,7 +2901,7 @@
       "id": "ewtnus",
       "title": "EWTN Asia-Pacific",
       "tvgId": "EWTN.us",
-      "logo": "https://i.imgur.com/sua70RO.png",
+      "logo": "https://i.imgur.com/KvpMbkd.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2917,7 +2917,7 @@
       "id": "fashiontv",
       "title": "Fashion - Việt Nam",
       "tvgId": "fashionhd.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/fashion-tv-es.png",
+      "logo": "https://m.media-amazon.com/images/I/91B05VQC2kL.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -2992,7 +2992,7 @@
       "id": "foxnews",
       "title": "FOX NEWS",
       "tvgId": "",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/67/Fox_News_Channel_logo.svg",
+      "logo": "https://i.postimg.cc/TKWPWsXt/Fox-News-Channel.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3007,7 +3007,7 @@
       "id": "france24",
       "title": "France 24 - Việt Nam",
       "tvgId": "france24eng.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/France%2024.png",
+      "logo": "https://m.media-amazon.com/images/I/81oryzEMf-L.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3027,7 +3027,7 @@
       "id": "300093",
       "title": "FRANCE 24 FRENCH",
       "tvgId": "300093",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/France%2024.png",
+      "logo": "https://i.imgur.com/u8N6uoj.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3042,7 +3042,7 @@
       "id": "g1sbs",
       "title": "G1 SBS",
       "tvgId": "",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/38/G1_broadcasting_logo.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/G1_broadcasting_logo.svg/220px-G1_broadcasting_logo.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3087,7 +3087,7 @@
       "id": "hanoi-tv1-hd",
       "title": "HanoiTV1 HD",
       "tvgId": "hanoi1.VN",
-      "logo": "https://i.imgur.com/Je3K25E.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/H1.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3107,7 +3107,7 @@
       "id": "hanoi-tv2-hd",
       "title": "HanoiTV2 HD",
       "tvgId": "hanoi2.VN",
-      "logo": "https://i.imgur.com/szivqh2.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/H2.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3127,7 +3127,7 @@
       "id": "hgtv",
       "title": "HGTV - Việt Nam",
       "tvgId": "hgtv.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hgtv-de.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/hgtv.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3200,7 +3200,7 @@
       "id": "jtvsbs",
       "title": "JTV SBS",
       "tvgId": "",
-      "logo": "https://i.imgur.com/byss0Ld.png",
+      "logo": "https://blog.kakaocdn.net/dn/dgAKcE/btqD2vhp2j9/M1I8IENWa6vJk6zGjOWgv1/img.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3238,7 +3238,7 @@
       "id": "kix",
       "title": "Kix - Việt Nam",
       "tvgId": "kix.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Kix%20HD.png",
+      "logo": "https://static.wikia.nocookie.net/logos/images/2/26/KIX.png/revision/latest/scale-to-width-down/1200?cb=20211017094335&path-prefix=vi",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3331,7 +3331,7 @@
       "id": "lovenature",
       "title": "Love Nature 4K",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png",
+      "logo": "https://blueantmedia.com/wp-content/uploads/2025/02/LoveNature2024_Logo_Coral-300x119.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3361,7 +3361,7 @@
       "id": "mbc",
       "title": "MBC",
       "tvgId": "",
-      "logo": "https://i.imgur.com/uR0gScb.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Munhwa_Broadcasting_Company.svg/1200px-Munhwa_Broadcasting_Company.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3381,7 +3381,7 @@
       "id": "mbcamerica",
       "title": "MBC",
       "tvgId": "mbcamerica",
-      "logo": "https://i.imgur.com/RRc23ra.png",
+      "logo": "https://img.imbc.com/commons/2018/image/main/mbc-logo.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3396,7 +3396,7 @@
       "id": "mbcchuncheon",
       "title": "MBC Chuncheon",
       "tvgId": "",
-      "logo": "https://i.imgur.com/RRc23ra.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Munhwa_Broadcasting_Company.svg/1200px-Munhwa_Broadcasting_Company.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3411,7 +3411,7 @@
       "id": "mbcchungbuk",
       "title": "MBC Chungbuk",
       "tvgId": "",
-      "logo": "https://i.imgur.com/RRc23ra.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Munhwa_Broadcasting_Company.svg/1200px-Munhwa_Broadcasting_Company.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3426,7 +3426,7 @@
       "id": "mbcdaegu",
       "title": "MBC Daegu",
       "tvgId": "",
-      "logo": "https://i.imgur.com/RRc23ra.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Munhwa_Broadcasting_Company.svg/1200px-Munhwa_Broadcasting_Company.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3441,7 +3441,7 @@
       "id": "mbcjeju",
       "title": "MBC Jeju",
       "tvgId": "",
-      "logo": "https://i.imgur.com/RRc23ra.png",
+      "logo": "https://jejumbc.com/main/images/news/jj1.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3456,7 +3456,7 @@
       "id": "mbcmokpo",
       "title": "MBC Mokpo",
       "tvgId": "",
-      "logo": "https://i.imgur.com/RRc23ra.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Munhwa_Broadcasting_Company.svg/1200px-Munhwa_Broadcasting_Company.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3471,7 +3471,7 @@
       "id": "mbcyeosu",
       "title": "MBC Yeosu",
       "tvgId": "",
-      "logo": "https://i.imgur.com/RRc23ra.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Munhwa_Broadcasting_Company.svg/1200px-Munhwa_Broadcasting_Company.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3516,7 +3516,7 @@
       "id": "news24",
       "title": "News24",
       "tvgId": "",
-      "logo": "https://i.imgur.com/eG33jue.png",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/News24_logo.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3546,7 +3546,7 @@
       "id": "nhk",
       "title": "NHK World Japan - Việt Nam",
       "tvgId": "nhkworld.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/NHK%20World%20Japan.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/nhkworld.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3567,7 +3567,7 @@
       "id": "nhkworldpremium",
       "title": "NHK WORLD PREMIUM",
       "tvgId": "NHKWorldPremium",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/NHK%20World%20Japan.png",
+      "logo": "https://i.imgur.com/4ESi2La.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3583,7 +3583,7 @@
       "id": "outdoor",
       "title": "Outdoor Channel",
       "tvgId": "outdoor",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/outdoor-channel-au.png",
+      "logo": "https://images.fptplay53.net/media/channels/icon_channel_outdoor-channel_165649323545.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3628,7 +3628,7 @@
       "id": "rai1",
       "title": "Rai 1",
       "tvgId": "rai1",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-1-it.png",
+      "logo": "https://static.wikia.nocookie.net/logos/images/1/1c/Rai_1_2016.png/revision/latest?cb=20240816130811&path-prefix=vi",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3673,7 +3673,7 @@
       "id": "telesurenglish",
       "title": "TeleSUR English",
       "tvgId": "",
-      "logo": "https://i.imgur.com/P50VjRX.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TeleSUR_logo_%28textless%29.svg/1920px-TeleSUR_logo_%28textless%29.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3688,7 +3688,7 @@
       "id": "tlc",
       "title": "Travel Living Channel - TLC - Việt Nam",
       "tvgId": "tlchd.VN",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tlc-de.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/1280px-TLC_Logo.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3711,7 +3711,7 @@
       "id": "tvchosun",
       "title": "TV Chosun",
       "tvgId": "",
-      "logo": "https://i.imgur.com/62EwaCG.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/TV_Chosun_Logo_%28English%29.svg/1280px-TV_Chosun_Logo_%28English%29.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3729,7 +3729,7 @@
       "id": "tvchosun2",
       "title": "TV Chosun 2",
       "tvgId": "",
-      "logo": "https://i.imgur.com/Ev5JoBJ.png",
+      "logo": "https://www.bntnews.co.kr/data/bnt/image/201811/ab30063c0cd3b45d2fec9cd829c428e5.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3763,7 +3763,7 @@
       "id": "tvk",
       "title": "TVK",
       "tvgId": "",
-      "logo": "https://i.imgur.com/1b1TM8e.png",
+      "logo": "https://i.imgur.com/BIBHaGo.jpg",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3778,7 +3778,7 @@
       "id": "tvn",
       "title": "TVN",
       "tvgId": "",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/67/Logo_tvN.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/83/TVN_Logo.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3811,7 +3811,7 @@
       "id": "virginmediafourie",
       "title": "Virgin Media Four",
       "tvgId": "VirginMediaFour.ie",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/ireland/virgin-media-four-ie.png",
+      "logo": "https://i.ytimg.com/vi/QZZijZXNeqo/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLC-WbMQHFRNT0NZEmZ7Wngm4na2TQ",
       "category": "Quốc tế",
       "sources": [
         {
@@ -3832,7 +3832,7 @@
       "id": "virginmediathreeie",
       "title": "Virgin Media Three",
       "tvgId": "VirginMediaThree.ie",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/ireland/virgin-media-three-ie.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/Virgin_Media_Three_logo_2018.svg/3840px-Virgin_Media_Three_logo_2018.svg.png",
       "category": "Quốc tế",
       "sources": [
         {
@@ -4348,7 +4348,7 @@
       "id": "bacninh",
       "title": "BTV - Báo và PTTH Thành Phố Bắc Ninh",
       "tvgId": "bacninh",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/BTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20B%E1%BA%AFc%20Ninh%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/BTVBACNINH.jpg",
       "category": "Địa phương",
       "sources": [
         {
@@ -4396,7 +4396,7 @@
       "id": "ctv-hd-th-ca-mau",
       "title": "CTV HD | TH Cà Mau",
       "tvgId": "camau.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau%20HD/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau%20HD.png",
+      "logo": "https://i.ytimg.com/vi/ESIlLqXKqyM/maxresdefault.jpg",
       "category": "Địa phương",
       "sources": [
         {
@@ -4503,7 +4503,7 @@
       "id": "hy-hd-hung-yen",
       "title": "HY HD | TH Hưng Yên",
       "tvgId": "hungyen.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/HYTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20H%C6%B0ng%20Y%C3%AAn%20HD.png",
+      "logo": "https://hungyentv.vn/templates/frontend/hytv/Assets/img/truyenhinh.jpg",
       "category": "Địa phương",
       "sources": [
         {
@@ -4523,7 +4523,7 @@
       "id": "khanhhoa",
       "title": "KTV HD - Báo và PTTH Khánh Hòa",
       "tvgId": "khanhhoa",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/KTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20Kh%C3%A1nh%20H%C3%B2a%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/KTV_KhanhHoa.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -4538,7 +4538,7 @@
       "id": "ntv-hd-ninh-thuan",
       "title": "KTV1 HD | TH Khánh Hòa",
       "tvgId": "khanhhoa1.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/KTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20Kh%C3%A1nh%20H%C3%B2a%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/KTV1_KhanhHoa.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -4568,7 +4568,7 @@
       "id": "lstv-hd-lang-son",
       "title": "LSTV HD | TH Lạng Sơn",
       "tvgId": "langson.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/LSTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20L%E1%BA%A1ng%20S%C6%A1n%20HD/LSTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20L%E1%BA%A1ng%20S%C6%A1n%20HD.png",
+      "logo": "https://langsontv.vn/templates/frontend/lstv/Assets/img/video_bg.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -4593,7 +4593,7 @@
       "id": "laichau",
       "title": "LTV - Báo Lai Châu",
       "tvgId": "laichau",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/BLCTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20B%C3%A1o%20Lai%20Ch%C3%A2u%20HD.png",
+      "logo": "https://images.fptplay53.net/media/channels/icon_channel_lai-chau_165649245279.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -4613,7 +4613,7 @@
       "id": "lamdong1",
       "title": "LTV1 HD - Báo và PTTH Lâm Đồng",
       "tvgId": "lamdong1",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/LTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20L%C3%A2m%20%C4%90%E1%BB%93ng%20HD/LTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20L%C3%A2m%20%C4%90%E1%BB%93ng%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/LTV1.jpg",
       "category": "Địa phương",
       "sources": [
         {
@@ -4736,7 +4736,7 @@
       "id": "qpvn",
       "title": "QPVN HD",
       "tvgId": "qpvnhd",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/TV360/QPVN%20-%20Qu%E1%BB%91c%20ph%C3%B2ng%20Vi%E1%BB%87t%20Nam.png",
+      "logo": "https://i.ytimg.com/vi/sFLUmdwp0Z8/maxresdefault.jpg",
       "category": "Địa phương",
       "sources": [
         {
@@ -4751,7 +4751,7 @@
       "id": "qrtv-hd-quang-tri",
       "title": "QRTV HD | TH Quảng Trị",
       "tvgId": "quangtri.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/QRTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20Qu%E1%BA%A3ng%20Tr%E1%BB%8B%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/QTTV.jpg",
       "category": "Địa phương",
       "sources": [
         {
@@ -4767,7 +4767,7 @@
       "id": "qtv3-hd-quang-ninh",
       "title": "QTV3 HD | TH Quảng Ninh",
       "tvgId": "quangninh3.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/QTV3%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20Qu%E1%BA%A3ng%20Ninh%203.png",
+      "logo": "https://i.ytimg.com/vi/cTNt-U1akXw/hq720.jpg",
       "category": "Địa phương",
       "sources": [
         {
@@ -4782,7 +4782,7 @@
       "id": "ptq-hd-quang-ngai",
       "title": "QuangNgaiTV1 | TH Quảng Ngãi",
       "tvgId": "quangngai.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/S%E1%BB%B1%20ki%E1%BB%87n/PTQ%20-%20TH%20Qu%E1%BA%A3ng%20Ng%C3%A3i%20HD%20(B%E1%BA%A3n%20ti%E1%BA%BFp%20s%C3%B3ng).png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/QNgTV1_QuangNgai.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -4882,7 +4882,7 @@
       "id": "stv-hd-son-la",
       "title": "STV HD | TH Sơn La",
       "tvgId": "sonla.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/STV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20S%C6%A1n%20La%20HD/STV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20S%C6%A1n%20La%20HD.png",
+      "logo": "https://media.sonlatv.vn/upload/files/image/Back-TH-1.jpg",
       "category": "Địa phương",
       "sources": [
         {
@@ -4920,7 +4920,7 @@
       "id": "vinhlong1",
       "title": "TH Vĩnh Long 1",
       "tvgId": "vinhlong1hd",
-      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/THVL1.webp",
+      "logo": "https://static.wikia.nocookie.net/logos/images/2/23/THVL1_logo.png/revision/latest?cb=20220410232326&path-prefix=vi",
       "category": "Địa phương",
       "sources": [
         {
@@ -4944,7 +4944,7 @@
       "id": "vinhlong2",
       "title": "TH Vĩnh Long 2",
       "tvgId": "vinhlong2hd",
-      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/THVL2.webp",
+      "logo": "https://static.wikia.nocookie.net/logos/images/b/b6/THVL2_logo.png/revision/latest?cb=20230219024829&path-prefix=vi",
       "category": "Địa phương",
       "sources": [
         {
@@ -5015,7 +5015,7 @@
       "id": "thdt2-hd-th-dong-thap",
       "title": "THĐT2 HD | TH Đồng Tháp",
       "tvgId": "dongthap2.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/TH%C4%90T2%20-%20K%C3%AAnh%20mi%E1%BB%81n%20T%C3%A2y%20HD.png",
+      "logo": "https://images.fptplay53.net/media/channels/icon_channel_mien-tay-thdt2_165666993738.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -5040,7 +5040,7 @@
       "id": "thlc-hd-lao-cai",
       "title": "THLC HD | TH Lào Cai",
       "tvgId": "laocai.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/THLC%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20L%C3%A0o%20Cai/THLC%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20L%C3%A0o%20Cai%20HD.png",
+      "logo": "https://lichphatsongtivi.com/storage/images/thumbnails/lich-phat-song-thlc.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -5060,7 +5060,7 @@
       "id": "haiphong",
       "title": "THP HD - Báo và PTTH Hải Phòng",
       "tvgId": "haiphong",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/THP%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20H%E1%BA%A3i%20Ph%C3%B2ng.png",
+      "logo": "https://r2.epg.io.vn/2026-09-17/101.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -5085,7 +5085,7 @@
       "id": "haiphong3",
       "title": "THP3 - Báo và PTTH Hải Phòng",
       "tvgId": "haiphong3",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/THP3%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/THP3.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -5196,7 +5196,7 @@
       "id": "tayninhtv",
       "title": "TN HD | TH Tây Ninh",
       "tvgId": "tayninh1.VN",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh%20HD/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/TayNinhTV.jpg",
       "category": "Địa phương",
       "sources": [
         {
@@ -5299,7 +5299,7 @@
       "id": "vbstv",
       "title": "VBS TV",
       "tvgId": "",
-      "logo": "https://i.imgur.com/kKGIAgv.png",
+      "logo": "https://vbstelevision.com/wp-content/uploads/2022/01/1.png",
       "category": "Địa phương",
       "sources": [
         {
@@ -5583,7 +5583,7 @@
       "id": "sctv2",
       "title": "SCTV2 - TODAY TV",
       "tvgId": "sctv2hd",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV2%20HD.png",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/SCTV2TODAYTV.jpg",
       "category": "SCTV",
       "sources": [
         {
@@ -5649,7 +5649,7 @@
       "id": "cartoon",
       "title": "Cartoon Network HD",
       "tvgId": "cartoonhd",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cartoon-network-us.png",
+      "logo": "https://freight.cargo.site/w/1200/i/3cf72163d993c4d87263e6d4990ec4ccdd1e14b09ce89e6e35dee1de83ef4985/CN.jpg",
       "category": "Thiếu nhi",
       "sources": [
         {
@@ -5675,7 +5675,7 @@
       "id": "boomerang",
       "title": "Cartoonito",
       "tvgId": "boomerang",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/cartoonito-it.png",
+      "logo": "https://1000logos.net/wp-content/uploads/2023/10/Cartoonito-Logo.jpg",
       "category": "Thiếu nhi",
       "sources": [
         {
@@ -6416,7 +6416,7 @@
       "id": "adult-penthousegoldhd",
       "title": "Penthouse Gold HD",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/romania/penthouse-gold-ro.png",
+      "logo": "https://img.logo-cdn.cc/adult.png",
       "category": "🔒 Adult 18+",
       "isPrivate": true,
       "sources": [
@@ -6439,7 +6439,7 @@
       "id": "adult-penthouserealitytvhd",
       "title": "Penthouse Reality TV HD",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bulgaria/penthouse-reality-tv-bang-bros-bg.png",
+      "logo": "https://img.logo-cdn.cc/adult.png",
       "category": "🔒 Adult 18+",
       "isPrivate": true,
       "sources": [
@@ -6462,7 +6462,7 @@
       "id": "adult-penthouseaftermidnight",
       "title": "Penthouse After Midnight",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/penthouse-tv-ca.png",
+      "logo": "https://img.logo-cdn.cc/adult.png",
       "category": "🔒 Adult 18+",
       "isPrivate": true,
       "sources": [
@@ -6485,7 +6485,7 @@
       "id": "adult-penthouseblack",
       "title": "Penthouse Black",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/penthouse-tv-ca.png",
+      "logo": "https://img.logo-cdn.cc/adult.png",
       "category": "🔒 Adult 18+",
       "isPrivate": true,
       "sources": [
@@ -6508,7 +6508,7 @@
       "id": "adult-penthousepassionhd",
       "title": "Penthouse Passion HD",
       "tvgId": "",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/romania/penthouse-passion-ro.png",
+      "logo": "https://img.logo-cdn.cc/adult.png",
       "category": "🔒 Adult 18+",
       "isPrivate": true,
       "sources": [

@@ -1,12 +1,12 @@
 {
-  "version": "1.3.3",
-  "tag": "v1.3.3",
-  "versionCode": 9,
+  "version": "1.4.0",
+  "tag": "v1.4.0",
+  "versionCode": 10,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNDictionary/VNDictionary.apk",
-  "apkSize": 22945114,
+  "apkSize": 22956503,
   "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNDictionary/vndictionary-web-ota.zip",
-  "bundleSize": 18317536,
-  "checksum": "58a24c15f521f02339bcdd45965f7b7ceaf6f86fa8332463a754753aba9358a3",
-  "changelog": "VNDictionary v1.3.3: Tách kênh cập nhật OTA & file cài APK sang kho công khai vuxhenry/MyApps/VNDictionary (cho phép kho mã nguồn để Private), bổ sung nhận diện giọng nói native Android và xác minh SHA-256 OTA.",
-  "publishedAt": "2026-12-13T18:51:23.172Z"
+  "bundleSize": 18329464,
+  "checksum": "7c666d038368bf607c09845144db6e74a38b08891db948ff1fa5ce23914b3066",
+  "changelog": "VNDictionary v1.4.0: Hình ảnh minh họa trực quan (Wikipedia/Wikimedia + Flashcard), từ điển Anh–Anh (Learner), bảng chia động từ & họ từ, cụm động từ/Collocations, 4 bộ từ chuyên đề offline (IELTS, TOEIC, CNTT, Giao tiếp) và tự động kết thúc thu âm khi ngừng nói.",
+  "publishedAt": "2026-12-15T09:48:14.269Z"
 }

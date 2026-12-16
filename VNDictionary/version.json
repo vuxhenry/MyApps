@@ -2,11 +2,11 @@
   "version": "1.4.0",
   "tag": "v1.4.0",
   "versionCode": 10,
-  "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNDictionary/VNDictionary.apk",
+  "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/5fceb139e668a9b3afddc877cb49c4d37ceca70e/VNDictionary/VNDictionary.apk",
   "apkSize": 22956524,
-  "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNDictionary/vndictionary-web-ota.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/5fceb139e668a9b3afddc877cb49c4d37ceca70e/VNDictionary/vndictionary-web-ota.zip",
   "bundleSize": 18364586,
   "checksum": "f099b836395570d4df0fcc7a82678e273ced7fae7da463be8fa166040d0e8559",
   "changelog": "VNDictionary v1.4.0: Hình ảnh minh họa từ vựng, từ điển Anh-Anh (Learner), bảng động từ bất quy tắc / họ từ / collocations, bộ thẻ ôn luyện theo chủ đề và cải tiến nhận diện giọng nói.",
-  "publishedAt": "2026-12-16T10:26:02.585Z"
+  "publishedAt": "2026-12-16T10:27:54.544Z"
 }

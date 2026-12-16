@@ -1,6 +1,6 @@
 {
-  "version": "4.1.15",
-  "versionCode": 29,
+  "version": "4.2.0",
+  "versionCode": 30,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.15: Trên Google TV, bỏ khung nền số thứ tự kênh và bổ sung lại nút chọn nguồn phát (S1/S2...) ngay trước nút Cài đặt trên thanh điều khiển; chặn hoàn toàn Gboard tự bật đè lên bàn phím ảo trong phần thêm nguồn M3U và loại bỏ triệt để hiện tượng loop phím D-Pad."
+  "changelog": "VNTVOnline v4.2.0: Tích hợp VPN bảo mật DNS cục bộ (DNS-over-HTTPS — Cloudflare 1.1.1.1 / Google 8.8.8.8 / Quad9 9.9.9.9) chạy trực tiếp trên thiết bị không cần máy chủ VPN ngoài, hỗ trợ bật/tắt ngay trong Cấu hình → Hệ thống & Cloud, không làm chậm luồng video 4K/1080p."
 }

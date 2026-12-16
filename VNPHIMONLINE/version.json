@@ -1,13 +1,13 @@
 {
-  "version": "1.0.0",
-  "tag": "v1.0.0",
-  "versionCode": 1,
+  "version": "1.1.0",
+  "tag": "v1.1.0",
+  "versionCode": 2,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-  "apkSize": 3453318,
-  "apkSha256": "0b6425ff26c594f13816a8e7cca9c37bf9a423fcce2404aa7a4f0638ccda7148",
+  "apkSize": 3579405,
+  "apkSha256": "cb7e7cca24ba6838d52a1a2be5972f427182e5b426f31b592b5265cb48e3abfe",
   "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/vnphimonline-web-ota.zip",
-  "bundleSize": 293196,
-  "checksum": "839845114fe168546a38aeaa416aeba0a02ae965e82a6f8d94a4d59bb273a47c",
-  "changelog": "Xem phim Online v1.0.0: Hỗ trợ điện thoại Android, máy tính bảng & Google TV (điều khiển Remote D-Pad), 8 nguồn phim VOD (KKPhim, NguonC, VSMOV, Archive.org, OPhim, Mầm Phim, HihiPhim, NguonPhime), sắp xếp theo năm mới nhất từ Âu Mỹ đến Châu Á, giải bọc video ẩn trong ảnh PNG và cập nhật OTA tự động.",
-  "publishedAt": "2026-12-16T10:07:09.963Z"
+  "bundleSize": 310917,
+  "checksum": "d72d25a4deee270234429beeb9c1f8086fc6d3e38a994696878acd7cfe9010e6",
+  "changelog": "Xem phim Online v1.1.0: Nâng cấp lớn cho Google TV & Di động — Trình phát tùy chỉnh (TV Leanback HUD, tua gia tốc D-pad, hẹn giờ tắt, bỏ qua Intro +85s, cử chỉ cảm ứng ±10s/2x/độ sáng/âm lượng, khóa màn hình, PiP native, MediaSession), giao diện TV Left Rail + Hero Spotlight + Tìm kiếm giọng nói, thanh điều hướng dưới đáy & bộ lọc Bottom Sheet trên di động, hàng Tiếp tục xem + Thư viện + Đồng bộ thiết bị, lọc bỏ hoạt hình ở tab Âu Mỹ → Châu Á, đồng bộ icon Android/TV/iOS, và sửa toàn diện Fullscreen/Back/KeepScreenOn.",
+  "publishedAt": "2026-12-16T10:42:48.480Z"
 }

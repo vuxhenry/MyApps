@@ -1,6 +1,6 @@
 {
-  "version": "4.1.14",
-  "versionCode": 28,
+  "version": "4.1.15",
+  "versionCode": 29,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.1.14: Trên Google TV, sửa lỗi loop giọng nói khi bấm nhầm 2 lần phím mũi tên phải; nâng cấp bàn phím ảo nhập nguồn M3U có con trỏ dịch Đầu/Trái/Phải/Cuối và chống crash hệ thống khi sửa link dài; làm nổi bật số kênh & tăng cỡ chữ tên kênh trên thanh điều khiển, ẩn nhãn EXO và bỏ giờ sau chữ Tiếp; xử lý chống lỗi HTTP 429 khi thêm danh sách M3U ngoài và gỡ hoàn toàn nguồn K11/K12/K13.m3u."
+  "changelog": "VNTVOnline v4.1.15: Trên Google TV, bỏ khung nền số thứ tự kênh và bổ sung lại nút chọn nguồn phát (S1/S2...) ngay trước nút Cài đặt trên thanh điều khiển; chặn hoàn toàn Gboard tự bật đè lên bàn phím ảo trong phần thêm nguồn M3U và loại bỏ triệt để hiện tượng loop phím D-Pad."
 }

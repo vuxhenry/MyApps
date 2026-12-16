@@ -3,10 +3,10 @@
   "tag": "v1.4.0",
   "versionCode": 10,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNDictionary/VNDictionary.apk",
-  "apkSize": 22956503,
+  "apkSize": 22956524,
   "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNDictionary/vndictionary-web-ota.zip",
-  "bundleSize": 18329464,
-  "checksum": "7c666d038368bf607c09845144db6e74a38b08891db948ff1fa5ce23914b3066",
-  "changelog": "VNDictionary v1.4.0: Hình ảnh minh họa trực quan (Wikipedia/Wikimedia + Flashcard), từ điển Anh–Anh (Learner), bảng chia động từ & họ từ, cụm động từ/Collocations, 4 bộ từ chuyên đề offline (IELTS, TOEIC, CNTT, Giao tiếp) và tự động kết thúc thu âm khi ngừng nói.",
-  "publishedAt": "2026-12-15T09:48:14.269Z"
+  "bundleSize": 18329469,
+  "checksum": "95ae23392fc8b775bf05e272dbf3515c185ca845c1cb00442c90696d3ff985ca",
+  "changelog": "VNDictionary v1.4.0: Hình ảnh minh họa từ vựng, từ điển Anh-Anh (Learner), bảng động từ bất quy tắc / họ từ / collocations, bộ thẻ ôn luyện theo chủ đề và cải tiến nhận diện giọng nói.",
+  "publishedAt": "2026-12-16T10:20:05.633Z"
 }

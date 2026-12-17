@@ -1,13 +1,13 @@
 {
   "version": "1.2.0",
   "tag": "v1.2.0",
-  "versionCode": 2,
+  "versionCode": 3,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-  "apkSize": 4668630,
-  "apkSha256": "f5d0684e61bcb0deaf3db5103d6df6e76b3cd11696bf1215cdaa398343b9ca2e",
+  "apkSize": 3580440,
+  "apkSha256": "7fe9f8a1852374601d46592ac432943d2f184a33ec6c1a30aabe6c0288aa1c52",
   "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/vnphimonline-web-ota.zip",
   "bundleSize": 312749,
-  "checksum": "b33c0bce4a6fb6cc2ed92626d5bc55a03f2a9f348e1474237db6bd8fa0e9b019",
-  "changelog": "Xem phim Online v1.2.1 (Web OTA): Sửa lỗi treo \"Đang tải luồng video\" trên Android/Google TV (URL tương đối HLS bị CapacitorHttp proxy làm sai); tự động chuyển chế độ phát khi luồng lỗi/chậm; ẩn thanh header trên Google TV; cho phép thu gọn/mở rộng Sidebar (nút trên sidebar hoặc phím Menu của remote).",
-  "publishedAt": "2026-12-17T11:06:04.964Z"
+  "checksum": "e4ea310a182ea56f5c171478b63365009148bd7666dc6ae61e746b2bc0860fd1",
+  "changelog": "Xem phim Online v1.2.0 (APK Release + Web): Sửa điều khiển D-pad/OK & nút Play trên Google TV (MainActivity.java + JS); sửa lỗi treo \"Đang tải luồng video\" trên Android/TV; ẩn thanh header trên TV; Sidebar trái thu gọn/mở rộng; mặc định Phim mới cập nhật & thẻ phim ~2/3 gọn nhẹ; tự động chọn chế độ phát (HLS/MP4/Nhúng).",
+  "publishedAt": "2026-12-17T18:13:32.839Z"
 }

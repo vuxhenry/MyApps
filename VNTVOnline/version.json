@@ -1,6 +1,6 @@
 {
-  "version": "4.2.1",
-  "versionCode": 31,
+  "version": "4.2.2",
+  "versionCode": 32,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.2.1: Khắc phục lỗi chứng chỉ SSL (CertPathValidatorException: Trust anchor for certification path not found) trên Google TV / Android khi thêm nguồn M3U từ các máy chủ IIS/VPS thiếu chuỗi chứng chỉ trung gian bằng cơ chế fallback TLS theo phạm vi kết nối qua proxy nội bộ, kèm thông báo rõ ràng hơn cho lỗi HTTP 404."
+  "changelog": "VNTVOnline v4.2.2: Tối ưu toàn diện tốc độ & độ mượt trên Google TV (tái sử dụng ExoPlayer & BandwidthMeter khi chuyển kênh, đưa giải nén/parse EPG XML sang Web Worker + cache 2 giờ, giữ sẵn danh sách kênh TV trong DOM để mở/đóng tức thì <16ms, chặn re-render nền khi ẩn HUD, trì hoãn probe nguồn phụ 3.5s, lazy-load Cài đặt & bỏ font web ngoài trên TV)."
 }

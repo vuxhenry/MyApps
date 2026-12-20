@@ -1,6 +1,6 @@
 {
-  "version": "4.2.0",
-  "versionCode": 30,
+  "version": "4.2.1",
+  "versionCode": 31,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.2.0: Tích hợp VPN bảo mật DNS cục bộ (DNS-over-HTTPS — Cloudflare 1.1.1.1 / Google 8.8.8.8 / Quad9 9.9.9.9) chạy trực tiếp trên thiết bị không cần máy chủ VPN ngoài, hỗ trợ bật/tắt ngay trong Cấu hình → Hệ thống & Cloud, không làm chậm luồng video 4K/1080p."
+  "changelog": "VNTVOnline v4.2.1: Khắc phục lỗi chứng chỉ SSL (CertPathValidatorException: Trust anchor for certification path not found) trên Google TV / Android khi thêm nguồn M3U từ các máy chủ IIS/VPS thiếu chuỗi chứng chỉ trung gian bằng cơ chế fallback TLS theo phạm vi kết nối qua proxy nội bộ, kèm thông báo rõ ràng hơn cho lỗi HTTP 404."
 }

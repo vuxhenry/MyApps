@@ -1,13 +1,13 @@
 {
-  "version": "1.2.0",
-  "tag": "v1.2.0",
-  "versionCode": 3,
+  "version": "1.3.0",
+  "tag": "v1.3.0",
+  "versionCode": 4,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-  "apkSize": 3581961,
-  "apkSha256": "87fe9511149092d4a8c04372283573ce8090d1dcb3603974cb4eb7d38ec5ccd5",
+  "apkSize": 6387635,
+  "apkSha256": "eadb1f4a9d7bfc7d0ed588c97ba0590fe5fe5b84ebfba59a06f35e04e402022c",
   "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/vnphimonline-web-ota.zip",
-  "bundleSize": 313214,
-  "checksum": "13493f7d02ec81ed2e2a33b3a6aff1f7b952d0a0637335e8aa5086235d27f068",
-  "changelog": "Xem phim Online v1.2.0: Nâng cấp lớn cho Google TV & Di động — Trình phát tùy chỉnh (TV Leanback HUD, tua gia tốc D-pad, hẹn giờ tắt, bỏ qua Intro +85s, cử chỉ cảm ứng ±10s/2x/độ sáng/âm lượng, khóa màn hình, PiP native, MediaSession), giao diện TV Left Rail + Hero Spotlight + Tìm kiếm giọng nói, thanh điều hướng dưới đáy & bộ lọc Bottom Sheet trên di động, hàng Tiếp tục xem + Thư viện + Đồng bộ thiết bị, lọc bỏ hoạt hình ở tab Âu Mỹ → Châu Á, đồng bộ icon Android/TV/iOS, và sửa toàn diện Fullscreen/Back/KeepScreenOn.",
-  "publishedAt": "2026-12-21T03:26:07.609Z"
+  "bundleSize": 314446,
+  "checksum": "5cd77f5128bc7f94260973eb33a83802000560e8eea5fd7e3ffa5991a9f6177c",
+  "changelog": "Xem phim Online v1.3.0: Tích hợp trình phát phần cứng Native Media3 ExoPlayer + giải bọc PNG bằng Java (giảm 50–70% CPU/RAM trên Google TV & Android), tối ưu toàn diện tốc độ D-pad/GPU/RAM/SWR/Prefetch, cấu hình 4–10 thẻ phim/hàng nhỏ gọn, sidebar tự động ẩn và điều khiển remote Google TV chuẩn mượt.",
+  "publishedAt": "2026-12-21T03:32:35.116Z"
 }

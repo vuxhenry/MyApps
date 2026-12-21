@@ -3,11 +3,11 @@
   "tag": "v1.2.0",
   "versionCode": 3,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-  "apkSize": 3580440,
-  "apkSha256": "7fe9f8a1852374601d46592ac432943d2f184a33ec6c1a30aabe6c0288aa1c52",
+  "apkSize": 3581804,
+  "apkSha256": "9f49469d596670c42d09f68dab003247121b5bf0e41896b36a01f8d2d09619c5",
   "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/vnphimonline-web-ota.zip",
-  "bundleSize": 312749,
-  "checksum": "e4ea310a182ea56f5c171478b63365009148bd7666dc6ae61e746b2bc0860fd1",
-  "changelog": "Xem phim Online v1.2.0 (APK Release + Web): Sửa điều khiển D-pad/OK & nút Play trên Google TV (MainActivity.java + JS); sửa lỗi treo \"Đang tải luồng video\" trên Android/TV; ẩn thanh header trên TV; Sidebar trái thu gọn/mở rộng; mặc định Phim mới cập nhật & thẻ phim ~2/3 gọn nhẹ; tự động chọn chế độ phát (HLS/MP4/Nhúng).",
-  "publishedAt": "2026-12-17T18:13:32.839Z"
+  "bundleSize": 313066,
+  "checksum": "26ba8e8e99bb83763fab6d43855fa58ec80a01017170486325864700e7da28db",
+  "changelog": "Xem phim Online v1.2.0: Nâng cấp lớn cho Google TV & Di động — Trình phát tùy chỉnh (TV Leanback HUD, tua gia tốc D-pad, hẹn giờ tắt, bỏ qua Intro +85s, cử chỉ cảm ứng ±10s/2x/độ sáng/âm lượng, khóa màn hình, PiP native, MediaSession), giao diện TV Left Rail + Hero Spotlight + Tìm kiếm giọng nói, thanh điều hướng dưới đáy & bộ lọc Bottom Sheet trên di động, hàng Tiếp tục xem + Thư viện + Đồng bộ thiết bị, lọc bỏ hoạt hình ở tab Âu Mỹ → Châu Á, đồng bộ icon Android/TV/iOS, và sửa toàn diện Fullscreen/Back/KeepScreenOn.",
+  "publishedAt": "2026-12-21T02:29:02.950Z"
 }

@@ -1,6 +1,6 @@
 {
-  "version": "4.2.2",
-  "versionCode": 32,
+  "version": "4.2.3",
+  "versionCode": 33,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.2.2: Tối ưu toàn diện tốc độ & độ mượt trên Google TV (tái sử dụng ExoPlayer & BandwidthMeter khi chuyển kênh, đưa giải nén/parse EPG XML sang Web Worker + cache 2 giờ, giữ sẵn danh sách kênh TV trong DOM để mở/đóng tức thì <16ms, chặn re-render nền khi ẩn HUD, trì hoãn probe nguồn phụ 3.5s, lazy-load Cài đặt & bỏ font web ngoài trên TV)."
+  "changelog": "VNTVOnline v4.2.3: Tăng tốc chuyển kênh & độ mượt trên Google TV (dùng chung OkHttpClient HTTP/2 + Connection Pool cho ExoPlayer với timeout nhanh, tối ưu LoadControl 800ms ra hình đầu tiên, giữ cố định listener native để bỏ 4 lượt IPC mỗi lần chuyển kênh, debounce 180ms khi lướt nhanh ↑/↓, đẩy đồng bộ M3U nền sang Web Worker kèm cache 6 giờ & loại bỏ render thừa của WebView/PlayerView)."
 }

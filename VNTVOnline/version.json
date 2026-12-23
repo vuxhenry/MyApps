@@ -1,6 +1,6 @@
 {
-  "version": "4.2.3",
-  "versionCode": 33,
+  "version": "4.3.0",
+  "versionCode": 34,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.2.3: Tăng tốc chuyển kênh & độ mượt trên Google TV (dùng chung OkHttpClient HTTP/2 + Connection Pool cho ExoPlayer với timeout nhanh, tối ưu LoadControl 800ms ra hình đầu tiên, giữ cố định listener native để bỏ 4 lượt IPC mỗi lần chuyển kênh, debounce 180ms khi lướt nhanh ↑/↓, đẩy đồng bộ M3U nền sang Web Worker kèm cache 6 giờ & loại bỏ render thừa của WebView/PlayerView)."
+  "changelog": "VNTVOnline v4.3.0: Đồng bộ & tối ưu toàn diện cho Máy tính bảng (chế độ xoay dọc Split-View, Dual-Screen 50/50 tự xoay theo hướng màn hình, kéo thả PiP hút 4 góc, độ sáng phần cứng Android, đồng bộ âm lượng hệ thống, tap-to-toggle HUD, Pinch-to-Zoom 2 ngón, khóa cảm ứng, khóa xoay ngang, Safe-Area Insets, Drawer GPU mượt 60fps) + Cập nhật danh sách kênh IPTV mới (374 kênh sống, 440 nguồn phát đã xác thực)."
 }

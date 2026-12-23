@@ -1,6 +1,6 @@
 {
-  "version": "4.3.1",
-  "versionCode": 35,
+  "version": "4.3.2",
+  "versionCode": 36,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.3.1: Tinh gọn thanh điều khiển trên Máy tính bảng (đưa nút Micro giọng nói lên ngay sau nút Kênh, bỏ các nút dư thừa và chuyển thanh âm lượng thành nút tắt/bật tiếng gọn gàng)."
+  "changelog": "VNTVOnline v4.3.2: Sửa lỗi màn hình bị tối/mờ khi mở ứng dụng trên Google TV, bỏ thanh trượt âm lượng thừa trên thanh điều khiển TV & Máy tính bảng (chỉ giữ nút tắt/bật tiếng) và đóng gói sẵn danh sách 380 kênh sống đã lọc sạch Radio & kênh Trung Quốc."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "4.3.0",
-  "versionCode": 34,
+  "version": "4.3.1",
+  "versionCode": 35,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.3.0: Đồng bộ & tối ưu toàn diện cho Máy tính bảng (chế độ xoay dọc Split-View, Dual-Screen 50/50 tự xoay theo hướng màn hình, kéo thả PiP hút 4 góc, độ sáng phần cứng Android, đồng bộ âm lượng hệ thống, tap-to-toggle HUD, Pinch-to-Zoom 2 ngón, khóa cảm ứng, khóa xoay ngang, Safe-Area Insets, Drawer GPU mượt 60fps) + Cập nhật danh sách kênh IPTV mới (374 kênh sống, 440 nguồn phát đã xác thực)."
+  "changelog": "VNTVOnline v4.3.1: Tinh gọn thanh điều khiển trên Máy tính bảng (đưa nút Micro giọng nói lên ngay sau nút Kênh, bỏ các nút dư thừa và chuyển thanh âm lượng thành nút tắt/bật tiếng gọn gàng)."
 }

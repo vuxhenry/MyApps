@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "versionCode": 8,
+  "version": "1.3.1",
+  "versionCode": 9,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.3.0: Cải tiến mạnh tốc độ xử lý và chống giật hình khi xem phim/YouTube trên Google TV cấu hình yếu (gỡ bỏ lớp FBO thừa LAYER_TYPE_HARDWARE trên WebView để giải mã trực tiếp lên GPU, tắt hiệu ứng nặng YouTube Ambient Mode & backdrop-filter, bật Sustained Performance Mode, mặc định giao diện web nhẹ, tăng bộ đệm socket 128KB và hỗ trợ D-pad tạm dừng/tua ±10s khi xem toàn màn hình)."
+  "changelog": "VNTrinhDuyet v1.3.1: Chỉnh hành vi di chuyển con trỏ lên mép trên cùng — nếu trang web chưa cuộn lên đầu trang sẽ ưu tiên cuộn trang lên, chỉ nhảy lên thanh công cụ khi đã ở đầu trang (hoặc nhấn phím MENU)."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
-  "versionCode": 6,
+  "version": "1.2.4",
+  "versionCode": 7,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.2.3: Khắc phục dứt điểm lỗi Tor không nhận trạng thái kết nối và hết thời gian 120s bằng cách bind trực tiếp TorService với LocalBroadcastManager, đọc trực tiếp tiến độ thực status/bootstrap-phase & status/circuit-established, giữ nguyên giới hạn RAM 64MB và bỏ ngắt giữa chừng gây crash."
+  "changelog": "VNTrinhDuyet v1.2.4: Tự động phát hiện và cảnh báo tức thì nếu đồng hồ hệ thống TV bị lệch giờ (nguyên nhân khiến Tor từ chối chứng chỉ ở mốc 30%-40%), hiển thị chi tiết cảnh báo từ Tor khi kết nối và reset mặc định chế độ vượt tường lửa sang tắt."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "versionCode": 2,
+  "version": "1.2.0",
+  "versionCode": 3,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.1.0: Hỗ trợ tự động bật bàn phím ảo khi nhấn vào ô nhập liệu trên trang web, tích hợp cập nhật OTA từ MyApps, sửa màu focus nổi bật trong cấu hình Tor, khắc phục treo Tor ở 40% và chế độ riêng tư không lưu lịch sử."
+  "changelog": "VNTrinhDuyet v1.2.0: Tối ưu hiệu năng phát video YouTube trên Google TV cấu hình yếu (gỡ bỏ lớp vẽ CPU software trên con trỏ ảo, tự ẩn con trỏ khi xem video, bật tăng tốc phần cứng WebView), tăng tốc bộ đệm proxy Tor lên 64KB và sửa dứt điểm lỗi không chuyển được con trỏ từ màn hình web lên thanh công cụ."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "versionCode": 12,
+  "version": "1.5.1",
+  "versionCode": 13,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.5.0: (1) Bật R8 minify & shrinkResources tối ưu dung lượng/khởi động; (2) Giới hạn luồng Proxy Tor (ThreadPoolExecutor), xử lý onTrimMemory giảm tràn RAM TV yếu, tùy chọn ExoPlayer qua Tor; (3) Tích hợp cầu nối Snowflake (IPtProxy) vượt chặn nhà mạng không cần Orbot; (4) Tự ẩn thanh công cụ mở rộng toàn màn hình & thông báo nổi + phím PLAY mở nhanh ExoPlayer khi phát hiện phim; (5) Bổ sung bộ Unit Test."
+  "changelog": "VNTrinhDuyet v1.5.1: Khắc phục triệt để lỗi treo/chậm tải trang qua Tor (sửa deadlock hàng đợi luồng trong LocalHttpToSocksBridge bằng SynchronousQueue), gỡ webView.pauseTimers() gây đứng trình duyệt khi đóng Cài đặt, chạy kiểm tra lệch đồng hồ song song để khởi động Tor tức thì và đặt mặc định Tự ẩn thanh công cụ sang tắt (tránh relayout thừa)."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "versionCode": 3,
+  "version": "1.2.1",
+  "versionCode": 4,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.2.0: Tối ưu hiệu năng phát video YouTube trên Google TV cấu hình yếu (gỡ bỏ lớp vẽ CPU software trên con trỏ ảo, tự ẩn con trỏ khi xem video, bật tăng tốc phần cứng WebView), tăng tốc bộ đệm proxy Tor lên 64KB và sửa dứt điểm lỗi không chuyển được con trỏ từ màn hình web lên thanh công cụ."
+  "changelog": "VNTrinhDuyet v1.2.1: Sửa lỗi mất viền focus hai bên trái/phải trong hộp thoại Cấu hình Tor; tách tiến trình TorService riêng biệt (:tor) kết hợp giới hạn RAM 64MB và bỏ cơ chế tự ngắt Tor giữa chừng để khắc phục triệt để lỗi app tự thoát khi tải danh sách nút mạng Tor."
 }

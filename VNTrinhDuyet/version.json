@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "versionCode": 11,
+  "version": "1.5.0",
+  "versionCode": 12,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.4.0: Cải tiến đột phá độ mượt — (1) Con trỏ ảo GPU siêu nhẹ 36dp di chuyển bằng translationX/Y không vẽ lại khung hình; (2) Ép giải mã phần cứng H.264 (chặn AV1/VP9 nặng CPU), tích hợp trình phát phim gốc Media3 ExoPlayer cho link .m3u8/.mp4 và chặn quảng cáo nhẹ O(1); (3) Tự tạm dừng WebView nền khi mở Cài đặt."
+  "changelog": "VNTrinhDuyet v1.5.0: (1) Bật R8 minify & shrinkResources tối ưu dung lượng/khởi động; (2) Giới hạn luồng Proxy Tor (ThreadPoolExecutor), xử lý onTrimMemory giảm tràn RAM TV yếu, tùy chọn ExoPlayer qua Tor; (3) Tích hợp cầu nối Snowflake (IPtProxy) vượt chặn nhà mạng không cần Orbot; (4) Tự ẩn thanh công cụ mở rộng toàn màn hình & thông báo nổi + phím PLAY mở nhanh ExoPlayer khi phát hiện phim; (5) Bổ sung bộ Unit Test."
 }

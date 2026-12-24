@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "versionCode": 4,
+  "version": "1.2.2",
+  "versionCode": 5,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.2.1: Sửa lỗi mất viền focus hai bên trái/phải trong hộp thoại Cấu hình Tor; tách tiến trình TorService riêng biệt (:tor) kết hợp giới hạn RAM 64MB và bỏ cơ chế tự ngắt Tor giữa chừng để khắc phục triệt để lỗi app tự thoát khi tải danh sách nút mạng Tor."
+  "changelog": "VNTrinhDuyet v1.2.2: Sửa lỗi xung đột cấu hình torrc trong Tor 0.4.9 (FascistFirewall và ReachableAddresses không được đặt đồng thời gây lỗi quá thời gian 120s), đặt mặc định kết nối Tor chuẩn và xử lý trạng thái STATUS_STOPPING tức thì."
 }

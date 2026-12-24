@@ -1,6 +1,6 @@
 {
-  "version": "1.5.1",
-  "versionCode": 13,
+  "version": "1.6.0",
+  "versionCode": 14,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.5.1: Khắc phục triệt để lỗi treo/chậm tải trang qua Tor (sửa deadlock hàng đợi luồng trong LocalHttpToSocksBridge bằng SynchronousQueue), gỡ webView.pauseTimers() gây đứng trình duyệt khi đóng Cài đặt, chạy kiểm tra lệch đồng hồ song song để khởi động Tor tức thì và đặt mặc định Tự ẩn thanh công cụ sang tắt (tránh relayout thừa)."
+  "changelog": "VNTrinhDuyet v1.6.0: (1) Trỏ thẳng WebView vào HTTPTunnelPort native C của Tor (bỏ hoàn toàn luồng Java trung gian, tăng tốc Tor & giảm GC); (2) Tự động dừng video trên WebView khi mở ExoPlayer + thêm Chế độ TV siêu yếu 720p30 (tắt 50/60fps & devicePixelRatio=1); (3) Giữ cache JS/CSS biên dịch sẵn cho tải trang nhanh gấp 2-3 lần nhưng vẫn xóa sạch lịch sử, cookie và biểu mẫu khi mở/đóng app."
 }

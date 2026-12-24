@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "versionCode": 5,
+  "version": "1.2.3",
+  "versionCode": 6,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.2.2: Sửa lỗi xung đột cấu hình torrc trong Tor 0.4.9 (FascistFirewall và ReachableAddresses không được đặt đồng thời gây lỗi quá thời gian 120s), đặt mặc định kết nối Tor chuẩn và xử lý trạng thái STATUS_STOPPING tức thì."
+  "changelog": "VNTrinhDuyet v1.2.3: Khắc phục dứt điểm lỗi Tor không nhận trạng thái kết nối và hết thời gian 120s bằng cách bind trực tiếp TorService với LocalBroadcastManager, đọc trực tiếp tiến độ thực status/bootstrap-phase & status/circuit-established, giữ nguyên giới hạn RAM 64MB và bỏ ngắt giữa chừng gây crash."
 }

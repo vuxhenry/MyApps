@@ -1,6 +1,6 @@
 {
-  "version": "1.7.2",
-  "versionCode": 17,
-  "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.7.2: Gỡ bỏ nút Con trỏ thừa trên thanh công cụ để giao diện gọn gàng hơn và mở rộng ô nhập địa chỉ URL trên Google TV."
+    "version":  "1.7.3",
+    "versionCode":  18,
+    "apkUrl":  "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
+    "changelog":  "VNTrinhDuyet v1.7.3: Sửa lỗi phím BACK — bấm BACK 2 lần nhanh (\u003c=450ms) để thoát app ngay ở bất kỳ trang nào, nhấn giữ BACK (~600ms) hiện hộp thoại xác nhận thoát nhanh, và bấm BACK trên thanh công cụ bỏ qua lịch sử web để thoát trực tiếp."
 }

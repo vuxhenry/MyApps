@@ -1,6 +1,6 @@
 {
-    "version":  "1.7.0",
-    "versionCode":  15,
-    "apkUrl":  "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-    "changelog":  "VNTrinhDuyet v1.7.0: (1) Mặc định dùng VPN Tor tích hợp sẵn (bỏ chọn Proxy/Orbot ngoài) và bỏ chế độ máy tính; (2) Tự động mở ExoPlayer phát phim ngay khi phát hiện luồng phim chính; (3) Tự động lọc và bỏ qua quảng cáo đầu phim (5 giây) bằng kiểm tra URL, độ dài HLS .m3u8, dung lượng MP4 và kiểm tra thời lượng thực trong ExoPlayer."
+  "version": "1.7.1",
+  "versionCode": 16,
+  "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
+  "changelog": "VNTrinhDuyet v1.7.1: Tối ưu giảm ~70% dung lượng APK (gỡ IPtProxy/Snowflake và làm rỗng dữ liệu geoip/geoip6 không sử dụng) giúp tải OTA nhanh hơn, nhẹ RAM/bộ nhớ trong Google TV trong khi giữ nguyên 100% tính năng trình duyệt TV, VPN TOR tích hợp và tự động phát ExoPlayer bỏ quảng cáo."
 }

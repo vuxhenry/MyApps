@@ -1,6 +1,6 @@
 {
-  "version": "1.7.1",
-  "versionCode": 16,
+  "version": "1.7.2",
+  "versionCode": 17,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.7.1: Tối ưu giảm ~70% dung lượng APK (gỡ IPtProxy/Snowflake và làm rỗng dữ liệu geoip/geoip6 không sử dụng) giúp tải OTA nhanh hơn, nhẹ RAM/bộ nhớ trong Google TV trong khi giữ nguyên 100% tính năng trình duyệt TV, VPN TOR tích hợp và tự động phát ExoPlayer bỏ quảng cáo."
+  "changelog": "VNTrinhDuyet v1.7.2: Gỡ bỏ nút Con trỏ thừa trên thanh công cụ để giao diện gọn gàng hơn và mở rộng ô nhập địa chỉ URL trên Google TV."
 }

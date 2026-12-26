@@ -1,13 +1,10 @@
 {
-  "version": "1.3.1",
-  "tag": "v1.3.1",
-  "versionCode": 5,
-  "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-  "apkSize": 6388468,
-  "apkSha256": "e17c86f44e2876d791b3253acefec3909be60f186b1e3ba3cfd8450156d489e5",
-  "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/vnphimonline-web-ota.zip",
-  "bundleSize": 315343,
-  "checksum": "e1a7a9ee5621ded54e043be23d0da3ec851c3781d6e3ef155eff6677c7a46550",
-  "changelog": "Xem phim Online v1.3.1: Sửa triệt để lỗi mất cạnh trên/dưới khi focus phim hàng đầu/cuối trên Google TV; tăng tốc mượt trên TV cấu hình yếu với điều hướng lưới O(1) không reflow, nén ảnh poster WebP giảm 60-75% dung lượng, Chế độ TV Siêu nhẹ trong Cấu hình, giải phóng RAM khi rời trang chủ và tối ưu WebView phần cứng.",
-  "publishedAt": "2026-12-26T04:39:58.077Z"
+    "version":  "2.0.0",
+    "tag":  "v2.0.0-kotlin",
+    "versionCode":  6,
+    "apkUrl":  "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
+    "apkSize":  3825426,
+    "apkSha256":  "1375ed43416a394bec34b4652fb5fcfc29c23c4f48aa314809cf73fad8bb579d",
+    "changelog":  "Xem phim Online v2.0.0 (Thuần Kotlin + Jetpack Compose): Loại bỏ hoàn toàn WebView/Capacitor để đạt 60fps ổn định và tiết kiệm RAM trên Google TV \u0026 Android yếu; dung lượng APK chỉ 3.65MB; sửa triệt để lỗi mất cạnh focus hàng đầu/cuối; tích hợp Coil WebP, Media3 ExoPlayer + Java PNG-Unwrap và cập nhật OTA trực tiếp.",
+    "publishedAt":  "2026-12-26T08:37:34.610Z"
 }

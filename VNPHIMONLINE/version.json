@@ -1,13 +1,13 @@
 {
-  "version": "1.3.0",
-  "tag": "v1.3.0",
-  "versionCode": 4,
+  "version": "1.3.1",
+  "tag": "v1.3.1",
+  "versionCode": 5,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-  "apkSize": 6387635,
-  "apkSha256": "eadb1f4a9d7bfc7d0ed588c97ba0590fe5fe5b84ebfba59a06f35e04e402022c",
+  "apkSize": 6388468,
+  "apkSha256": "e17c86f44e2876d791b3253acefec3909be60f186b1e3ba3cfd8450156d489e5",
   "bundleUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/vnphimonline-web-ota.zip",
-  "bundleSize": 314446,
-  "checksum": "5cd77f5128bc7f94260973eb33a83802000560e8eea5fd7e3ffa5991a9f6177c",
-  "changelog": "Xem phim Online v1.3.0: Tích hợp trình phát phần cứng Native Media3 ExoPlayer + giải bọc PNG bằng Java (giảm 50–70% CPU/RAM trên Google TV & Android), tối ưu toàn diện tốc độ D-pad/GPU/RAM/SWR/Prefetch, cấu hình 4–10 thẻ phim/hàng nhỏ gọn, sidebar tự động ẩn và điều khiển remote Google TV chuẩn mượt.",
-  "publishedAt": "2026-12-21T03:32:35.116Z"
+  "bundleSize": 315343,
+  "checksum": "e1a7a9ee5621ded54e043be23d0da3ec851c3781d6e3ef155eff6677c7a46550",
+  "changelog": "Xem phim Online v1.3.1: Sửa triệt để lỗi mất cạnh trên/dưới khi focus phim hàng đầu/cuối trên Google TV; tăng tốc mượt trên TV cấu hình yếu với điều hướng lưới O(1) không reflow, nén ảnh poster WebP giảm 60-75% dung lượng, Chế độ TV Siêu nhẹ trong Cấu hình, giải phóng RAM khi rời trang chủ và tối ưu WebView phần cứng.",
+  "publishedAt": "2026-12-26T04:39:58.077Z"
 }

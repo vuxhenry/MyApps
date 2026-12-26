@@ -1,6 +1,6 @@
 {
-  "version": "5.0.0",
-  "versionCode": 37,
+  "version": "5.0.1",
+  "versionCode": 38,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.0.0 (Native Kotlin + Jetpack Compose): Viết lại hoàn toàn bằng Kotlin thuần, bỏ hẳn WebView/Capacitor — khởi động dưới 1 giây, giảm 60% RAM trên Google TV, cuộn danh sách kênh 60fps siêu mượt, phát video SurfaceView 4K/HDR phần cứng cho cả chế độ 1 kênh & 2 kênh song song (Split/PiP), tối ưu chuyên sâu cho Google TV / Android TV và Máy tính bảng Android, giữ đầy đủ Giọng nói tiếng Việt, Local DNS VPN, QR Sync M3U, khóa PIN kín đáo và OTA."
+  "changelog": "VNTVOnline v5.0.1: Sửa triệt để lỗi giật lag trên Google TV/Tablet (diệt vòng lặp recompose vô hạn khi focus, dùng TextureView phần cứng chống giật overlay/PiP, giới hạn kích thước giải mã logo 120x72), sửa lỗi phát kênh (hỗ trợ TLS tương thích CDN IPTV cũ, tự động nhận diện HLS/MP4/TS, loại bỏ race condition khi mở app), lọc sạch còn 180+ kênh sống và thiết kế lại danh sách kênh 2 cột gọn gàng (Nhóm kênh trái + Kênh phải) kèm thanh thông tin chuyển kênh nhanh."
 }

@@ -1,10 +1,10 @@
 {
-    "version":  "2.0.2",
-    "tag":  "v2.0.2-kotlin",
-    "versionCode":  8,
+    "version":  "2.0.3",
+    "tag":  "v2.0.3-kotlin",
+    "versionCode":  9,
     "apkUrl":  "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-    "apkSize":  3825408,
-    "apkSha256":  "d6b3ce365ecde2e4e1fd0fc34ef5dc7131bf3e12968338d78c377c9caf2553ad",
-    "changelog":  "Xem phim Online v2.0.2 (Kotlin Native): Sửa lỗi focus D-pad — khi bấm Lên/Xuống chọn phim không nhảy sang Sidebar; chỉ khi ở cột 1 bên trái bấm phím Trái mới chuyển sang Sidebar.",
-    "publishedAt":  "2026-12-26T09:20:54.543Z"
+    "apkSize":  3825431,
+    "apkSha256":  "f2449d354c7543f2dee5771a0f032c7ec36adcd9210c071d57ba5fb734ecf3e8",
+    "changelog":  "Xem phim Online v2.0.3 (Kotlin Native): Ẩn nút +85s Intro và nút Thoát ở góc trên bên phải màn hình phát phim (nhấn Back để thoát gọn gàng hơn).",
+    "publishedAt":  "2026-12-26T09:26:15.878Z"
 }

@@ -1,6 +1,6 @@
 {
-  "version": "5.0.1",
-  "versionCode": 38,
+  "version": "5.0.2",
+  "versionCode": 39,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.0.1: Sửa triệt để lỗi giật lag trên Google TV/Tablet (diệt vòng lặp recompose vô hạn khi focus, dùng TextureView phần cứng chống giật overlay/PiP, giới hạn kích thước giải mã logo 120x72), sửa lỗi phát kênh (hỗ trợ TLS tương thích CDN IPTV cũ, tự động nhận diện HLS/MP4/TS, loại bỏ race condition khi mở app), lọc sạch còn 180+ kênh sống và thiết kế lại danh sách kênh 2 cột gọn gàng (Nhóm kênh trái + Kênh phải) kèm thanh thông tin chuyển kênh nhanh."
+  "changelog": "VNTVOnline v5.0.2: Sửa triệt để lỗi không chọn được các mục trong Cài đặt trên Google TV (cô lập focus bằng Dialog chuẩn & tự focus nút đầu tiên, không kẹt bàn phím), chuẩn hóa điều khiển D-Pad IPTV (OK ngắn = Danh sách 2 cột, giữ OK / Menu / ← = Thanh công cụ, → = Giọng nói, ↑↓ = Chuyển kênh, Back đóng từng lớp) và tối ưu thanh công cụ kênh dạng 2 hàng gọn không phải cuộn ngang."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
-  "versionCode": 19,
-  "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-  "changelog": "VNTrinhDuyet v1.8.0: Hỗ trợ đa thiết bị hoàn chỉnh (Google TV, Máy tính bảng & Điện thoại Android) — tự nhận diện TV/cảm ứng, giao diện thích ứng cho màn hình dọc điện thoại (thanh điều hướng đáy + truy cập nhanh cuộn ngang), xoay màn hình tự do, cử chỉ vuốt Quay lại, chạm đúp tua ±10s & đổi tỷ lệ khung hình trên ExoPlayer."
+    "version":  "1.8.1",
+    "versionCode":  20,
+    "apkUrl":  "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
+    "changelog":  "VNTrinhDuyet v1.8.1: Sửa lỗi Google TV (1080p xhdpi = 540dp \u003c 600dp) nạp nhầm giao diện mobile thay vì giao diện TV — thêm bộ resource res/layout-television/ chuẩn Android TV và cải thiện nhận diện thiết bị TV không cảm ứng."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "5.0.2",
-  "versionCode": 39,
+  "version": "5.0.3",
+  "versionCode": 40,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.0.2: Sửa triệt để lỗi không chọn được các mục trong Cài đặt trên Google TV (cô lập focus bằng Dialog chuẩn & tự focus nút đầu tiên, không kẹt bàn phím), chuẩn hóa điều khiển D-Pad IPTV (OK ngắn = Danh sách 2 cột, giữ OK / Menu / ← = Thanh công cụ, → = Giọng nói, ↑↓ = Chuyển kênh, Back đóng từng lớp) và tối ưu thanh công cụ kênh dạng 2 hàng gọn không phải cuộn ngang."
+  "changelog": "VNTVOnline v5.0.3: Gộp thông tin kênh và các nút chính (Danh sách kênh, Giọng nói, 2 kênh, Cấu hình) vào duy nhất bảng điều khiển phía dưới khi chạm màn hình hoặc bấm Back D-Pad; bổ sung điều khiển đầy đủ & nút tắt kênh (X / Về 1 kênh) cho chế độ 2 màn hình; nâng cấp tìm kiếm giọng nói thông minh tự động chốt lệnh sau 1.25 giây ngừng nói."
 }

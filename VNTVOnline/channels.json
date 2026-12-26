@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:21:28.207Z",
+  "generatedAt": "2026-12-26T21:28:05.589Z",
   "remoteM3uUrls": [
     "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/main/vmttv",
     "https://raw.githubusercontent.com/ndkhoams/iptv/main/ktv.m3u",
@@ -31,19 +31,9 @@
       "category": "VTV",
       "sources": [
         {
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv1",
-          "type": "hls",
-          "label": "S1 · TV360 HD",
-          "maxHeight": 1080,
-          "maxBitrate": 4066405,
-          "headers": {
-            "User-Agent": "Dalvik/2.1.0"
-          }
-        },
-        {
           "url": "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
           "type": "hls",
-          "label": "S2 · TruyềnHìnhSố"
+          "label": "S1 · TruyềnHìnhSố"
         }
       ]
     },
@@ -56,16 +46,9 @@
       "category": "VTV",
       "sources": [
         {
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv2",
-          "type": "hls",
-          "label": "S1 · TV360 HD",
-          "maxHeight": 1080,
-          "maxBitrate": 3694024
-        },
-        {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8",
           "type": "hls",
-          "label": "S2 · VTVgo HLS",
+          "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
           "maxBitrate": 2200000
         }
@@ -80,23 +63,9 @@
       "category": "VTV",
       "sources": [
         {
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv3",
-          "type": "hls",
-          "label": "S1 · TV360 HD",
-          "maxHeight": 1080,
-          "maxBitrate": 4204000
-        },
-        {
-          "url": "https://247.dpdns.org/module/IPTV/?id=vtv3&accKenh=nactha",
-          "type": "direct",
-          "label": "S2 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 4204000
-        },
-        {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/master.m3u8",
           "type": "hls",
-          "label": "S3 · VTVgo HLS",
+          "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
           "maxBitrate": 1600000
         }
@@ -115,7 +84,7 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 1800000
+          "maxBitrate": 2200000
         }
       ]
     },
@@ -145,11 +114,18 @@
       "category": "VTV",
       "sources": [
         {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4214000
+        },
+        {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS",
+          "label": "S2 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 1600000
+          "maxBitrate": 1700000
         }
       ]
     },
@@ -166,7 +142,7 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 1700000
+          "maxBitrate": 2000000
         }
       ]
     },
@@ -179,16 +155,23 @@
       "category": "VTV",
       "sources": [
         {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtv6",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3500000
+        },
+        {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS",
+          "label": "S2 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 2000000
+          "maxBitrate": 1900000
         },
         {
           "url": "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws/vtv6_free/playlist.m3u8",
           "type": "hls",
-          "label": "S2 · VTVgo HLS",
+          "label": "S3 · VTVgo HLS",
           "maxHeight": 720,
           "maxBitrate": 1850000
         }
@@ -207,7 +190,7 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 1900000
+          "maxBitrate": 1600000
         }
       ]
     },
@@ -220,18 +203,11 @@
       "category": "VTV",
       "sources": [
         {
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv8",
-          "type": "hls",
-          "label": "S1 · TV360 HD",
-          "maxHeight": 1080,
-          "maxBitrate": 4214000
-        },
-        {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8",
           "type": "hls",
-          "label": "S2 · VTVgo HLS",
+          "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 1600000
+          "maxBitrate": 1700000
         }
       ]
     },
@@ -244,16 +220,59 @@
       "category": "VTV",
       "sources": [
         {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtv9",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4076627
+        },
+        {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS",
+          "label": "S2 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 1900000
+          "maxBitrate": 1500000
         }
       ]
     },
     {
       "number": 12,
+      "id": "vietnamtoday",
+      "title": "Vietnam Today",
+      "tvgId": "vietnamtoday",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/VietnamToday.jpg",
+      "category": "VTV",
+      "sources": [
+        {
+          "url": "https://amagi-live.ondemandkorea.com/amgplt0456.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5060000,
+          "needsProxy": true
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "id": "vietnamtodayvn",
+      "title": "Vietnam Today",
+      "tvgId": "VietnamToday.vn@HD",
+      "logo": "https://i.imgur.com/xW9rY7s.png",
+      "category": "VTV",
+      "sources": [
+        {
+          "url": "https://amagi-live.ondemandkorea.com/amgplt0456.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5060000,
+          "needsProxy": true
+        }
+      ]
+    },
+    {
+      "number": 14,
       "id": "onbibivn",
       "title": "ON BiBi",
       "tvgId": "ONBiBi.vn@SD",
@@ -270,7 +289,47 @@
       ]
     },
     {
-      "number": 13,
+      "number": 15,
+      "id": "onbibi",
+      "title": "On BiBi",
+      "tvgId": "onbibi",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/onbibi.png",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-8-bi-bi-sd",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4204000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "id": "oncine",
+      "title": "ON Cine",
+      "tvgId": "oncine",
+      "logo": "https://i.ytimg.com/vi/rwhsuTvSXxo/maxresdefault.jpg",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab10-on-cine-hd",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4214000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 17,
       "id": "ongolf",
       "title": "On Golf",
       "tvgId": "ongolf",
@@ -290,7 +349,167 @@
       ]
     },
     {
-      "number": 14,
+      "number": 18,
+      "id": "oninfotv",
+      "title": "ON Info TV",
+      "tvgId": "oninfotv",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/oninfotv.png",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-9-infotv-hd",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4214000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "id": "onkids",
+      "title": "On Kids",
+      "tvgId": "onkids",
+      "logo": "https://assets-vtvcab.gviet.vn/images/v2/channel/20220613/2022061306/onkids5_1675158859.webp",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-21-cartoon-kids-hd",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4204000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "id": "onlife",
+      "title": "On Life",
+      "tvgId": "onlife",
+      "logo": "https://img-ali1.tv360.vn/image1/2023/07/19/09/1689732652862/f124f55c3587_640_360.png",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-22-life-tv-hd",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4221000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "id": "onmusic",
+      "title": "On Music",
+      "tvgId": "onmusic",
+      "logo": "https://img-zlr1.tv360.vn/image1/2023/07/20/10/1689822524259/0f3a4d1ebfaf_640_360.png",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab15-on-music",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4221000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "id": "ono2tv",
+      "title": "On O2TV",
+      "tvgId": "ono2tv",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/ono2tv.png",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=o2tv",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4066405,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "id": "onstyle",
+      "title": "ON Style TV",
+      "tvgId": "onstyle",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/onstyle.png",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-12-styletv-hd",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4214000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "id": "ontrending",
+      "title": "ON TRENDING TV",
+      "tvgId": "ontrending",
+      "logo": "https://i.ibb.co/k1ccQNr/vcab17.webp",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab17-trending-tv",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4214000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "id": "onvfamily",
+      "title": "ON V Family",
+      "tvgId": "onvfamily",
+      "logo": "https://i.ibb.co/HHfL7Dq/cocab20.webp",
+      "category": "VTVcab",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-20-v-family-hd",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4214000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 26,
       "id": "onviedramas",
       "title": "ON Vie Dramas",
       "tvgId": "onviedramas",
@@ -302,7 +521,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 4880000,
+          "maxBitrate": 4890000,
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
           },
@@ -311,7 +530,7 @@
       ]
     },
     {
-      "number": 15,
+      "number": 27,
       "id": "onviegiaitri",
       "title": "ON Vie Giải Trí",
       "tvgId": "onviegiaitri",
@@ -323,7 +542,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 5170000,
+          "maxBitrate": 5090000,
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
           },
@@ -332,7 +551,7 @@
       ]
     },
     {
-      "number": 16,
+      "number": 28,
       "id": "arirang",
       "title": "Arirang - Việt Nam",
       "tvgId": "arirang.VN",
@@ -354,7 +573,7 @@
       ]
     },
     {
-      "number": 17,
+      "number": 29,
       "id": "cinemaworld",
       "title": "CinemaWorld - Việt Nam",
       "tvgId": "cinemaworldhd.VN",
@@ -374,7 +593,7 @@
       ]
     },
     {
-      "number": 18,
+      "number": 30,
       "id": "cinemax",
       "title": "Cinemax - Việt Nam",
       "tvgId": "cinemaxhd.VN",
@@ -394,7 +613,7 @@
       ]
     },
     {
-      "number": 19,
+      "number": 31,
       "id": "filmuadrama",
       "title": "FilmUADrama",
       "tvgId": "",
@@ -409,7 +628,7 @@
       ]
     },
     {
-      "number": 20,
+      "number": 32,
       "id": "hbo",
       "title": "HBO",
       "tvgId": "hbohd",
@@ -432,7 +651,7 @@
       ]
     },
     {
-      "number": 21,
+      "number": 33,
       "id": "joomusic",
       "title": "JooMusic",
       "tvgId": "",
@@ -444,12 +663,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 1779822
+          "maxBitrate": 1746394
         }
       ]
     },
     {
-      "number": 22,
+      "number": 34,
       "id": "rakutentv",
       "title": "Rakuten TV",
       "tvgId": "",
@@ -466,7 +685,7 @@
       ]
     },
     {
-      "number": 23,
+      "number": 35,
       "id": "2398",
       "title": "Star Cinema",
       "tvgId": "2398",
@@ -481,7 +700,7 @@
       ]
     },
     {
-      "number": 24,
+      "number": 36,
       "id": "2400",
       "title": "Star Family",
       "tvgId": "2400",
@@ -496,7 +715,7 @@
       ]
     },
     {
-      "number": 25,
+      "number": 37,
       "id": "fastthvlgiaitri",
       "title": "THVL Giải trí",
       "tvgId": "fast_thvl-giai-tri",
@@ -516,7 +735,7 @@
       ]
     },
     {
-      "number": 26,
+      "number": 38,
       "id": "fastthvlphim",
       "title": "THVL Phim",
       "tvgId": "fast_thvl-phim",
@@ -536,7 +755,7 @@
       ]
     },
     {
-      "number": 27,
+      "number": 39,
       "id": "tracelatinafr",
       "title": "Trace Latina",
       "tvgId": "TraceLatina.fr@SD",
@@ -554,7 +773,7 @@
       ]
     },
     {
-      "number": 28,
+      "number": 40,
       "id": "traceurban",
       "title": "Trace Urban",
       "tvgId": "traceurban",
@@ -570,7 +789,23 @@
       ]
     },
     {
-      "number": 29,
+      "number": 41,
+      "id": "5597",
+      "title": "TRACE URBAN HD",
+      "tvgId": "5597",
+      "logo": "https://i.imgur.com/DLIbUMx.png",
+      "category": "Phim & Giải trí",
+      "sources": [
+        {
+          "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "needsProxy": true
+        }
+      ]
+    },
+    {
+      "number": 42,
       "id": "tvb-vietnam",
       "title": "TVB Việt Nam",
       "tvgId": "",
@@ -593,7 +828,23 @@
       ]
     },
     {
-      "number": 30,
+      "number": 43,
+      "id": "tvbvn",
+      "title": "TVB VIỆT NAM",
+      "tvgId": "tvbvn",
+      "logo": "https://tvbaw-na.s3.us-west-1.amazonaws.com/hb/TVB%20Vietnam%20Banner_Side.jpg",
+      "category": "Phim & Giải trí",
+      "sources": [
+        {
+          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "needsProxy": true
+        }
+      ]
+    },
+    {
+      "number": 44,
       "id": "warnertv",
       "title": "Warner TV - Việt Nam",
       "tvgId": "warnertvhd.VN",
@@ -633,7 +884,7 @@
       ]
     },
     {
-      "number": 31,
+      "number": 45,
       "id": "htv1",
       "title": "HTV1 - Báo và PTTH Thành Phố Hồ Chí Minh",
       "tvgId": "htv1",
@@ -645,7 +896,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 5190000,
+          "maxBitrate": 5180000,
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
           },
@@ -654,7 +905,7 @@
       ]
     },
     {
-      "number": 32,
+      "number": 46,
       "id": "htv2",
       "title": "HTV2 - Vie Channel",
       "tvgId": "htv2hd",
@@ -666,13 +917,74 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 4890000,
+          "maxBitrate": 4880000,
           "needsProxy": true
         }
       ]
     },
     {
-      "number": 33,
+      "number": 47,
+      "id": "htv3",
+      "title": "HTV3 - Báo và PTTH Thành Phố Hồ Chí Minh",
+      "tvgId": "htv3",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/HTV3.jpg",
+      "category": "HTV & HTVC",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=htv3",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4086441,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "id": "htv4",
+      "title": "HTV4 - Báo và PTTH Thành Phố Hồ Chí Minh",
+      "tvgId": "htv4",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/HTV4.jpg",
+      "category": "HTV & HTVC",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=htv4",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4086441,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "id": "htv5",
+      "title": "HTV5 - B Channel",
+      "tvgId": "htv5",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/HTV5.jpg",
+      "category": "HTV & HTVC",
+      "sources": [
+        {
+          "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=an-vien-hd",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4890000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          },
+          "needsProxy": true
+        }
+      ]
+    },
+    {
+      "number": 50,
       "id": "htv9",
       "title": "HTV9",
       "tvgId": "htv9hd.VN",
@@ -680,16 +992,82 @@
       "category": "HTV & HTVC",
       "sources": [
         {
+          "url": "https://vmttv.dpdns.org/tv360/?id=htv9-hd",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4204000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        },
+        {
           "url": "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hcmtv/playlist.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS",
+          "label": "S2 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 1940385
+          "maxBitrate": 469232
         }
       ]
     },
     {
-      "number": 34,
+      "number": 51,
+      "id": "360bundesliga",
+      "title": "360 Bundesliga",
+      "tvgId": "",
+      "logo": "https://img-zlr1.tv360.vn/image1/2026/04/16/08/1776301510855/e14eaed5c4d8_640_360.png",
+      "category": "Thể thao & Sự kiện",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=360-bundesliga",
+          "type": "audio",
+          "label": "S1 · Radio",
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "id": "360c1chauau",
+      "title": "360 C1 Châu Âu",
+      "tvgId": "",
+      "logo": "",
+      "category": "Thể thao & Sự kiện",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=360-c1-chau-au",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 7360722,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "id": "360golf",
+      "title": "360 Golf",
+      "tvgId": "",
+      "logo": "https://img-zlr1.tv360.vn/image1/2026/04/16/14/1776326073777/e6e315b781fb_640_360.png",
+      "category": "Thể thao & Sự kiện",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=360-golf",
+          "type": "audio",
+          "label": "S1 · Radio",
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 54,
       "id": "beinsportsxtra",
       "title": "BeIN Sports Xtra",
       "tvgId": "beinsportsxtra",
@@ -713,7 +1091,7 @@
       ]
     },
     {
-      "number": 35,
+      "number": 55,
       "id": "cbssportsnetwork",
       "title": "CBS Sports Network",
       "tvgId": "",
@@ -731,7 +1109,7 @@
       ]
     },
     {
-      "number": 36,
+      "number": 56,
       "id": "2261",
       "title": "Fast&FunBox",
       "tvgId": "2261",
@@ -746,7 +1124,7 @@
       ]
     },
     {
-      "number": 37,
+      "number": 57,
       "id": "2263",
       "title": "FightBox",
       "tvgId": "2263",
@@ -761,7 +1139,7 @@
       ]
     },
     {
-      "number": 38,
+      "number": 58,
       "id": "golfchannel",
       "title": "GOLF CHANNEL",
       "tvgId": "GolfChannel",
@@ -776,7 +1154,24 @@
       ]
     },
     {
-      "number": 39,
+      "number": 59,
+      "id": "2800",
+      "title": "Insight TV HD",
+      "tvgId": "2800",
+      "logo": "https://i.imgur.com/7xmaoL0.png",
+      "category": "Thể thao & Sự kiện",
+      "sources": [
+        {
+          "url": "http://insighttv-samsung-canada.amagi.tv/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 6332040
+        }
+      ]
+    },
+    {
+      "number": 60,
       "id": "itvsport",
       "title": "ITV Sport HD",
       "tvgId": "",
@@ -791,7 +1186,7 @@
       ]
     },
     {
-      "number": 40,
+      "number": 61,
       "id": "mnbsport",
       "title": "MNB Sport",
       "tvgId": "",
@@ -806,7 +1201,7 @@
       ]
     },
     {
-      "number": 41,
+      "number": 62,
       "id": "mnetsport",
       "title": "Mnet Sport",
       "tvgId": "",
@@ -823,7 +1218,7 @@
       ]
     },
     {
-      "number": 42,
+      "number": 63,
       "id": "tracesport",
       "title": "Trace Sport",
       "tvgId": "",
@@ -839,7 +1234,7 @@
       ]
     },
     {
-      "number": 43,
+      "number": 64,
       "id": "tracesportstars",
       "title": "Trace Sport Stars",
       "tvgId": "tracesportstars",
@@ -855,7 +1250,23 @@
       ]
     },
     {
-      "number": 44,
+      "number": 65,
+      "id": "1572",
+      "title": "Trace Sport Stars HD",
+      "tvgId": "1572",
+      "logo": "https://i.imgur.com/FabFP5A.png",
+      "category": "Thể thao & Sự kiện",
+      "sources": [
+        {
+          "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "needsProxy": true
+        }
+      ]
+    },
+    {
+      "number": 66,
       "id": "tvrisport",
       "title": "TVRI Sport",
       "tvgId": "",
@@ -872,7 +1283,7 @@
       ]
     },
     {
-      "number": 45,
+      "number": 67,
       "id": "vtvprimefastphimviet",
       "title": "VTVprime Phim Việt",
       "tvgId": "vtvprime-fast-phim-viet",
@@ -887,7 +1298,7 @@
       ]
     },
     {
-      "number": 46,
+      "number": 68,
       "id": "vtvprimefastuefa",
       "title": "VTVprime UEFA",
       "tvgId": "vtvprime-fast-uefa",
@@ -902,7 +1313,7 @@
       ]
     },
     {
-      "number": 47,
+      "number": 69,
       "id": "aljazeeraenglish",
       "title": "Al Jazeera English",
       "tvgId": "AlJazeeraEnglish",
@@ -924,7 +1335,7 @@
       ]
     },
     {
-      "number": 48,
+      "number": 70,
       "id": "animal",
       "title": "Animal Planet",
       "tvgId": "animalhd",
@@ -936,7 +1347,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 5307219
+          "maxBitrate": 4598596
         },
         {
           "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ap.smil/manifest.mpd",
@@ -954,7 +1365,7 @@
       ]
     },
     {
-      "number": 49,
+      "number": 71,
       "id": "axn",
       "title": "AXN HD",
       "tvgId": "axnhd",
@@ -977,7 +1388,7 @@
       ]
     },
     {
-      "number": 50,
+      "number": 72,
       "id": "bbcearth",
       "title": "BBC Earth",
       "tvgId": "bbcearth",
@@ -1000,7 +1411,7 @@
       ]
     },
     {
-      "number": 51,
+      "number": 73,
       "id": "bbclifestyle",
       "title": "BBC Lifestyle",
       "tvgId": "bbclifestyle",
@@ -1023,7 +1434,7 @@
       ]
     },
     {
-      "number": 52,
+      "number": 74,
       "id": "bbcworldnews",
       "title": "BBC World News",
       "tvgId": "bbcworldnews",
@@ -1048,12 +1459,12 @@
           "type": "hls",
           "label": "S2 · HLS HD",
           "maxHeight": 480,
-          "maxBitrate": 1480000
+          "maxBitrate": 1870000
         }
       ]
     },
     {
-      "number": 53,
+      "number": 75,
       "id": "briantvla",
       "title": "Brian TV",
       "tvgId": "BrianTV.la@SD",
@@ -1065,12 +1476,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 1330161
+          "maxBitrate": 1310177
         }
       ]
     },
     {
-      "number": 54,
+      "number": 76,
       "id": "cjbsbs",
       "title": "CJB SBS",
       "tvgId": "",
@@ -1082,12 +1493,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 3126816
+          "maxBitrate": 3211040
         }
       ]
     },
     {
-      "number": 55,
+      "number": 77,
       "id": "clubbingtv",
       "title": "Clubbing TV",
       "tvgId": "clubbingtv",
@@ -1099,12 +1510,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 5005448
+          "maxBitrate": 5029213
         }
       ]
     },
     {
-      "number": 56,
+      "number": 78,
       "id": "cna",
       "title": "CNA",
       "tvgId": "cna",
@@ -1119,7 +1530,7 @@
       ]
     },
     {
-      "number": 57,
+      "number": 79,
       "id": "cnn",
       "title": "CNN",
       "tvgId": "cnn",
@@ -1150,7 +1561,7 @@
       ]
     },
     {
-      "number": 58,
+      "number": 80,
       "id": "deutschewelle",
       "title": "Deutsche Welle",
       "tvgId": "dw",
@@ -1165,7 +1576,7 @@
       ]
     },
     {
-      "number": 59,
+      "number": 81,
       "id": "discovery",
       "title": "Discovery",
       "tvgId": "discoveryhd",
@@ -1195,7 +1606,7 @@
       ]
     },
     {
-      "number": 60,
+      "number": 82,
       "id": "discoveryasia",
       "title": "Discovery Asia",
       "tvgId": "discoveryasiahd",
@@ -1218,7 +1629,7 @@
       ]
     },
     {
-      "number": 61,
+      "number": 83,
       "id": "dmax",
       "title": "DMAX",
       "tvgId": "dmax",
@@ -1241,7 +1652,7 @@
       ]
     },
     {
-      "number": 62,
+      "number": 84,
       "id": "dw",
       "title": "DW",
       "tvgId": "dw",
@@ -1265,24 +1676,7 @@
       ]
     },
     {
-      "number": 63,
-      "id": "ebse",
-      "title": "EBS E",
-      "tvgId": "",
-      "logo": "https://cdn.aptoide.com/imgs/6/7/e/67edd0054bd79fb633b11710eeeba298_fgraphic.png",
-      "category": "Quốc tế",
-      "sources": [
-        {
-          "url": "https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "maxHeight": 400,
-          "maxBitrate": 1135737
-        }
-      ]
-    },
-    {
-      "number": 64,
+      "number": 85,
       "id": "ebs1",
       "title": "EBS1",
       "tvgId": "",
@@ -1290,23 +1684,23 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8",
+          "url": "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 400,
-          "maxBitrate": 1148358
+          "maxBitrate": 1160491
         },
         {
-          "url": "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
+          "url": "https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD",
           "maxHeight": 400,
-          "maxBitrate": 1148208
+          "maxBitrate": 1151664
         }
       ]
     },
     {
-      "number": 65,
+      "number": 86,
       "id": "ebs2",
       "title": "EBS2",
       "tvgId": "",
@@ -1318,19 +1712,19 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 400,
-          "maxBitrate": 1154068
+          "maxBitrate": 1130779
         },
         {
           "url": "https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD",
           "maxHeight": 400,
-          "maxBitrate": 1142198
+          "maxBitrate": 1110195
         }
       ]
     },
     {
-      "number": 66,
+      "number": 87,
       "id": "fashion",
       "title": "Fashion TV",
       "tvgId": "fashionhd",
@@ -1338,24 +1732,9 @@
       "category": "Quốc tế",
       "sources": [
         {
-          "url": "https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 9160880
-        },
-        {
-          "url": "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 7420000,
-          "needsProxy": true
-        },
-        {
           "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ftv.smil/manifest.mpd",
           "type": "dash",
-          "label": "S3 · MyTV DRM",
+          "label": "S1 · MyTV DRM",
           "maxHeight": 1080,
           "maxBitrate": 4500000,
           "clearKeys": {
@@ -1368,12 +1747,12 @@
         {
           "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8",
           "type": "hls",
-          "label": "S4 · HLS HD"
+          "label": "S2 · HLS HD"
         }
       ]
     },
     {
-      "number": 67,
+      "number": 88,
       "id": "france24eng",
       "title": "France 24",
       "tvgId": "france24eng",
@@ -1388,7 +1767,7 @@
       ]
     },
     {
-      "number": 68,
+      "number": 89,
       "id": "g1sbs",
       "title": "G1 SBS",
       "tvgId": "",
@@ -1400,12 +1779,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 2654258
+          "maxBitrate": 937098
         }
       ]
     },
     {
-      "number": 69,
+      "number": 90,
       "id": "jtvsbs",
       "title": "JTV SBS",
       "tvgId": "",
@@ -1420,7 +1799,27 @@
       ]
     },
     {
-      "number": 70,
+      "number": 91,
+      "id": "kix",
+      "title": "KIX HD",
+      "tvgId": "kix",
+      "logo": "https://static.wikia.nocookie.net/logos/images/2/26/KIX.png/revision/latest/scale-to-width-down/1200?cb=20211017094335&path-prefix=vi",
+      "category": "Quốc tế",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=kix",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4221000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 92,
       "id": "koreancentraltelevisionkp",
       "title": "Korean Central Television",
       "tvgId": "KoreanCentralTelevision.kp@HD",
@@ -1435,51 +1834,7 @@
       ]
     },
     {
-      "number": 71,
-      "id": "bloomberg",
-      "title": "Lloomberg - Việt Nam",
-      "tvgId": "bloomberg.VN",
-      "logo": "https://i.imgur.com/rxFZgIK.png",
-      "category": "Quốc tế",
-      "sources": [
-        {
-          "url": "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bloomberg.smil/manifest.mpd",
-          "type": "dash",
-          "label": "S1 · MyTV DRM",
-          "maxHeight": 1080,
-          "maxBitrate": 4500000,
-          "clearKeys": {
-            "1071393f8fc237f3a9a28028142110f7": "7a0f8c3c72e0ffff811d534c929c57c2"
-          },
-          "headers": {
-            "User-Agent": "Dalvik/2.1.0"
-          }
-        },
-        {
-          "url": "https://cdn4.skygo.mn/live/disk1/Bloomberg/HLSv3-FTA/Bloomberg.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD",
-          "maxHeight": 720,
-          "maxBitrate": 3782415
-        },
-        {
-          "url": "https://bloomberg.com/media-manifest/streams/asia.m3u8",
-          "type": "hls",
-          "label": "S3 · HLS HD",
-          "maxHeight": 720,
-          "maxBitrate": 1200000
-        },
-        {
-          "url": "https://www.bloomberg.com/media-manifest/streams/asia.m3u8",
-          "type": "hls",
-          "label": "S4 · HLS HD",
-          "maxHeight": 720,
-          "maxBitrate": 1200000
-        }
-      ]
-    },
-    {
-      "number": 72,
+      "number": 93,
       "id": "lovenature",
       "title": "Love Nature 4K",
       "tvgId": "",
@@ -1496,7 +1851,7 @@
       ]
     },
     {
-      "number": 73,
+      "number": 94,
       "id": "mbc",
       "title": "MBC",
       "tvgId": "",
@@ -1516,7 +1871,22 @@
       ]
     },
     {
-      "number": 74,
+      "number": 95,
+      "id": "mbcamerica",
+      "title": "MBC",
+      "tvgId": "mbcamerica",
+      "logo": "https://img.imbc.com/commons/2018/image/main/mbc-logo.png",
+      "category": "Quốc tế",
+      "sources": [
+        {
+          "url": "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 96,
       "id": "mbcchungbuk",
       "title": "MBC Chungbuk",
       "tvgId": "",
@@ -1528,12 +1898,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 3416486
+          "maxBitrate": 2236748
         }
       ]
     },
     {
-      "number": 75,
+      "number": 97,
       "id": "mbcdaegu",
       "title": "MBC Daegu",
       "tvgId": "",
@@ -1545,12 +1915,29 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 480,
-          "maxBitrate": 1300746
+          "maxBitrate": 1346812
         }
       ]
     },
     {
-      "number": 76,
+      "number": 98,
+      "id": "mbcjeju",
+      "title": "MBC Jeju",
+      "tvgId": "",
+      "logo": "https://jejumbc.com/main/images/news/jj1.jpg",
+      "category": "Quốc tế",
+      "sources": [
+        {
+          "url": "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 352,
+          "maxBitrate": 1995284
+        }
+      ]
+    },
+    {
+      "number": 99,
       "id": "mbcmokpo",
       "title": "MBC Mokpo",
       "tvgId": "",
@@ -1562,12 +1949,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 4742112
+          "maxBitrate": 4384611
         }
       ]
     },
     {
-      "number": 77,
+      "number": 100,
       "id": "mbcyeosu",
       "title": "MBC Yeosu",
       "tvgId": "",
@@ -1579,12 +1966,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 1939423
+          "maxBitrate": 1947988
         }
       ]
     },
     {
-      "number": 78,
+      "number": 101,
       "id": "news24",
       "title": "News24",
       "tvgId": "",
@@ -1600,7 +1987,7 @@
       ]
     },
     {
-      "number": 79,
+      "number": 102,
       "id": "newsmax",
       "title": "Newsmax",
       "tvgId": "newsmax",
@@ -1617,7 +2004,7 @@
       ]
     },
     {
-      "number": 80,
+      "number": 103,
       "id": "nhk",
       "title": "NHK World Japan - Việt Nam",
       "tvgId": "nhkworld.VN",
@@ -1643,7 +2030,7 @@
       ]
     },
     {
-      "number": 81,
+      "number": 104,
       "id": "nhkworldpremium",
       "title": "NHK WORLD PREMIUM",
       "tvgId": "NHKWorldPremium",
@@ -1661,7 +2048,7 @@
       ]
     },
     {
-      "number": 82,
+      "number": 105,
       "id": "rai1",
       "title": "Rai 1",
       "tvgId": "rai1",
@@ -1676,7 +2063,7 @@
       ]
     },
     {
-      "number": 83,
+      "number": 106,
       "id": "scs",
       "title": "SCS",
       "tvgId": "",
@@ -1688,12 +2075,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 4078873
+          "maxBitrate": 3998944
         }
       ]
     },
     {
-      "number": 84,
+      "number": 107,
       "id": "telesurenglish",
       "title": "TeleSUR English",
       "tvgId": "",
@@ -1708,7 +2095,7 @@
       ]
     },
     {
-      "number": 85,
+      "number": 108,
       "id": "tlc",
       "title": "TLC",
       "tvgId": "tlchd",
@@ -1736,7 +2123,7 @@
       ]
     },
     {
-      "number": 86,
+      "number": 109,
       "id": "trtworld",
       "title": "TRT World",
       "tvgId": "trtworld",
@@ -1752,7 +2139,7 @@
       ]
     },
     {
-      "number": 87,
+      "number": 110,
       "id": "tvchosun",
       "title": "TV Chosun",
       "tvgId": "",
@@ -1764,7 +2151,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 5741343,
+          "maxBitrate": 5011880,
           "headers": {
             "Referer": "http://broadcast.tvchosun.com/onair/on.cstv"
           }
@@ -1774,12 +2161,12 @@
           "type": "hls",
           "label": "S2 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 2982457
+          "maxBitrate": 2555297
         }
       ]
     },
     {
-      "number": 88,
+      "number": 111,
       "id": "tvchosun2",
       "title": "TV Chosun 2",
       "tvgId": "",
@@ -1791,7 +2178,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 5741343,
+          "maxBitrate": 5011880,
           "headers": {
             "Referer": "http://broadcast.tvchosun.com/onair/on.cstv"
           }
@@ -1799,7 +2186,7 @@
       ]
     },
     {
-      "number": 89,
+      "number": 112,
       "id": "tv5style",
       "title": "TV5MONDE Style",
       "tvgId": "tv5style",
@@ -1817,7 +2204,7 @@
       ]
     },
     {
-      "number": 90,
+      "number": 113,
       "id": "tvk",
       "title": "TVK",
       "tvgId": "",
@@ -1829,12 +2216,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 3501312
+          "maxBitrate": 3709240
         }
       ]
     },
     {
-      "number": 91,
+      "number": 114,
       "id": "tvn",
       "title": "TVN",
       "tvgId": "",
@@ -1846,7 +2233,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 2355916,
+          "maxBitrate": 3194760,
           "headers": {
             "Referer": "http://broadcast.tvchosun.com/onair/on2.cstv"
           }
@@ -1854,7 +2241,7 @@
       ]
     },
     {
-      "number": 92,
+      "number": 115,
       "id": "tvppolonia",
       "title": "TVP Polonia",
       "tvgId": "tvppolonia",
@@ -1869,7 +2256,7 @@
       ]
     },
     {
-      "number": 93,
+      "number": 116,
       "id": "virginmediafourie",
       "title": "Virgin Media Four",
       "tvgId": "VirginMediaFour.ie",
@@ -1892,7 +2279,7 @@
       ]
     },
     {
-      "number": 94,
+      "number": 117,
       "id": "virginmediathreeie",
       "title": "Virgin Media Three",
       "tvgId": "VirginMediaThree.ie",
@@ -1915,7 +2302,7 @@
       ]
     },
     {
-      "number": 95,
+      "number": 118,
       "id": "zoomoo",
       "title": "ZooMoo",
       "tvgId": "zoomoo",
@@ -1931,7 +2318,142 @@
       ]
     },
     {
-      "number": 96,
+      "number": 119,
+      "id": "360kdrama",
+      "title": "360 K-Drama",
+      "tvgId": "360kdrama",
+      "logo": "https://img-zlr1.tv360.vn/image1/2026/04/09/21/1775744591740/79928f9b003f_640_360.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=360-k-drama",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5940896,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 120,
+      "id": "360phimaumy",
+      "title": "360 Phim Âu Mỹ",
+      "tvgId": "360phimaumy",
+      "logo": "https://img-zlr1.tv360.vn/image1/2026/04/09/08/1775697767861/9a6dc88794cf_640_360.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=phim-au-my",
+          "type": "audio",
+          "label": "S1 · Radio",
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "number": 121,
+      "id": "abcnewsau",
+      "title": "ABC NEWS",
+      "tvgId": "ABCNews.au",
+      "logo": "https://i.imgur.com/BrW7gk8.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "id": "abhptvus",
+      "title": "ABHP TV",
+      "tvgId": "ABHPTV.us@HD",
+      "logo": "https://i.imgur.com/QznvBD7.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vietprocast.app/hls/abhp/index.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 123,
+      "id": "alarabiyaae",
+      "title": "Al Arabiya",
+      "tvgId": "Alarabiya.ae@SD",
+      "logo": "https://i.imgur.com/NXFkYFj.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080
+        }
+      ]
+    },
+    {
+      "number": 124,
+      "id": "alsaudiyasa",
+      "title": "Al Saudiya",
+      "tvgId": "AlSaudiya.sa@SD",
+      "logo": "https://i.imgur.com/GRQTndk.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3240000
+        }
+      ]
+    },
+    {
+      "number": 125,
+      "id": "allabouthokkaidochannel",
+      "title": "All About Hokkaido Channel",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/hokkaido_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5095721
+        }
+      ]
+    },
+    {
+      "number": 126,
+      "id": "allaboutkyushuchannel",
+      "title": "All About Kyushu Channel",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/marugoto-kyushu_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5529943
+        }
+      ]
+    },
+    {
+      "number": 127,
       "id": "angiangtv1vn",
       "title": "An Giang TV 1",
       "tvgId": "AnGiangTV1.vn@SD",
@@ -1946,7 +2468,41 @@
       ]
     },
     {
-      "number": 97,
+      "number": 128,
+      "id": "angeltv",
+      "title": "ANGEL TV",
+      "tvgId": "",
+      "logo": "https://i.imgur.com/qKLEGU7.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://janya-digimix.akamaized.net/vglive-sk-703035/indochina/ngrp:angelindochina_all/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2187200
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "id": "animaxfree",
+      "title": "Animax FREE",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/anime_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 10083261
+        }
+      ]
+    },
+    {
+      "number": 130,
       "id": "antv",
       "title": "ANTV HD",
       "tvgId": "antvhd",
@@ -1961,7 +2517,7 @@
       ]
     },
     {
-      "number": 98,
+      "number": 131,
       "id": "angiang1",
       "title": "ATV1 - Báo và PTTH An Giang",
       "tvgId": "angiang1",
@@ -1977,7 +2533,7 @@
       ]
     },
     {
-      "number": 99,
+      "number": 132,
       "id": "angiang2",
       "title": "ATV2 | Báo và PTTH An Giang",
       "tvgId": "angiang2",
@@ -1993,7 +2549,7 @@
       ]
     },
     {
-      "number": 100,
+      "number": 133,
       "id": "angiang3",
       "title": "ATV3 - Báo và PTTH An Giang",
       "tvgId": "angiang3",
@@ -2012,7 +2568,39 @@
       ]
     },
     {
-      "number": 101,
+      "number": 134,
+      "id": "baanbaantv73th",
+      "title": "Baan Baan TV 73",
+      "tvgId": "BaanBaanTV73.th@SD",
+      "logo": "https://i.imgur.com/JGLy1Pm.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vdo.plathong.net/live8794/live8794/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 135,
+      "id": "beautifullifetvtw",
+      "title": "Beautiful Life TV",
+      "tvgId": "BeautifulLifeTV.tw@SD",
+      "logo": "https://i.imgur.com/hkwcBM9.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2491641
+        }
+      ]
+    },
+    {
+      "number": 136,
       "id": "hatinh",
       "title": "BHTTV - Báo và PTTH Hà Tĩnh",
       "tvgId": "hatinh",
@@ -2028,7 +2616,7 @@
       ]
     },
     {
-      "number": 102,
+      "number": 137,
       "id": "bacninh",
       "title": "BTV - Báo và PTTH Thành Phố Bắc Ninh",
       "tvgId": "bacninh",
@@ -2048,7 +2636,57 @@
       ]
     },
     {
-      "number": 103,
+      "number": 138,
+      "id": "businesspremiumchannel",
+      "title": "Business Premium Channel",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/business_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 3709667
+        }
+      ]
+    },
+    {
+      "number": 139,
+      "id": "camautvvn",
+      "title": "Ca Mau TV [Geo-blocked]",
+      "tvgId": "CaMauTV.vn@SD",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau%20HD/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://tv.ctvcamau.vn/live/tv/tv.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "needsProxy": true
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "id": "campingoutdoorchannel",
+      "title": "Camping & Outdoor Channel",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/camp_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 9017991
+        }
+      ]
+    },
+    {
+      "number": 141,
       "id": "canthotv2vn",
       "title": "Can Tho TV 2",
       "tvgId": "CanThoTV2.vn@SD",
@@ -2063,7 +2701,7 @@
       ]
     },
     {
-      "number": 104,
+      "number": 142,
       "id": "cantho1",
       "title": "Cần Thơ 1 HD - Báo và PTTH Thành Phố Cần Thơ",
       "tvgId": "cantho1",
@@ -2071,19 +2709,14 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://live.canthotv.vn/live/tv/chunklist_w693005420.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://live.canthotv.vn/live/tv/chunklist.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD"
         }
       ]
     },
     {
-      "number": 105,
+      "number": 143,
       "id": "cantho2",
       "title": "Cần Thơ 2 HD - Báo và PTTH Thành Phố Cần Thơ",
       "tvgId": "cantho2",
@@ -2091,42 +2724,14 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://live.canthotv.vn/cs2/live.stream/chunklist_w1497265452.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD"
-        },
-        {
           "url": "https://live.canthotv.vn/cs2/live.stream/chunklist.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD"
         }
       ]
     },
     {
-      "number": 106,
-      "id": "cantho3",
-      "title": "Cần Thơ 3 HD - Báo và PTTH Thành Phố Cần Thơ",
-      "tvgId": "cantho3",
-      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/CanTho3.png",
-      "category": "Địa phương",
-      "sources": [
-        {
-          "url": "https://live.canthotv.vn/cs3/tv/chunklist_w1003748170.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "url": "https://live.canthotv.vn/cs3/tv/chunklist.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD"
-        }
-      ]
-    },
-    {
-      "number": 107,
+      "number": 144,
       "id": "camau",
       "title": "CTV HD - Báo và PTTH Cà Mau",
       "tvgId": "camau",
@@ -2142,7 +2747,7 @@
       ]
     },
     {
-      "number": 108,
+      "number": 145,
       "id": "danangtv1",
       "title": "Da Nang TV 1",
       "tvgId": "",
@@ -2157,7 +2762,22 @@
       ]
     },
     {
-      "number": 109,
+      "number": 146,
+      "id": "danangtv1vn",
+      "title": "Da Nang TV 1",
+      "tvgId": "DaNangTV1.vn@SD",
+      "logo": "https://i.imgur.com/EOMuO1z.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 147,
       "id": "danangtv2",
       "title": "Da Nang TV2",
       "tvgId": "",
@@ -2172,22 +2792,37 @@
       ]
     },
     {
-      "number": 110,
-      "id": "daklaktvvn",
-      "title": "Dak Lak TV",
-      "tvgId": "DakLakTV.vn@SD",
-      "logo": "https://i.imgur.com/gFfZvTW.png",
+      "number": 148,
+      "id": "danangtv2vn",
+      "title": "Da Nang TV2",
+      "tvgId": "DaNangTV2.vn@SD",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/DRT%20-%20Da%20Nang%20TV/DRT2%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20%C4%90%C3%A0%20N%E1%BA%B5ng%202%20%E2%80%A2%20B%E1%BA%A3n%202.png",
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8",
+          "url": "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD"
         }
       ]
     },
     {
-      "number": 111,
+      "number": 149,
+      "id": "dvbtvmm",
+      "title": "Democratic Voice of Burma TV",
+      "tvgId": "DVBTV.mm@SD",
+      "logo": "https://i.imgur.com/VdezHOv.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://live-stream.dvb.no/hls/stream_src/index.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 150,
       "id": "dienbientvvn",
       "title": "Dien Bien TV",
       "tvgId": "DienBienTV.vn@SD",
@@ -2199,34 +2834,29 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 11963944
+          "maxBitrate": 4238847
         }
       ]
     },
     {
-      "number": 112,
-      "id": "daklak",
-      "title": "DRT HD - Báo và PTTH Đắk Lắk",
-      "tvgId": "daklak",
-      "logo": "https://img-zlr1.tv360.vn/image1/2025/06/30/11/1751256466336/bda77a407209_640_360.png",
+      "number": 151,
+      "id": "discoveryscience",
+      "title": "DISCOVERY SCIENCE HD",
+      "tvgId": "",
+      "logo": "https://i.postimg.cc/90Lt4Zfp/Discovery-science.png",
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8",
+          "url": "http://cdn4.skygo.mn/live/disk1/ScienceSoutheast/HLSv3-FTA/ScienceSoutheast.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 5375672
-        },
-        {
-          "url": "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD"
+          "maxHeight": 720,
+          "maxBitrate": 3782415
         }
       ]
     },
     {
-      "number": 113,
+      "number": 152,
       "id": "dongnai2",
       "title": "ĐNNRTV2 - Báo và PTTH Đồng Nai",
       "tvgId": "dongnai2",
@@ -2241,7 +2871,7 @@
       ]
     },
     {
-      "number": 114,
+      "number": 153,
       "id": "dongnai3",
       "title": "ĐNNRTV3 - Báo và PTTH Đồng Nai",
       "tvgId": "dongnai3",
@@ -2253,7 +2883,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 1030000,
+          "maxBitrate": 1050000,
           "headers": {
             "User-Agent": "Dalvik/2.1.0"
           },
@@ -2262,7 +2892,7 @@
       ]
     },
     {
-      "number": 115,
+      "number": 154,
       "id": "danang1",
       "title": "ĐNRT1 - Báo và PTTH Đà Nẵng",
       "tvgId": "danang1",
@@ -2270,21 +2900,14 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "http://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 4408087
-        },
-        {
           "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD"
         }
       ]
     },
     {
-      "number": 116,
+      "number": 155,
       "id": "danang2",
       "title": "ĐNRT2 - Báo và PTTH Đà Nẵng",
       "tvgId": "danang2",
@@ -2296,12 +2919,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 4294518
+          "maxBitrate": 4311428
         }
       ]
     },
     {
-      "number": 117,
+      "number": 156,
       "id": "dnrtv1-hd-th-dong-nai",
       "title": "ĐNRTV1 HD | TH Đồng Nai",
       "tvgId": "dongnai1.VN",
@@ -2316,7 +2939,158 @@
       ]
     },
     {
-      "number": 118,
+      "number": 157,
+      "id": "dienbien",
+      "title": "ĐTV HD - Báo Điện Biên Phủ",
+      "tvgId": "dienbien",
+      "logo": "https://img-zlr1.tv360.vn/image1/2020_09_23/1600823593760/3a9a9e608e8d_640_360.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://live-hq.evgcdn.net/live/2855dfeccb7f49a41a2b0441b3bfeda413c/chunklist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        },
+        {
+          "url": "https://live.mediatech.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/chunklist.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "id": "958",
+      "title": "English Club TV",
+      "tvgId": "958",
+      "logo": "https://i.imgur.com/9FMvaRK.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://dash.antik.sk/live/test_ectv_hd_1200/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 159,
+      "id": "2266",
+      "title": "Euronews",
+      "tvgId": "2266",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 3466446
+        }
+      ]
+    },
+    {
+      "number": 160,
+      "id": "everytimeiwatch",
+      "title": "Every time I watch",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/ryokou_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 14259453
+        }
+      ]
+    },
+    {
+      "number": 161,
+      "id": "ewtnus",
+      "title": "EWTN Asia-Pacific",
+      "tvgId": "EWTN.us",
+      "logo": "https://i.imgur.com/KvpMbkd.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2728000,
+          "needsProxy": true
+        }
+      ]
+    },
+    {
+      "number": 162,
+      "id": "fasttvnewspoweredby17live",
+      "title": "Fast TV NEWS Powered by 17LIVE",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/news_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5683949
+        }
+      ]
+    },
+    {
+      "number": 163,
+      "id": "foxnews",
+      "title": "FOX NEWS",
+      "tvgId": "",
+      "logo": "https://i.postimg.cc/TKWPWsXt/Fox-News-Channel.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "http://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 240,
+          "maxBitrate": 415296
+        }
+      ]
+    },
+    {
+      "number": 164,
+      "id": "300093",
+      "title": "FRANCE 24 FRENCH",
+      "tvgId": "300093",
+      "logo": "https://i.imgur.com/u8N6uoj.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 165,
+      "id": "gebnetworkuskbpxld",
+      "title": "GEB Network KBPX-LD",
+      "tvgId": "GEBNetwork.us@KBPXLD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/GEB_logo_blue.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://edge1.lifestreamcdn.com/live/geb/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 166,
       "id": "gialaitv",
       "title": "Gia Lai TV",
       "tvgId": "",
@@ -2331,22 +3105,56 @@
       ]
     },
     {
-      "number": 119,
-      "id": "hanoi1",
-      "title": "H1 - Báo và PTTH Hà Nội",
-      "tvgId": "hanoi1",
-      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/H1.jpg",
+      "number": 167,
+      "id": "gialaitvvn",
+      "title": "Gia Lai TV",
+      "tvgId": "GiaLaiTV.vn@SD",
+      "logo": "https://i.imgur.com/oUSJX0X.png",
       "category": "Địa phương",
       "sources": [
         {
-          "url": "http://luuchieu.truyenhinhso.vn/media/live/D8F673B9DBBAECC4D440A0B4/index.m3u8",
+          "url": "http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8",
           "type": "hls",
-          "label": "S1 · TruyềnHìnhSố"
+          "label": "S1 · HLS HD"
         }
       ]
     },
     {
-      "number": 120,
+      "number": 168,
+      "id": "goandshogilight",
+      "title": "Go and Shogi Light",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/igoshogi_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5116869
+        }
+      ]
+    },
+    {
+      "number": 169,
+      "id": "golflife",
+      "title": "GOLF LIFE",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/golf-life_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 8850462
+        }
+      ]
+    },
+    {
+      "number": 170,
       "id": "hanoi2",
       "title": "H2 - Báo và PTTH Hà Nội",
       "tvgId": "hanoi2",
@@ -2361,7 +3169,7 @@
       ]
     },
     {
-      "number": 121,
+      "number": 171,
       "id": "hagiangtvvn",
       "title": "Ha Giang TV",
       "tvgId": "HaGiangTV.vn@SD",
@@ -2376,7 +3184,90 @@
       ]
     },
     {
-      "number": 122,
+      "number": 172,
+      "id": "halaltv",
+      "title": "Halal TV",
+      "tvgId": "",
+      "logo": "https://i.postimg.cc/sBZ5bkzb/halal-tv-th.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vdo.plathong.net/Halaltv/Halaltv/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 173,
+      "id": "historicaldramatv",
+      "title": "Historical Drama TV",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/jidaigeki_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 16534986
+        }
+      ]
+    },
+    {
+      "number": 174,
+      "id": "hitv",
+      "title": "HiTV",
+      "tvgId": "hitv",
+      "logo": "https://img-zlr1.tv360.vn/image1/2020_09_23/1600823412691/61627b84a612_640_360.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vmttv.dpdns.org/tv360/?id=hitv",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4086441
+        }
+      ]
+    },
+    {
+      "number": 175,
+      "id": "hmongstartvus",
+      "title": "Hmong Star TV",
+      "tvgId": "HmongStarTV.us@SD",
+      "logo": "https://i.imgur.com/dRsacao.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2909980
+        }
+      ]
+    },
+    {
+      "number": 176,
+      "id": "hmongtvnetworkus",
+      "title": "Hmong TV Network",
+      "tvgId": "HmongTVNetwork.us@SD",
+      "logo": "https://yt3.googleusercontent.com/aj3kdBQTgfxP-bDnleou4m1ykjPRFexvfTZZuvWlNc75Hn9-NTqXYEdEJ_KOcTSsbKj24K1B9BM=s512-c-k-c0x00ffffff-no-rj",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livefta.malimarcdn.com/ftaedge00/cvabroadcasting.stream/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2865126
+        }
+      ]
+    },
+    {
+      "number": 177,
       "id": "hungyen",
       "title": "HY - Báo và PTTH Hưng Yên",
       "tvgId": "hungyen",
@@ -2388,7 +3279,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 3226832
+          "maxBitrate": 2740664
         },
         {
           "url": "http://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8",
@@ -2398,7 +3289,73 @@
       ]
     },
     {
-      "number": 123,
+      "number": 178,
+      "id": "ibctv",
+      "title": "IBC TV",
+      "tvgId": "",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqnLzHmUl0uQgcEAaZzwjm5rEw3JejZ5QV355DUTTrKSXhD5RCWnx2y_BepaE6Ar_9s_IZkb-BH9euHvc4qFrhxKIMJNOqQmgs8Q_XGKKlbjmLf05yYWfvaJX92hH9mwcOtwKUayWD-bLbZ46yuQWGuR3GXwNwJ51YNMm_a5FlTQ_5ZUHbCJZaFqJc2Q/s900/1683817053335.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vietprocast.app/hls/ibctv/index.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 179,
+      "id": "indiatv",
+      "title": "India TV",
+      "tvgId": "",
+      "logo": "https://i.imgur.com/ztn2IR8.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 3017366
+        }
+      ]
+    },
+    {
+      "number": 180,
+      "id": "istvla",
+      "title": "ISTV (Laos)",
+      "tvgId": "ISTV.la@SD",
+      "logo": "https://i.imgur.com/TGAKFcV.jpg",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2229947
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "id": "koreanwavechannel",
+      "title": "Korean Wave Channel",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/hanryu_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 6468252
+        }
+      ]
+    },
+    {
+      "number": 182,
       "id": "khanhhoa",
       "title": "KTV HD - Báo và PTTH Khánh Hòa",
       "tvgId": "khanhhoa",
@@ -2413,7 +3370,7 @@
       ]
     },
     {
-      "number": 124,
+      "number": 183,
       "id": "ktvkorea",
       "title": "KTV Korea",
       "tvgId": "",
@@ -2425,12 +3382,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 4348678
+          "maxBitrate": 4364604
         }
       ]
     },
     {
-      "number": 125,
+      "number": 184,
       "id": "khanhhoa1",
       "title": "KTV1 HD - Báo và PTTH Khánh Hòa",
       "tvgId": "khanhhoa1",
@@ -2445,7 +3402,7 @@
       ]
     },
     {
-      "number": 126,
+      "number": 185,
       "id": "laocaitvvn",
       "title": "Lao Cai TV",
       "tvgId": "LaoCaiTV.vn@SD",
@@ -2460,7 +3417,58 @@
       ]
     },
     {
-      "number": 127,
+      "number": 186,
+      "id": "laothaitvus",
+      "title": "Lao-Thai TV",
+      "tvgId": "LaoThaiTV.us@SD",
+      "logo": "https://i.imgur.com/q6cQzbv.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livefta.malimarcdn.com/ftaedge00/laothaius.sdp/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 1022992
+        }
+      ]
+    },
+    {
+      "number": 187,
+      "id": "leminotv",
+      "title": "Lemino TV",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/lemio_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5520928
+        }
+      ]
+    },
+    {
+      "number": 188,
+      "id": "lovenature4k",
+      "title": "LOVE NATURE 4K",
+      "tvgId": "lovenature4k",
+      "logo": "https://i.imgur.com/Cj5a1JF.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 2160,
+          "maxBitrate": 11718961
+        }
+      ]
+    },
+    {
+      "number": 189,
       "id": "langson",
       "title": "LSTV HD - Báo và PTTH Lạng Sơn",
       "tvgId": "langson",
@@ -2468,26 +3476,19 @@
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 3136598
-        },
-        {
           "url": "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8",
           "type": "hls",
-          "label": "S2 · HLS HD"
+          "label": "S1 · HLS HD"
         },
         {
           "url": "http://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8",
           "type": "hls",
-          "label": "S3 · HLS HD"
+          "label": "S2 · HLS HD"
         }
       ]
     },
     {
-      "number": 128,
+      "number": 190,
       "id": "laichau",
       "title": "LTV - Báo Lai Châu",
       "tvgId": "laichau",
@@ -2502,7 +3503,7 @@
       ]
     },
     {
-      "number": 129,
+      "number": 191,
       "id": "lamdong1",
       "title": "LTV1 HD - Báo và PTTH Lâm Đồng",
       "tvgId": "lamdong1",
@@ -2523,7 +3524,7 @@
       ]
     },
     {
-      "number": 130,
+      "number": 192,
       "id": "lamdong2",
       "title": "LTV2 HD - Báo và PTTH Lâm Đồng",
       "tvgId": "lamdong2",
@@ -2538,7 +3539,100 @@
       ]
     },
     {
-      "number": 131,
+      "number": 193,
+      "id": "madanichannelurdu",
+      "title": "Madani Channel Urdu",
+      "tvgId": "",
+      "logo": "https://i.imgur.com/MitLeCJ.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 3220800
+        }
+      ]
+    },
+    {
+      "number": 194,
+      "id": "mnbworldmn",
+      "title": "MNB World",
+      "tvgId": "MNBWorld.mn@SD",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "type": "dash",
+          "label": "S1 · DASH HD",
+          "maxHeight": 1080,
+          "maxBitrate": 6000000,
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "number": 195,
+      "id": "ninhbinh",
+      "title": "NBTV - Báo và PTTH Ninh Bình",
+      "tvgId": "ninhbinh",
+      "logo": "https://img-zlr1.tv360.vn/image1/2024/10/07/16/1728293640310/9aea44bf0f8d_640_360.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2771120
+        },
+        {
+          "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/chunklist.m3u8",
+          "type": "hls",
+          "label": "S2 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 196,
+      "id": "news1stin",
+      "title": "News 1st India",
+      "tvgId": "News1st.in@SD",
+      "logo": "https://i.imgur.com/K3hlwDk.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 396,
+          "maxBitrate": 2224580
+        }
+      ]
+    },
+    {
+      "number": 197,
+      "id": "newsonepk",
+      "title": "NewsOne Pakistan",
+      "tvgId": "NewsOne.pk@SD",
+      "logo": "https://i.imgur.com/ivrRYMk.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 774820
+        }
+      ]
+    },
+    {
+      "number": 198,
       "id": "ngheantv",
       "title": "Nghe An TV",
       "tvgId": "",
@@ -2553,12 +3647,27 @@
         {
           "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8",
           "type": "hls",
+          "label": "S2 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 199,
+      "id": "ngheantvvn",
+      "title": "Nghe An TV",
+      "tvgId": "NgheAnTV.vn@SD",
+      "logo": "https://i.imgur.com/d9YEEwC.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8",
+          "type": "hls",
           "label": "S1 · HLS HD"
         }
       ]
     },
     {
-      "number": 132,
+      "number": 200,
       "id": "ntv",
       "title": "NTV",
       "tvgId": "",
@@ -2570,12 +3679,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 3197212
+          "maxBitrate": 2771120
         }
       ]
     },
     {
-      "number": 133,
+      "number": 201,
       "id": "nghean",
       "title": "NTV - Báo và PTTH Nghệ An",
       "tvgId": "nghean",
@@ -2587,7 +3696,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 3389013
+          "maxBitrate": 3197162
         },
         {
           "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8",
@@ -2597,7 +3706,93 @@
       ]
     },
     {
-      "number": 134,
+      "number": 202,
+      "id": "ohmuanglaotvla",
+      "title": "Oh Muang Lao TV",
+      "tvgId": "OhMuangLaoTV.la@SD",
+      "logo": "https://i.imgur.com/SdB3Vyr.jpg",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 1336989
+        }
+      ]
+    },
+    {
+      "number": 203,
+      "id": "oriconnews",
+      "title": "Oricon News",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/entame-news_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4803485
+        }
+      ]
+    },
+    {
+      "number": 204,
+      "id": "peacetvenglishae",
+      "title": "Peace TV English",
+      "tvgId": "PeaceTVEnglish.ae@SD",
+      "logo": "https://i.imgur.com/rjgCM2B.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 7540000,
+          "needsProxy": true
+        }
+      ]
+    },
+    {
+      "number": 205,
+      "id": "pettv",
+      "title": "Pet TV",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/pet_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 10859301
+        }
+      ]
+    },
+    {
+      "number": 206,
+      "id": "piarakugozanmai",
+      "title": "Pia Rakugo Zanmai",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/pia-rakugo-zanmai_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 2175617
+        }
+      ]
+    },
+    {
+      "number": 207,
       "id": "phutho",
       "title": "PTV HD - Báo và PTTH Phú Thọ",
       "tvgId": "phutho",
@@ -2617,7 +3812,7 @@
       ]
     },
     {
-      "number": 135,
+      "number": 208,
       "id": "quangngai",
       "title": "QNgTV1 - Báo và PTTH Quảng Ngãi",
       "tvgId": "quangngai",
@@ -2629,7 +3824,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 2222912
+          "maxBitrate": 213944
         },
         {
           "url": "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8",
@@ -2639,41 +3834,25 @@
       ]
     },
     {
-      "number": 136,
-      "id": "qpvnth",
-      "title": "QPVN - TH QUỐC PHÒNG VIỆT NAM",
-      "tvgId": "qpvnth",
-      "logo": "https://i.imgur.com/UIGZw0y.png",
+      "number": 209,
+      "id": "quangngai2",
+      "title": "QNgTV2 - Báo và PTTH Quảng Ngãi",
+      "tvgId": "quangngai2",
+      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/QNgTV2_QuangNgai.png",
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://qpvn.vn/live/qpvn/master.m3u8",
+          "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=kon-tum-1",
           "type": "hls",
           "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 2727488
+          "maxHeight": 720,
+          "maxBitrate": 240000,
+          "needsProxy": true
         }
       ]
     },
     {
-      "number": 137,
-      "id": "qpvn",
-      "title": "QPVN HD",
-      "tvgId": "qpvnhd",
-      "logo": "https://i.ytimg.com/vi/sFLUmdwp0Z8/maxresdefault.jpg",
-      "category": "Địa phương",
-      "sources": [
-        {
-          "url": "https://qpvn.vn/live/qpvn/master.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 2727488
-        }
-      ]
-    },
-    {
-      "number": 138,
+      "number": 210,
       "id": "quangtri",
       "title": "QTTV - Báo và PTTH Quảng Trị",
       "tvgId": "quangtri",
@@ -2689,7 +3868,7 @@
       ]
     },
     {
-      "number": 139,
+      "number": 211,
       "id": "quangninh1",
       "title": "QTV1 HD - Báo và PTTH Thành Phố Quảng Ninh",
       "tvgId": "quangninh1",
@@ -2701,7 +3880,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 3170648
+          "maxBitrate": 3176824
         },
         {
           "url": "https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/chunklist.m3u8",
@@ -2711,7 +3890,7 @@
       ]
     },
     {
-      "number": 140,
+      "number": 212,
       "id": "quangninh3",
       "title": "QTV3 HD - Báo và PTTH Thành Phố Quảng Ninh",
       "tvgId": "quangninh3",
@@ -2726,7 +3905,7 @@
       ]
     },
     {
-      "number": 141,
+      "number": 213,
       "id": "quangngaitvvn",
       "title": "Quang Ngai TV",
       "tvgId": "QuangNgaiTV.vn@SD",
@@ -2741,7 +3920,121 @@
       ]
     },
     {
-      "number": 142,
+      "number": 214,
+      "id": "sbschill",
+      "title": "SBS Chill",
+      "tvgId": "",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/SBSChill_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://sbs-hls.streamguys1.com/hls/sbschill/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxBitrate": 97000
+        }
+      ]
+    },
+    {
+      "number": 215,
+      "id": "sbspopasia",
+      "title": "SBS PopAsia",
+      "tvgId": "",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/SBSPopAsia_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://sbs-hls.streamguys1.com/hls/popasia/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxBitrate": 97000
+        }
+      ]
+    },
+    {
+      "number": 216,
+      "id": "sbssouthasian",
+      "title": "SBS South Asian",
+      "tvgId": "",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/SBSSouthAsian_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://sbs-hls.streamguys1.com/hls/popdesi/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxBitrate": 97000
+        }
+      ]
+    },
+    {
+      "number": 217,
+      "id": "sharjahtvae",
+      "title": "Sharjah TV",
+      "tvgId": "SharjahTV.ae@SD",
+      "logo": "https://i.imgur.com/Oz2bPOt.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5100314
+        }
+      ]
+    },
+    {
+      "number": 218,
+      "id": "9033",
+      "title": "Silk Way TV",
+      "tvgId": "9033",
+      "logo": "https://i.imgur.com/SJNDksF.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 5389207
+        }
+      ]
+    },
+    {
+      "number": 219,
+      "id": "skynewsie",
+      "title": "SKY NEWS",
+      "tvgId": "SkyNews.ie@SD",
+      "logo": "https://i.imgur.com/jP0rB8j.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://dash.antik.sk/live/test_skynews/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 220,
+      "id": "stouchannelth",
+      "title": "STOU Channel",
+      "tvgId": "STOUChannel.th@SD",
+      "logo": "https://i.imgur.com/L3T2QZz.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 870128
+        }
+      ]
+    },
+    {
+      "number": 221,
       "id": "sonla",
       "title": "STV HD - Báo và PTTH Sơn La",
       "tvgId": "sonla",
@@ -2753,20 +4046,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 5497341
-        },
-        {
-          "url": "https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8",
-          "type": "hls",
-          "label": "S2 · HLS HD",
-          "headers": {
-            "User-Agent": "VThanhTivi"
-          }
+          "maxBitrate": 4926728
         }
       ]
     },
     {
-      "number": 143,
+      "number": 222,
       "id": "tayninhtvvn",
       "title": "Tay Ninh TV",
       "tvgId": "TayNinhTV.vn@SD",
@@ -2781,7 +4066,7 @@
       ]
     },
     {
-      "number": 144,
+      "number": 223,
       "id": "tayninh1",
       "title": "Tây Ninh TV - Báo và PTTH Tây Ninh",
       "tvgId": "tayninh1",
@@ -2793,7 +4078,7 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 3196361
+          "maxBitrate": 3185472
         },
         {
           "url": "https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8",
@@ -2803,24 +4088,39 @@
       ]
     },
     {
-      "number": 145,
-      "id": "dongthap1",
-      "title": "THĐT1 HD - Báo và PTTH Đồng Tháp",
-      "tvgId": "dongthap1",
-      "logo": "https://img-zlr1.tv360.vn/image1/2024/10/07/16/1728292788373/2f4bec83df66_640_360.png",
+      "number": 224,
+      "id": "teatvvn",
+      "title": "Tea TV",
+      "tvgId": "TeaTV.vn@SD",
+      "logo": "https://i.imgur.com/WorbnyD.jpg",
       "category": "Địa phương",
       "sources": [
         {
-          "url": "https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/teatv.sdp/playlist.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 720,
-          "maxBitrate": 3024412
+          "maxBitrate": 1916736
         }
       ]
     },
     {
-      "number": 146,
+      "number": 225,
+      "id": "thainguyentvvn",
+      "title": "Thai Nguyen TV",
+      "tvgId": "ThaiNguyenTV.vn@SD",
+      "logo": "https://thainguyentv.vn/modules/frontend/themes/ptthtn/images/logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://streaming.thainguyentv.vn/hls/livestream.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 226,
       "id": "dongthap2",
       "title": "THĐT2 - Báo và PTTH Đồng Tháp",
       "tvgId": "dongthap2",
@@ -2835,7 +4135,7 @@
       ]
     },
     {
-      "number": 147,
+      "number": 227,
       "id": "laocai",
       "title": "THLC HD - Báo và PTTH Lào Cai",
       "tvgId": "laocai",
@@ -2850,7 +4150,7 @@
       ]
     },
     {
-      "number": 148,
+      "number": 228,
       "id": "haiphong",
       "title": "THP HD - Báo và PTTH Hải Phòng",
       "tvgId": "haiphong",
@@ -2862,22 +4162,17 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,
-          "maxBitrate": 3676904
+          "maxBitrate": 3678032
         },
         {
           "url": "https://cdn.thhp.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/chunklist.m3u8",
           "type": "hls",
           "label": "S2 · HLS HD"
-        },
-        {
-          "url": "http://luuchieu.truyenhinhso.vn/media/live/92B1DFD1EC042E0358662585/index.m3u8",
-          "type": "hls",
-          "label": "S3 · TruyềnHìnhSố"
         }
       ]
     },
     {
-      "number": 149,
+      "number": 229,
       "id": "haiphong3",
       "title": "THP3 - Báo và PTTH Hải Phòng",
       "tvgId": "haiphong3",
@@ -2902,7 +4197,7 @@
       ]
     },
     {
-      "number": 150,
+      "number": 230,
       "id": "fastthvlchuyende",
       "title": "THVL Chuyên đề",
       "tvgId": "fast_thvl-chuyen-de",
@@ -2922,7 +4217,7 @@
       ]
     },
     {
-      "number": 151,
+      "number": 231,
       "id": "fastthvlthieunhi",
       "title": "THVL Thiếu nhi",
       "tvgId": "fast_thvl-thieu-nhi",
@@ -2942,23 +4237,7 @@
       ]
     },
     {
-      "number": 152,
-      "id": "thvl1",
-      "title": "THVL1 - Báo và PTTH Vĩnh Long",
-      "tvgId": "vinhlong1hd",
-      "logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/THVL1.webp",
-      "category": "Địa phương",
-      "sources": [
-        {
-          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8",
-          "type": "hls",
-          "label": "S1 · VTVgo HLS",
-          "maxHeight": 720
-        }
-      ]
-    },
-    {
-      "number": 153,
+      "number": 232,
       "id": "tiengiangtvvn",
       "title": "Tien Giang TV (540p)",
       "tvgId": "TienGiangTV.vn@SD",
@@ -2973,7 +4252,38 @@
       ]
     },
     {
-      "number": 154,
+      "number": 233,
+      "id": "thainguyen",
+      "title": "TN - Báo và PTTH Thái Nguyên",
+      "tvgId": "thainguyen",
+      "logo": "https://img-zlr1.tv360.vn/image1/2025/07/01/07/1751329966912/3ddadef93c24_640_360.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://streaming.thainguyentv.vn/hls/livestream.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "id": "topnewsth",
+      "title": "Top News",
+      "tvgId": "TopNews.th@SD",
+      "logo": "https://i.imgur.com/tRFnV9M.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://live.topnews.co.th/hls/topnews_a_720.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720
+        }
+      ]
+    },
+    {
+      "number": 235,
       "id": "trt1",
       "title": "TRT1",
       "tvgId": "",
@@ -2990,7 +4300,7 @@
       ]
     },
     {
-      "number": 155,
+      "number": 236,
       "id": "tuyenquang",
       "title": "TTV HD - Báo và PTTH Tuyên Quang",
       "tvgId": "tuyenquang",
@@ -3005,7 +4315,307 @@
       ]
     },
     {
-      "number": 156,
+      "number": 237,
+      "id": "tvbvietnamvn",
+      "title": "TVB Vietnam",
+      "tvgId": "TVBVietnam.vn@SD",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/TVB%20Vietnam.jpeg",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4715744
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "id": "uniquelythaivn",
+      "title": "Uniquely Thai",
+      "tvgId": "UniquelyThai.vn@SD",
+      "logo": "https://i.imgur.com/cTSDB8O.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livefta.malimarcdn.com/ftaedge00/uniquely.sdp/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 1561094
+        }
+      ]
+    },
+    {
+      "number": 239,
+      "id": "vbstvus",
+      "title": "VBS TV",
+      "tvgId": "VBSTV.us@SD",
+      "logo": "https://i.imgur.com/OkslYzP.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 720,
+          "maxBitrate": 2328000
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "id": "vbstv",
+      "title": "VBS TV",
+      "tvgId": "",
+      "logo": "https://vbstelevision.com/wp-content/uploads/2022/01/1.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://tgn.tulixcdn.com/vbstvcdn/vbstv/ngrp:vbstv_all/chunklist_w1383052968_b2128000.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "id": "vietodaytv",
+      "title": "Vietoday TV",
+      "tvgId": "",
+      "logo": "https://viettoday.tv/images/web-logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://rpn1.tulixcdn.com/cus01/vchannel1/vchannel1/tracks-v1a1/mono.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 242,
+      "id": "vietshoppingtv",
+      "title": "Vietshopping TV",
+      "tvgId": "",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/VSTV_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://rpn1.tulixcdn.com/cus01/vchannel1/vchannel3/tracks-v1a1/mono.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 243,
+      "id": "vnatv",
+      "title": "VNA TV",
+      "tvgId": "",
+      "logo": "https://vnatv.com/images/file/rl8wDvfy0QgBAtZn/vnatv573-logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vnatv.dichousa.com/hls/0/stream.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "id": "vtvgofastdulich",
+      "title": "VTVgo Du lịch - Trải nghiệm - Khám phá",
+      "tvgId": "vtvgo-fast-du-lich",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/VTVgoFastDulich_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-du-lich-kham-pha/master.m3u8",
+          "type": "hls",
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 1080,
+          "maxBitrate": 4902459,
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "id": "vtvgofastgameshow",
+      "title": "VTVgo Game show",
+      "tvgId": "vtvgo-fast-game-show",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/VTVgoFastGameshow_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-game-show/master.m3u8",
+          "type": "hls",
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 1080,
+          "maxBitrate": 4929775,
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "id": "vtvgofasttailieu",
+      "title": "VTVgo Phim tài liệu",
+      "tvgId": "vtvgo-fast-tai-lieu",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/VTVgoFastPhimtailieu_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-phim-tai-lieu/master.m3u8",
+          "type": "hls",
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 1080,
+          "maxBitrate": 4866312,
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "number": 247,
+      "id": "vtvgofastphimtruyen",
+      "title": "VTVgo Phim truyện",
+      "tvgId": "vtvgo-fast-phim-truyen",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/VTVgoFastPhimtruyen_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-phim-truyen/master.m3u8",
+          "type": "hls",
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 1080,
+          "maxBitrate": 4825907,
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "number": 248,
+      "id": "vtvgofastsuckhoenguoigia",
+      "title": "VTVgo Sức khỏe - Người già",
+      "tvgId": "vtvgo-fast-suc-khoe-nguoi-gia",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/VTVgoFastSuckhoe_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-suc-khoe-nguoi-gia/master.m3u8",
+          "type": "hls",
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 1080,
+          "maxBitrate": 4836941,
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "number": 249,
+      "id": "vtvgofastthieunhi",
+      "title": "VTVgo Thiếu nhi",
+      "tvgId": "vtvgo-fast-thieu-nhi",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/VTVgoFastThieunhi_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-thieu-nhi/master.m3u8",
+          "type": "hls",
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 1080,
+          "maxBitrate": 4902880,
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "number": 250,
+      "id": "vtvgofastvuive",
+      "title": "VTVgo Vui vẻ",
+      "tvgId": "vtvgo-fast-vui-ve",
+      "logo": "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/VTVgoFastVuive_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-vui-ve/master.m3u8",
+          "type": "hls",
+          "label": "S1 · VTVgo HLS",
+          "maxHeight": 1080,
+          "maxBitrate": 4808822,
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "number": 251,
+      "id": "whatsfordinnertoday",
+      "title": "What's for dinner today?",
+      "tvgId": "",
+      "logo": "https://fastv.jp/assets/images/channel/ryouri_logo.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 1080,
+          "maxBitrate": 6395381
+        }
+      ]
+    },
+    {
+      "number": 252,
+      "id": "zabbchannelth",
+      "title": "Zabb Channel",
+      "tvgId": "ZabbChannel.th@SD",
+      "logo": "https://i.imgur.com/4TMtUjW.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "id": "zeenews",
+      "title": "Zee News",
+      "tvgId": "",
+      "logo": "https://i.postimg.cc/nrW9bkzs/Zee-News.png",
+      "category": "Địa phương",
+      "sources": [
+        {
+          "url": "https://fta.ektv.in/live/294/master.m3u8",
+          "type": "hls",
+          "label": "S1 · HLS HD",
+          "maxHeight": 576,
+          "maxBitrate": 140800
+        }
+      ]
+    },
+    {
+      "number": 254,
       "id": "sctv2",
       "title": "SCTV2 - TODAY TV",
       "tvgId": "sctv2hd",
@@ -3017,12 +4627,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 2000000
+          "maxBitrate": 2600000
         }
       ]
     },
     {
-      "number": 157,
+      "number": 255,
       "id": "sctv3",
       "title": "SCTV3",
       "tvgId": "sctv3hd",
@@ -3034,12 +4644,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 2700000
+          "maxBitrate": 2600000
         }
       ]
     },
     {
-      "number": 158,
+      "number": 256,
       "id": "sctv4",
       "title": "SCTV4",
       "tvgId": "sctv4hd",
@@ -3051,12 +4661,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 2700000
+          "maxBitrate": 2900000
         }
       ]
     },
     {
-      "number": 159,
+      "number": 257,
       "id": "sctv6",
       "title": "SCTV6",
       "tvgId": "sctv6hd",
@@ -3064,16 +4674,26 @@
       "category": "SCTV",
       "sources": [
         {
+          "url": "https://vmttv.dpdns.org/tv360/?id=sctv6",
+          "type": "hls",
+          "label": "S1 · TV360 HD",
+          "maxHeight": 1080,
+          "maxBitrate": 4221000,
+          "headers": {
+            "User-Agent": "Dalvik/2.1.0"
+          }
+        },
+        {
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8",
           "type": "hls",
-          "label": "S1 · VTVgo HLS",
+          "label": "S2 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 2600000
+          "maxBitrate": 2500000
         }
       ]
     },
     {
-      "number": 160,
+      "number": 258,
       "id": "sctv7",
       "title": "SCTV7",
       "tvgId": "sctv7hd",
@@ -3085,12 +4705,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 3100000
+          "maxBitrate": 2000000
         }
       ]
     },
     {
-      "number": 161,
+      "number": 259,
       "id": "sctv9",
       "title": "SCTV9",
       "tvgId": "sctv9hd",
@@ -3102,12 +4722,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 3100000
+          "maxBitrate": 2400000
         }
       ]
     },
     {
-      "number": 162,
+      "number": 260,
       "id": "sctv11",
       "title": "SCTV11",
       "tvgId": "sctv11hd",
@@ -3119,12 +4739,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 3000000
+          "maxBitrate": 3200000
         }
       ]
     },
     {
-      "number": 163,
+      "number": 261,
       "id": "sctv12",
       "title": "SCTV12",
       "tvgId": "sctv12hd",
@@ -3136,12 +4756,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 3100000
+          "maxBitrate": 1800000
         }
       ]
     },
     {
-      "number": 164,
+      "number": 262,
       "id": "sctv13",
       "title": "SCTV13",
       "tvgId": "sctv13hd",
@@ -3153,12 +4773,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 2500000
+          "maxBitrate": 2700000
         }
       ]
     },
     {
-      "number": 165,
+      "number": 263,
       "id": "sctv14",
       "title": "SCTV14",
       "tvgId": "sctv14hd",
@@ -3170,12 +4790,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 3300000
+          "maxBitrate": 2300000
         }
       ]
     },
     {
-      "number": 166,
+      "number": 264,
       "id": "sctv16",
       "title": "SCTV16",
       "tvgId": "sctv16hd",
@@ -3187,12 +4807,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 2800000
+          "maxBitrate": 2400000
         }
       ]
     },
     {
-      "number": 167,
+      "number": 265,
       "id": "sctv18",
       "title": "SCTV18",
       "tvgId": "sctv18hd",
@@ -3204,12 +4824,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 3600000
+          "maxBitrate": 3300000
         }
       ]
     },
     {
-      "number": 168,
+      "number": 266,
       "id": "sctv19",
       "title": "SCTV19",
       "tvgId": "sctv19hd",
@@ -3221,12 +4841,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 2900000
+          "maxBitrate": 3100000
         }
       ]
     },
     {
-      "number": 169,
+      "number": 267,
       "id": "sctv20",
       "title": "SCTV20",
       "tvgId": "sctv20hd",
@@ -3238,12 +4858,12 @@
           "type": "hls",
           "label": "S1 · VTVgo HLS",
           "maxHeight": 720,
-          "maxBitrate": 3000000
+          "maxBitrate": 1900000
         }
       ]
     },
     {
-      "number": 170,
+      "number": 268,
       "id": "cbeebies",
       "title": "BBC Cbeebies",
       "tvgId": "cbeebies",
@@ -3266,7 +4886,7 @@
       ]
     },
     {
-      "number": 171,
+      "number": 269,
       "id": "cartoon",
       "title": "Cartoon Network HD",
       "tvgId": "cartoonhd",
@@ -3296,7 +4916,7 @@
       ]
     },
     {
-      "number": 172,
+      "number": 270,
       "id": "boomerang",
       "title": "Cartoonito",
       "tvgId": "boomerang",
@@ -3326,7 +4946,7 @@
       ]
     },
     {
-      "number": 173,
+      "number": 271,
       "id": "dreamworks",
       "title": "Dreamworks",
       "tvgId": "dreamworks",
@@ -3349,7 +4969,7 @@
       ]
     },
     {
-      "number": 174,
+      "number": 272,
       "id": "ducktv",
       "title": "DUCK TV HD",
       "tvgId": "ducktv",
@@ -3364,7 +4984,7 @@
       ]
     },
     {
-      "number": 175,
+      "number": 273,
       "id": "ebskids",
       "title": "EBS Kids",
       "tvgId": "",
@@ -3376,12 +4996,12 @@
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 400,
-          "maxBitrate": 1143701
+          "maxBitrate": 1143212
         }
       ]
     },
     {
-      "number": 176,
+      "number": 274,
       "id": "kanntah",
       "title": "Kanntah",
       "tvgId": "kanntah",
@@ -3390,74 +5010,6 @@
       "sources": [
         {
           "url": "http://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 1930000
-        }
-      ]
-    },
-    {
-      "number": 177,
-      "id": "myabt",
-      "title": "Myabt",
-      "tvgId": "myabt",
-      "logo": "https://i.imgur.com/xi351Fx.png",
-      "category": "Thiếu nhi",
-      "sources": [
-        {
-          "url": "http://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 1930000
-        }
-      ]
-    },
-    {
-      "number": 178,
-      "id": "pbiwnn",
-      "title": "Pbiwnn",
-      "tvgId": "pbiwnn",
-      "logo": "https://i.imgur.com/acrU2IE.png",
-      "category": "Thiếu nhi",
-      "sources": [
-        {
-          "url": "http://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 1930000
-        }
-      ]
-    },
-    {
-      "number": 179,
-      "id": "qetcruu",
-      "title": "Qetcruu",
-      "tvgId": "qetcruu",
-      "logo": "https://i.postimg.cc/t1BjtBvH/Det.png",
-      "category": "Thiếu nhi",
-      "sources": [
-        {
-          "url": "http://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8",
-          "type": "hls",
-          "label": "S1 · HLS HD",
-          "maxHeight": 1080,
-          "maxBitrate": 1930000
-        }
-      ]
-    },
-    {
-      "number": 180,
-      "id": "cka3kn",
-      "title": "Y CKA3KN",
-      "tvgId": "cka3kn",
-      "logo": "https://i.imgur.com/jNJkLHl.png",
-      "category": "Thiếu nhi",
-      "sources": [
-        {
-          "url": "http://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
           "type": "hls",
           "label": "S1 · HLS HD",
           "maxHeight": 1080,

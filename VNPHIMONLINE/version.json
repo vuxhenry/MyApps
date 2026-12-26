@@ -1,10 +1,10 @@
 {
-    "version":  "2.0.3",
-    "tag":  "v2.0.3-kotlin",
-    "versionCode":  9,
+    "version":  "2.1.0",
+    "tag":  "v2.1.0-kotlin",
+    "versionCode":  10,
     "apkUrl":  "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-    "apkSize":  3825431,
-    "apkSha256":  "f2449d354c7543f2dee5771a0f032c7ec36adcd9210c071d57ba5fb734ecf3e8",
-    "changelog":  "Xem phim Online v2.0.3 (Kotlin Native): Ẩn nút +85s Intro và nút Thoát ở góc trên bên phải màn hình phát phim (nhấn Back để thoát gọn gàng hơn).",
-    "publishedAt":  "2026-12-26T09:26:15.878Z"
+    "apkSize":  3825424,
+    "apkSha256":  "d4e2a227a4d2a42b7718000e1aa24178ed8118e2f3717210fa14f13e377d3809",
+    "changelog":  "Xem phim Online v2.1.0 (Kotlin Native): Coil RGB_565 + downsample giảm 50% RAM ảnh; mở trang chủ tức thì (SWR snapshot); tự kiểm tra OTA hàng ngày; tự đổi server dự phòng khi lỗi stream; nút tốc độ phát 1.0x-2.0x; tùy chọn tự phát phim lẻ \u0026 mốc xem tiếp; từ khóa phổ biến + lọc nguồn trong Tìm kiếm; backdrop điện ảnh, badge số tập và skeleton tĩnh.",
+    "publishedAt":  "2026-12-26T09:37:35.076Z"
 }

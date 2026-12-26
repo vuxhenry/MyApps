@@ -1,10 +1,10 @@
 {
-    "version":  "2.0.1",
-    "tag":  "v2.0.1-kotlin",
-    "versionCode":  7,
+    "version":  "2.0.2",
+    "tag":  "v2.0.2-kotlin",
+    "versionCode":  8,
     "apkUrl":  "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-    "apkSize":  3825427,
-    "apkSha256":  "1ca16ff7449fc5100eaeba65f47aa318d77881e72ac56e1af15712e5e737f290",
-    "changelog":  "Xem phim Online v2.0.1 (Kotlin Native): Sửa lỗi bộ lọc Thể loại và Quốc gia bị trống (hỗ trợ đúng định dạng JSON data.items của KKPhim và tự động tải lại khi mở hộp lọc).",
-    "publishedAt":  "2026-12-26T09:11:48.813Z"
+    "apkSize":  3825408,
+    "apkSha256":  "d6b3ce365ecde2e4e1fd0fc34ef5dc7131bf3e12968338d78c377c9caf2553ad",
+    "changelog":  "Xem phim Online v2.0.2 (Kotlin Native): Sửa lỗi focus D-pad — khi bấm Lên/Xuống chọn phim không nhảy sang Sidebar; chỉ khi ở cột 1 bên trái bấm phím Trái mới chuyển sang Sidebar.",
+    "publishedAt":  "2026-12-26T09:20:54.543Z"
 }

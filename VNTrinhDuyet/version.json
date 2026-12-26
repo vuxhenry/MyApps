@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.1",
-    "versionCode":  20,
+    "version":  "1.8.2",
+    "versionCode":  21,
     "apkUrl":  "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTrinhDuyet/VNTrinhDuyet.apk",
-    "changelog":  "VNTrinhDuyet v1.8.1: Sửa lỗi Google TV (1080p xhdpi = 540dp \u003c 600dp) nạp nhầm giao diện mobile thay vì giao diện TV — thêm bộ resource res/layout-television/ chuẩn Android TV và cải thiện nhận diện thiết bị TV không cảm ứng."
+    "changelog":  "VNTrinhDuyet v1.8.2: Ẩn nút Tỷ lệ ở góc trên phải màn hình phát phim ExoPlayer trên Google TV để màn hình gọn gàng hơn (vẫn giữ cho điện thoại/máy tính bảng)."
 }

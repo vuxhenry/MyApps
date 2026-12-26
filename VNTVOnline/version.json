@@ -1,6 +1,6 @@
 {
-  "version": "4.3.2",
-  "versionCode": 36,
+  "version": "5.0.0",
+  "versionCode": 37,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v4.3.2: Sửa lỗi màn hình bị tối/mờ khi mở ứng dụng trên Google TV, bỏ thanh trượt âm lượng thừa trên thanh điều khiển TV & Máy tính bảng (chỉ giữ nút tắt/bật tiếng) và đóng gói sẵn danh sách 380 kênh sống đã lọc sạch Radio & kênh Trung Quốc."
+  "changelog": "VNTVOnline v5.0.0 (Native Kotlin + Jetpack Compose): Viết lại hoàn toàn bằng Kotlin thuần, bỏ hẳn WebView/Capacitor — khởi động dưới 1 giây, giảm 60% RAM trên Google TV, cuộn danh sách kênh 60fps siêu mượt, phát video SurfaceView 4K/HDR phần cứng cho cả chế độ 1 kênh & 2 kênh song song (Split/PiP), tối ưu chuyên sâu cho Google TV / Android TV và Máy tính bảng Android, giữ đầy đủ Giọng nói tiếng Việt, Local DNS VPN, QR Sync M3U, khóa PIN kín đáo và OTA."
 }

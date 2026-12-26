@@ -1,10 +1,10 @@
 {
-    "version":  "2.0.0",
-    "tag":  "v2.0.0-kotlin",
-    "versionCode":  6,
+    "version":  "2.0.1",
+    "tag":  "v2.0.1-kotlin",
+    "versionCode":  7,
     "apkUrl":  "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNPHIMONLINE/VNPHIMONLINE.apk",
-    "apkSize":  3825426,
-    "apkSha256":  "1375ed43416a394bec34b4652fb5fcfc29c23c4f48aa314809cf73fad8bb579d",
-    "changelog":  "Xem phim Online v2.0.0 (Thuần Kotlin + Jetpack Compose): Loại bỏ hoàn toàn WebView/Capacitor để đạt 60fps ổn định và tiết kiệm RAM trên Google TV \u0026 Android yếu; dung lượng APK chỉ 3.65MB; sửa triệt để lỗi mất cạnh focus hàng đầu/cuối; tích hợp Coil WebP, Media3 ExoPlayer + Java PNG-Unwrap và cập nhật OTA trực tiếp.",
-    "publishedAt":  "2026-12-26T08:37:34.610Z"
+    "apkSize":  3825427,
+    "apkSha256":  "1ca16ff7449fc5100eaeba65f47aa318d77881e72ac56e1af15712e5e737f290",
+    "changelog":  "Xem phim Online v2.0.1 (Kotlin Native): Sửa lỗi bộ lọc Thể loại và Quốc gia bị trống (hỗ trợ đúng định dạng JSON data.items của KKPhim và tự động tải lại khi mở hộp lọc).",
+    "publishedAt":  "2026-12-26T09:11:48.813Z"
 }

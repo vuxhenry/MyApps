@@ -1,6 +1,6 @@
 {
-  "version": "5.0.4",
-  "versionCode": 41,
+  "version": "5.0.5",
+  "versionCode": 42,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.0.4: Thiết kế lại thanh điều khiển kéo dài gần full màn hình — bên trái gồm các nút chức năng dạng icon gọn gàng (Danh sách kênh, Giọng nói, Tắt/Bật tiếng, 2 kênh / Tắt màn, Nguồn phát, Cấu hình), bên phải là thông tin kênh đang phát; lược bỏ hoàn toàn chữ và các nút dư thừa."
+  "changelog": "VNTVOnline v5.0.5: Đồng bộ thanh điều khiển đầy đủ nút chức năng dạng icon khi chuyển kênh; tắt vuốt lên/xuống chỉnh âm lượng & độ sáng trên cảm ứng; bổ sung Hẹn giờ tắt ứng dụng trong phần Cấu hình; khung PiP nổi phía trên thanh điều khiển kèm nút chuyển 4 góc nhanh."
 }

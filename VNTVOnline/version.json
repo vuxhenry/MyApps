@@ -1,6 +1,6 @@
 {
-  "version": "5.0.6",
-  "versionCode": 43,
+  "version": "5.1.0",
+  "versionCode": 44,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.0.6: Tối ưu điều khiển Google TV — ẩn hàng nút chức năng trên đầu danh sách kênh để cuộn D-Pad gọn gàng; sửa lỗi mất focus trên thanh điều khiển khi ở chế độ 2 màn hình (Chia đôi & PiP), tự động focus ngay vào nút đầu tiên khi mở thanh điều khiển."
+  "changelog": "VNTVOnline v5.1.0: Nâng cấp toàn diện Tốc độ & Giao diện cho Google TV và Máy tính bảng — loại bỏ focusable kép, gắn @Immutable + dựng sẵn bảng EPG O(1) & parser XMLTV nhanh gấp 10x, ImageLoader Coil dùng chung giới hạn RAM cho TV, tăng tốc chuyển nguồn dự phòng 7.5s & bỏ probe thừa khi đã 1080p+; nhãn động khi focus nút HUD, tự đẩy khung PiP lên trên HUD, tự cập nhật danh sách khi lướt Nhóm kênh + nhóm Gần đây, vuốt cạnh trái mở kênh trên Tablet, popup Nguồn & Hình ảnh hợp nhất và Cài đặt 2 cột ngang chuẩn TV."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "5.0.3",
-  "versionCode": 40,
+  "version": "5.0.4",
+  "versionCode": 41,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.0.3: Gộp thông tin kênh và các nút chính (Danh sách kênh, Giọng nói, 2 kênh, Cấu hình) vào duy nhất bảng điều khiển phía dưới khi chạm màn hình hoặc bấm Back D-Pad; bổ sung điều khiển đầy đủ & nút tắt kênh (X / Về 1 kênh) cho chế độ 2 màn hình; nâng cấp tìm kiếm giọng nói thông minh tự động chốt lệnh sau 1.25 giây ngừng nói."
+  "changelog": "VNTVOnline v5.0.4: Thiết kế lại thanh điều khiển kéo dài gần full màn hình — bên trái gồm các nút chức năng dạng icon gọn gàng (Danh sách kênh, Giọng nói, Tắt/Bật tiếng, 2 kênh / Tắt màn, Nguồn phát, Cấu hình), bên phải là thông tin kênh đang phát; lược bỏ hoàn toàn chữ và các nút dư thừa."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "5.0.5",
-  "versionCode": 42,
+  "version": "5.0.6",
+  "versionCode": 43,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.0.5: Đồng bộ thanh điều khiển đầy đủ nút chức năng dạng icon khi chuyển kênh; tắt vuốt lên/xuống chỉnh âm lượng & độ sáng trên cảm ứng; bổ sung Hẹn giờ tắt ứng dụng trong phần Cấu hình; khung PiP nổi phía trên thanh điều khiển kèm nút chuyển 4 góc nhanh."
+  "changelog": "VNTVOnline v5.0.6: Tối ưu điều khiển Google TV — ẩn hàng nút chức năng trên đầu danh sách kênh để cuộn D-Pad gọn gàng; sửa lỗi mất focus trên thanh điều khiển khi ở chế độ 2 màn hình (Chia đôi & PiP), tự động focus ngay vào nút đầu tiên khi mở thanh điều khiển."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "5.1.1",
-  "versionCode": 45,
+  "version": "5.1.2",
+  "versionCode": 46,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.1.1: Tối ưu điều khiển Google TV — nhấn phím Trái (←) khi đang ở Cột 1 (Nhóm kênh) sẽ đóng ngay menu chọn kênh; tích hợp sẵn danh sách 343 kênh sống (444 nguồn chất lượng cao) mới nhất."
+  "changelog": "VNTVOnline v5.1.2: Cải tiến điều khiển giọng nói liền mạch ngay trên màn hình đang xem (không mở cửa sổ Dialog mới, tự hiển thị nghe → xử lý → phản hồi trực tiếp và tự đóng im lặng khi hết thời gian không có giọng nói)."
 }

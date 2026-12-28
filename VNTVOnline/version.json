@@ -1,6 +1,6 @@
 {
-  "version": "5.1.6",
-  "versionCode": 50,
+  "version": "5.2.0",
+  "versionCode": 51,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.1.6: Khôi phục nút đóng (X) góc trên bên phải màn hình Cài đặt Google TV; hiển thị thông tin phiên bản hiện tại & số kênh trong mục Hệ thống; bổ sung khung thông báo kết quả trực tiếp khi kiểm tra cập nhật ứng dụng (có bản mới + nút tải ngay / đã mới nhất / lỗi mạng) và khi cập nhật danh sách kênh."
+  "changelog": "VNTVOnline v5.2.0: Hẹn giờ tắt hỗ trợ tắt luôn Google TV (đưa TV vào chế độ tắt/ngủ + HDMI-CEC qua dịch vụ Trợ năng); chống cache khi cập nhật kênh & kiểm tra bản mới; Streaming EPG XmlPullParser giảm 95% RAM; sửa IP QR khi bật VPN + hỗ trợ đẩy tệp .m3u từ điện thoại; tự nối luồng phát ngay khi có Wi-Fi lại; nâng cấp giọng nói tiếng Việt (chùm BOX, đổi nguồn, tỷ lệ khung hình) và khớp tần số quét tự động (Auto Frame-Rate)."
 }

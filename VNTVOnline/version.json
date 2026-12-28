@@ -1,6 +1,6 @@
 {
-  "version": "5.1.2",
-  "versionCode": 46,
+  "version": "5.1.3",
+  "versionCode": 47,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.1.2: Cải tiến điều khiển giọng nói liền mạch ngay trên màn hình đang xem (không mở cửa sổ Dialog mới, tự hiển thị nghe → xử lý → phản hồi trực tiếp và tự đóng im lặng khi hết thời gian không có giọng nói)."
+  "changelog": "VNTVOnline v5.1.3: Tối ưu siêu mượt Google TV (chuyển trình phát chính sang phần cứng SurfaceView, loại bỏ giật lag khi cuộn & chọn kênh, hỗ trợ CH+/CH- nhảy nhanh từng trang); sửa lỗi focus khi quay lại nhóm kênh từ danh sách kênh luôn trả về đúng nhóm đã chọn ban đầu."
 }

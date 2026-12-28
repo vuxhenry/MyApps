@@ -1,6 +1,6 @@
 {
-  "version": "5.1.4",
-  "versionCode": 48,
+  "version": "5.1.5",
+  "versionCode": 49,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.1.4: Kiến trúc Hybrid Native Android Leanback VerticalGridView cho menu danh sách kênh Google TV (tái sử dụng ViewHolder 60fps chuẩn TiviMate, highlight focus trên GPU RenderThread, cuộn khóa tâm mượt mà và trả focus chính xác về nhóm kênh đã chọn); thanh điều khiển kênh Google TV gọn gàng dạng icon thuần không hiện text khi focus."
+  "changelog": "VNTVOnline v5.1.5: Tăng tốc khởi động song song nền & giảm buffer mở hình xuống 500ms, ghi cache chất lượng ở nền không khựng Main Thread, preload sẵn logo kênh ưu tiên; tách gọn thẻ ZAP_BANNER khi chuyển kênh, trì hoãn vòng xoay Loading 350ms tránh chớp nháy; thêm huy hiệu 4K/FHD trên danh sách kênh TV và khóa điều hướng D-Pad 2 cột mượt mà trong Cài đặt."
 }

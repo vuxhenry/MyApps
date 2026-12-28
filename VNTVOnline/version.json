@@ -1,6 +1,6 @@
 {
-  "version": "5.1.5",
-  "versionCode": 49,
+  "version": "5.1.6",
+  "versionCode": 50,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.1.5: Tăng tốc khởi động song song nền & giảm buffer mở hình xuống 500ms, ghi cache chất lượng ở nền không khựng Main Thread, preload sẵn logo kênh ưu tiên; tách gọn thẻ ZAP_BANNER khi chuyển kênh, trì hoãn vòng xoay Loading 350ms tránh chớp nháy; thêm huy hiệu 4K/FHD trên danh sách kênh TV và khóa điều hướng D-Pad 2 cột mượt mà trong Cài đặt."
+  "changelog": "VNTVOnline v5.1.6: Khôi phục nút đóng (X) góc trên bên phải màn hình Cài đặt Google TV; hiển thị thông tin phiên bản hiện tại & số kênh trong mục Hệ thống; bổ sung khung thông báo kết quả trực tiếp khi kiểm tra cập nhật ứng dụng (có bản mới + nút tải ngay / đã mới nhất / lỗi mạng) và khi cập nhật danh sách kênh."
 }

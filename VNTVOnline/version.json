@@ -1,6 +1,6 @@
 {
-  "version": "5.2.0",
-  "versionCode": 51,
+  "version": "5.2.1",
+  "versionCode": 52,
   "apkUrl": "https://raw.githubusercontent.com/vuxhenry/MyApps/main/VNTVOnline/VNTVOnline.apk",
-  "changelog": "VNTVOnline v5.2.0: Hẹn giờ tắt hỗ trợ tắt luôn Google TV (đưa TV vào chế độ tắt/ngủ + HDMI-CEC qua dịch vụ Trợ năng); chống cache khi cập nhật kênh & kiểm tra bản mới; Streaming EPG XmlPullParser giảm 95% RAM; sửa IP QR khi bật VPN + hỗ trợ đẩy tệp .m3u từ điện thoại; tự nối luồng phát ngay khi có Wi-Fi lại; nâng cấp giọng nói tiếng Việt (chùm BOX, đổi nguồn, tỷ lệ khung hình) và khớp tần số quét tự động (Auto Frame-Rate)."
+  "changelog": "VNTVOnline v5.2.1: Sửa lỗi ERROR_DRM_NO_LICENSE trên On Football 50fps, On Sports+, On Golf, Woman (51/51 nguồn DRM khớp khóa default_KID trực tiếp); làm gọn thông báo lỗi DRM/phát luồng thân thiện tiếng Việt, không in tràn log kỹ thuật ra màn hình TV."
 }
